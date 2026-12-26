@@ -78,5 +78,285 @@
   "baslik_tr": "Kaplumbağa Terbiyecisi",
   "ressam": "Osman Hamdi Bey",
   "yil": "1906"
+ },
+ {
+  "id": "mona-lisa",
+  "wiki": "Mona Lisa",
+  "ara": "Mona Lisa painting Leonardo da Vinci",
+  "baslik_tr": "Mona Lisa",
+  "ressam": "Leonardo da Vinci",
+  "yil": "yaklaşık 1503-1519"
+ },
+ {
+  "id": "son-aksam-yemegi",
+  "wiki": "The Last Supper (Leonardo)",
+  "ara": "The Last Supper (Leonardo) painting Leonardo da Vinci",
+  "baslik_tr": "Son Akşam Yemeği",
+  "ressam": "Leonardo da Vinci",
+  "yil": "1495-1498"
+ },
+ {
+  "id": "atina-okulu",
+  "wiki": "The School of Athens",
+  "ara": "The School of Athens painting Raffaello",
+  "baslik_tr": "Atina Okulu",
+  "ressam": "Raffaello",
+  "yil": "1509-1511"
+ },
+ {
+  "id": "arnolfini",
+  "wiki": "Arnolfini Portrait",
+  "ara": "Arnolfini Portrait painting Jan van Eyck",
+  "baslik_tr": "Arnolfini'nin Evlenmesi",
+  "ressam": "Jan van Eyck",
+  "yil": "1434"
+ },
+ {
+  "id": "nedimeler",
+  "wiki": "Las Meninas",
+  "ara": "Las Meninas painting Diego Velázquez",
+  "baslik_tr": "Nedimeler",
+  "ressam": "Diego Velázquez",
+  "yil": "1656"
+ },
+ {
+  "id": "buyuk-dalga",
+  "wiki": "The Great Wave off Kanagawa",
+  "ara": "The Great Wave off Kanagawa painting Katsushika Hokusai",
+  "baslik_tr": "Kanagawa'nın Büyük Dalgası",
+  "ressam": "Katsushika Hokusai",
+  "yil": "yaklaşık 1831"
+ },
+ {
+  "id": "halka-onderlik-eden-ozgurluk",
+  "wiki": "Liberty Leading the People",
+  "ara": "Liberty Leading the People painting Eugène Delacroix",
+  "baslik_tr": "Halka Yol Gösteren Özgürlük",
+  "ressam": "Eugène Delacroix",
+  "yil": "1830"
+ },
+ {
+  "id": "3-mayis",
+  "wiki": "The Third of May 1808",
+  "ara": "The Third of May 1808 painting Francisco Goya",
+  "baslik_tr": "3 Mayıs 1808",
+  "ressam": "Francisco Goya",
+  "yil": "1814"
+ },
+ {
+  "id": "ciglik",
+  "wiki": "The Scream",
+  "ara": "The Scream painting Edvard Munch",
+  "baslik_tr": "Çığlık",
+  "ressam": "Edvard Munch",
+  "yil": "1893"
+ },
+ {
+  "id": "kirda-ogle-yemegi",
+  "wiki": "Le Déjeuner sur l'herbe",
+  "ara": "Le Déjeuner sur l'herbe painting Édouard Manet",
+  "baslik_tr": "Kırda Öğle Yemeği",
+  "ressam": "Édouard Manet",
+  "yil": "1863"
+ },
+ {
+  "id": "olympia",
+  "wiki": "Olympia (Manet)",
+  "ara": "Olympia (Manet) painting Édouard Manet",
+  "baslik_tr": "Olympia",
+  "ressam": "Édouard Manet",
+  "yil": "1863"
+ },
+ {
+  "id": "izlenim-gun-dogumu",
+  "wiki": "Impression, Sunrise",
+  "ara": "Impression, Sunrise painting Claude Monet",
+  "baslik_tr": "İzlenim: Gün Doğumu",
+  "ressam": "Claude Monet",
+  "yil": "1872"
+ },
+ {
+  "id": "moulin-de-la-galette",
+  "wiki": "Bal du moulin de la Galette",
+  "ara": "Bal du moulin de la Galette painting Pierre-Auguste Renoir",
+  "baslik_tr": "Moulin de la Galette'de Dans",
+  "ressam": "Pierre-Auguste Renoir",
+  "yil": "1876"
+ },
+ {
+  "id": "grande-jatte",
+  "wiki": "A Sunday Afternoon on the Island of La Grande Jatte",
+  "ara": "A Sunday Afternoon on the Island of La Grande Jatte painting Georges Seurat",
+  "baslik_tr": "Grande Jatte Adası'nda Pazar",
+  "ressam": "Georges Seurat",
+  "yil": "1884-1886"
+ },
+ {
+  "id": "ay-cicekleri",
+  "wiki": "Sunflowers (Van Gogh series)",
+  "ara": "Sunflowers (Van Gogh series) painting Vincent van Gogh",
+  "baslik_tr": "Ayçiçekleri",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888"
+ },
+ {
+  "id": "gece-kahve-terasi",
+  "wiki": "Café Terrace at Night",
+  "ara": "Café Terrace at Night painting Vincent van Gogh",
+  "baslik_tr": "Gece Kahve Terası",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888"
+ },
+ {
+  "id": "opucuk",
+  "wiki": "The Kiss (Klimt)",
+  "ara": "The Kiss (Klimt) painting Gustav Klimt",
+  "baslik_tr": "Öpücük",
+  "ressam": "Gustav Klimt",
+  "yil": "1907-1908"
+ },
+ {
+  "id": "ophelia",
+  "wiki": "Ophelia (painting)",
+  "ara": "Ophelia (painting) painting John Everett Millais",
+  "baslik_tr": "Ophelia",
+  "ressam": "John Everett Millais",
+  "yil": "1851-1852"
+ },
+ {
+  "id": "sutcu-kadin",
+  "wiki": "The Milkmaid (Vermeer)",
+  "ara": "The Milkmaid (Vermeer) painting Johannes Vermeer",
+  "baslik_tr": "Süt Döken Kadın",
+  "ressam": "Johannes Vermeer",
+  "yil": "yaklaşık 1658"
+ },
+ {
+  "id": "karda-avcilar",
+  "wiki": "The Hunters in the Snow",
+  "ara": "The Hunters in the Snow painting Pieter Bruegel",
+  "baslik_tr": "Karda Avcılar",
+  "ressam": "Pieter Bruegel",
+  "yil": "1565"
+ },
+ {
+  "id": "babil-kulesi",
+  "wiki": "The Tower of Babel (Bruegel)",
+  "ara": "The Tower of Babel (Bruegel) painting Pieter Bruegel",
+  "baslik_tr": "Babil Kulesi",
+  "ressam": "Pieter Bruegel",
+  "yil": "1563"
+ },
+ {
+  "id": "elciler",
+  "wiki": "The Ambassadors (Holbein)",
+  "ara": "The Ambassadors (Holbein) painting Hans Holbein",
+  "baslik_tr": "Elçiler",
+  "ressam": "Hans Holbein",
+  "yil": "1533"
+ },
+ {
+  "id": "kabus",
+  "wiki": "The Nightmare",
+  "ara": "The Nightmare painting Henry Fuseli",
+  "baslik_tr": "Kâbus",
+  "ressam": "Henry Fuseli",
+  "yil": "1781"
+ },
+ {
+  "id": "marat",
+  "wiki": "The Death of Marat",
+  "ara": "The Death of Marat painting Jacques-Louis David",
+  "baslik_tr": "Marat'nın Ölümü",
+  "ressam": "Jacques-Louis David",
+  "yil": "1793"
+ },
+ {
+  "id": "alpler-napolyon",
+  "wiki": "Napoleon Crossing the Alps",
+  "ara": "Napoleon Crossing the Alps painting Jacques-Louis David",
+  "baslik_tr": "Napolyon Alpleri Geçerken",
+  "ressam": "Jacques-Louis David",
+  "yil": "1801-1805"
+ },
+ {
+  "id": "temeraire",
+  "wiki": "The Fighting Temeraire",
+  "ara": "The Fighting Temeraire painting J. M. W. Turner",
+  "baslik_tr": "Savaşçı Temeraire",
+  "ressam": "J. M. W. Turner",
+  "yil": "1839"
+ },
+ {
+  "id": "basak-toplayanlar",
+  "wiki": "The Gleaners",
+  "ara": "The Gleaners painting Jean-François Millet",
+  "baslik_tr": "Başak Toplayan Kadınlar",
+  "ressam": "Jean-François Millet",
+  "yil": "1857"
+ },
+ {
+  "id": "salincak",
+  "wiki": "The Swing (Fragonard)",
+  "ara": "The Swing (Fragonard) painting Jean-Honoré Fragonard",
+  "baslik_tr": "Salıncak",
+  "ressam": "Jean-Honoré Fragonard",
+  "yil": "yaklaşık 1767"
+ },
+ {
+  "id": "primavera",
+  "wiki": "Primavera (Botticelli)",
+  "ara": "Primavera (Botticelli) painting Sandro Botticelli",
+  "baslik_tr": "İlkbahar",
+  "ressam": "Sandro Botticelli",
+  "yil": "yaklaşık 1480"
+ },
+ {
+  "id": "aziz-matta",
+  "wiki": "The Calling of Saint Matthew (Caravaggio)",
+  "ara": "The Calling of Saint Matthew (Caravaggio) painting Caravaggio",
+  "baslik_tr": "Aziz Matta'nın Çağrılışı",
+  "ressam": "Caravaggio",
+  "yil": "1599-1600"
+ },
+ {
+  "id": "anatomi-dersi",
+  "wiki": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+  "ara": "The Anatomy Lesson of Dr. Nicolaes Tulp painting Rembrandt van Rijn",
+  "baslik_tr": "Dr. Tulp'un Anatomi Dersi",
+  "ressam": "Rembrandt van Rijn",
+  "yil": "1632"
+ },
+ {
+  "id": "arles-yatak-odasi",
+  "wiki": "Bedroom in Arles",
+  "ara": "Bedroom in Arles painting Vincent van Gogh",
+  "baslik_tr": "Arles'daki Yatak Odası",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888"
+ },
+ {
+  "id": "whistler-annesi",
+  "wiki": "Whistler's Mother",
+  "ara": "Whistler's Mother painting James McNeill Whistler",
+  "baslik_tr": "Ressamın Annesi",
+  "ressam": "James McNeill Whistler",
+  "yil": "1871"
+ },
+ {
+  "id": "saturn",
+  "wiki": "Saturn Devouring His Son",
+  "ara": "Saturn Devouring His Son painting Francisco Goya",
+  "baslik_tr": "Oğlunu Yiyen Satürn",
+  "ressam": "Francisco Goya",
+  "yil": "yaklaşık 1819-1823"
+ },
+ {
+  "id": "dokuzuncu-dalga",
+  "wiki": "The Ninth Wave",
+  "ara": "The Ninth Wave painting Ivan Ayvazovski",
+  "baslik_tr": "Dokuzuncu Dalga",
+  "ressam": "Ivan Ayvazovski",
+  "yil": "1850"
  }
 ]

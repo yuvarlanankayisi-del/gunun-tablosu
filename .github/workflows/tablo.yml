@@ -1,6 +1,8 @@
 name: Tablo uret
 
 on:
+  schedule:
+    - cron: "17 20 * * *"   # her gece 23:17 (Turkiye)
   workflow_dispatch:
     inputs:
       adet:
@@ -28,7 +30,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          ADET: ${{ github.event.inputs.adet }}
+          ADET: ${{ github.event.inputs.adet || '4' }}
         run: python tools/uret.py
 
       - name: Sonucu depoya kaydet
