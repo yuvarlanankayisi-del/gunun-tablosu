@@ -1,0 +1,85 @@
+{
+ "id": "gece-devriyesi",
+ "baslik": "Gece Devriyesi",
+ "baslik_orijinal": "The Night Watch",
+ "ressam": "Rembrandt van Rijn",
+ "yil": "1642",
+ "ozet": "Rembrandt van Rijn tarafindan 1642 yilinda yapilan Gece Devriyesi, Amsterdam Rijksmuseum'da sergilenmekte olup sivil milis birliginin hareket anini gosterir.",
+ "hikaye": "Bu buyuk olcekli tablo, Amsterdam'daki Kloveniersdoelen'in ziyafet salonu icin siparis edilmistir. Rembrandt, siradan bir grup portresini isik ve golge oyunlariyla dinamik bir dramaya donusturmustur. Yillar boyunca uzerindeki koyu vernik tabakasi yuzunden yanlislikla Gece Devriyesi adiyla anilmistir ve Hollanda Altin Cagi'nin en unlu eserlerinden biridir.",
+ "detaylar": [
+  {
+   "baslik": "Kaptan Frans Banninck Cocq",
+   "metin": "Siyah giysisi ve kirmizi kuskagiyla tablonun merkezinde yer alan kaptan, birligine harekete gecme emirini vermektedir.",
+   "kutu": [
+    443,
+    340,
+    997,
+    563
+   ]
+  },
+  {
+   "baslik": "Tegmen Willem van Ruytenburch",
+   "metin": "Kaptanin hemen yaninda duran tegmen, tamamen sari rengin hakim oldugu kiyafeti ve beyaz kuskagiyla dikkat ceker.",
+   "kutu": [
+    482,
+    552,
+    984,
+    693
+   ]
+  },
+  {
+   "baslik": "Kucuk Kiz ve Amblem",
+   "metin": "Kaptanin arkasinda parlayan isigin altinda gorunen kucuk kiz, kemerindeki olu tavukla milis birliginin geleneksel amblemini tasir.",
+   "kutu": [
+    583,
+    243,
+    893,
+    350
+   ]
+  },
+  {
+   "baslik": "Sancaktar ve Bayrak",
+   "metin": "Tablonun sol ust kisminda yer alan sancaktar, birligin renkli buyuk bayragini yukari kaldirmaktadir.",
+   "kutu": [
+    267,
+    137,
+    608,
+    237
+   ]
+  },
+  {
+   "baslik": "Davul Calan Adam",
+   "metin": "Sahnede sag alt tarafta yer alan ve davul calan muhafiz, hareketli kompozisyona ritim katar.",
+   "kutu": [
+    390,
+    898,
+    936,
+    1000
+   ]
+  },
+  {
+   "baslik": "Kirmizi Giysili Silahli Muhafiz",
+   "metin": "Sol on planda kirmizi giysisiyle tufegini tutan muhafiz, grubun hazirlik anini vurgular.",
+   "kutu": [
+    468,
+    128,
+    930,
+    273
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1302,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Night_Watch",
+  "commons": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false
+}

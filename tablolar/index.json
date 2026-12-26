@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "yildizli-gece",
+  "baslik": "Yıldızlı Gece",
+  "ressam": "Vincent van Gogh",
+  "yil": "1889",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "gece-devriyesi",
+  "baslik": "Gece Devriyesi",
+  "ressam": "Rembrandt van Rijn",
+  "yil": "1642",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "dunyevi-zevkler-bahcesi",
+  "baslik": "Dünyevi Zevkler Bahçesi",
+  "ressam": "Hieronymus Bosch",
+  "yil": "yaklaşık 1490-1510",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ }
+]

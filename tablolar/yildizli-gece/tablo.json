@@ -1,0 +1,80 @@
+{
+ "id": "yildizli-gece",
+ "baslik": "Yıldızlı Gece",
+ "baslik_orijinal": "The Starry Night",
+ "ressam": "Vincent van Gogh",
+ "yil": "1889",
+ "ozet": "Hollandali ressam Vincent van Gogh tarafindan 1889 yilinda yapilan Yildizli Gece, New York Modern Sanat Muzesi'nde sergilenmekte olup akil hastanesindeki odasinin penceresinden gorunen gokyuzunu ve hayali bir koyu gosterir.",
+ "hikaye": "Van Gogh bu eseri Saint-Remy-de-Provence'taki akil hastanesinde gonullu olarak kaldigi sirada yapmistir. Gokyuzunun hareketli ve dalgali yapisi sanatcinin duygusal calkantilarinin bir ifadesi olarak yorumlanir. Batis sanatinin en taninmis basyapitlarindan biri olan tablo, gunumuzde modern sanatin simgelerinden biridir.",
+ "detaylar": [
+  {
+   "baslik": "Parlak Hilal Ay",
+   "metin": "Tablonun sag ust kosesinde yer alan stilize edilmis hilal ay, gokyuzunu aydinlatan en buyuk ve dikkat cekici ogedir.",
+   "kutu": [
+    20,
+    770,
+    310,
+    960
+   ]
+  },
+  {
+   "baslik": "Dev Selvi Agaci",
+   "metin": "Sol on planda yukselen koyu renkli selvi agaci, olcegi abartilarak on plana cikarilmistir ve gokyuzune dogru uzanir.",
+   "kutu": [
+    50,
+    110,
+    950,
+    480
+   ]
+  },
+  {
+   "baslik": "Dalgali Gokyuzu",
+   "metin": "Ultramarin ve kobalt mavisi tonlarinin hakim oldugu gokyuzu, girdap seklindeki firca darbeleriyle hareketli bir gorunum sunar.",
+   "kutu": [
+    40,
+    250,
+    380,
+    680
+   ]
+  },
+  {
+   "baslik": "Karanlik Dalar",
+   "metin": "Koyun arkasinda yer alan mavi tonlarindaki dalgali daglar, pencerden gorunen Alpilles daglarini temsil eder.",
+   "kutu": [
+    540,
+    360,
+    680,
+    970
+   ]
+  },
+  {
+   "baslik": "Hayali Koy ve Kilise",
+   "metin": "Tablonun alt kismina yerlestirilen evler ve sivri kuleli kilise, gercekte pencereden gorunmeyen hayali bir eklemedir.",
+   "kutu": [
+    620,
+    400,
+    890,
+    610
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1277,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "commons": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Parlak Saban Yildizi",
+   "neden": "Görüntüde sadece etrafında geniş halkalar oluşturan parlak bir yıldız (Venüs) yer almaktadır; ancak açıklamada geçen selvi ağacı bu kırpılmış görselde görünmemektedir ve çelişki yaratmaktadır."
+  }
+ ],
+ "onaylandi": false
+}
