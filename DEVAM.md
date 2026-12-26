@@ -23,3 +23,7 @@ Tablo detaylara sırayla yakınlaşarak kısa Türkçe metinle anlatılır, sond
 2. 8 tabloyu kullanıcıyla gözden geçir (hepsinde onaylandi=false).
 3. Kalan 2 tablo: Sodom ve Gomore, Kaplumbağa Terbiyecisi. Sonra listeyi büyüt.
 4. Bildirim (yeni APK) en sona.
+
+## Otomatik liste doldurma (26.12.2026)
+- Üretilmemiş tablo 10'un altına inince gece çalışması yeni tablolar bulup tools/liste.json'a ekler.
+- Sahte yanıtlarla denendi; gerçek Gemini ve Vikipedi ile henüz denenmedi.

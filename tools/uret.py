@@ -29,6 +29,8 @@ KEY = os.environ.get("GEMINI_API_KEY", "")
 ADET = int(os.environ.get("ADET") or 3)
 MAX_KENAR = 1600
 MIN_KUTU = 80  # 0-1000 olcekte en az %8
+LISTE = os.path.join(KOK, "tools", "liste.json")
+LISTE_ALT_SINIR = 10  # uretilmemis tablo bunun altina inerse liste doldurulur
 
 
 def log(*a):
@@ -356,6 +358,81 @@ def dogrula(im, kayit, d):
     return gemini(parca, SEMA_KONTROL, sicaklik=0.0)
 
 
+# ---------------------------------------------------------------- listeyi doldurma
+SEMA_ONERI = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {a: {"type": "STRING"} for a in ("wiki", "baslik_tr", "ressam", "yil")},
+        "required": ["wiki", "baslik_tr", "ressam", "yil"],
+    },
+}
+
+
+def kimlik(s):
+    return re.sub(r"[^a-z0-9]+", "-", sade(s).lower()).strip("-")
+
+
+def oneri_kontrol(o, idler, basliklar):
+    """Oneri gercek, yeni ve kamu malu bir tablo ise liste kaydini, degilse None dondurur."""
+    kid = kimlik(o["baslik_tr"])
+    if not kid or kid in idler or o["wiki"].lower() in basliklar:
+        return None
+    s = wiki_sayfa(o["wiki"])  # sadece tam baslik; arama yok, benzer sayfa kabul edilmesin
+    if not s or not s.get("original") or s["title"].lower() in basliklar:
+        return None
+    metin = sade(s.get("extract") or "").lower()
+    soyad = sade(o["ressam"]).lower().split()[-1:]
+    if "paint" not in metin or not soyad or soyad[0] not in metin:
+        return None
+    if sade(s["title"]).lower() == sade(o["ressam"]).lower():
+        return None  # ressamin kendi maddesi
+    c = commons_bilgi(s["original"]["source"])
+    if not c or not c["kamu_malu"]:
+        return None
+    yil = re.search(r"\d{4}", o["yil"])
+    return {
+        "id": kid, "wiki": s["title"], "ara": "%s %s painting" % (o["ressam"], s["title"]),
+        "baslik_tr": tr_temizle(o["baslik_tr"]), "ressam": tr_temizle(o["ressam"]),
+        "yil": tr_temizle(o["yil"]) if yil and yil.group() in metin else "",
+    }
+
+
+def liste_doldur(liste):
+    bekleyen = sum(not os.path.exists(os.path.join(CIKTI, k["id"], "tablo.json")) for k in liste)
+    if bekleyen >= LISTE_ALT_SINIR:
+        return
+    log("Listede %d tablo kaldi, yeni tablo araniyor..." % bekleyen)
+    istem = (
+        "Dünya sanat tarihinden 15 ünlü tablo öner. Hepsi kamu malı olsun (ressamı en az 70 yıl önce "
+        "ölmüş) ve İngilizce Vikipedi'de kendi maddesi bulunsun. Aşağıdaki listedekileri önerme.\n"
+        "wiki: İngilizce Vikipedi madde başlığı (birebir). baslik_tr: Türkçe ad (Türkçe karakterlerle). "
+        "ressam: ressamın adı. yil: yapım yılı.\n\nLİSTEDEKİLER:\n"
+        + "\n".join(k["wiki"] for k in liste)
+    )
+    idler = {k["id"] for k in liste}
+    basliklar = {k["wiki"].lower() for k in liste}
+    eklenen = 0
+    for o in gemini([{"text": istem}], SEMA_ONERI, sicaklik=0.9):
+        try:
+            kayit = oneri_kontrol(o, idler, basliklar)
+        except Exception as e:
+            log("  oneri kontrol edilemedi:", o.get("wiki"), e)
+            continue
+        if not kayit:
+            log("  elendi:", o.get("wiki"))
+            continue
+        liste.append(kayit)
+        idler.add(kayit["id"])
+        basliklar.add(kayit["wiki"].lower())
+        eklenen += 1
+    if eklenen:
+        with open(LISTE, "w", encoding="utf-8") as f:
+            json.dump(liste, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    log("  listeye %d tablo eklendi" % eklenen)
+
+
 # ---------------------------------------------------------------- ana is
 def index_yaz(liste):
     satirlar = []
@@ -454,11 +531,15 @@ def main():
     if not KEY:
         log("HATA: GEMINI_API_KEY bulunamadi. Settings > Secrets and variables > Actions altina ekleyin.")
         sys.exit(1)
-    liste = json.load(open(os.path.join(KOK, "tools", "liste.json"), encoding="utf-8"))
+    liste = json.load(open(LISTE, encoding="utf-8"))
     os.makedirs(CIKTI, exist_ok=True)
     log("Model:", MODEL, "| hedef adet:", ADET)
 
     eskileri_duzelt(liste)
+    try:
+        liste_doldur(liste)
+    except Exception as e:
+        log("  liste doldurulamadi:", e)
     uretilen = denenen = 0
     for kayit in liste:
         if uretilen >= ADET:
