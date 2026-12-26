@@ -1,0 +1,82 @@
+[
+ {
+  "id": "yildizli-gece",
+  "wiki": "The Starry Night",
+  "ara": "Van Gogh Starry Night painting",
+  "baslik_tr": "Yıldızlı Gece",
+  "ressam": "Vincent van Gogh",
+  "yil": "1889"
+ },
+ {
+  "id": "inci-kupeli-kiz",
+  "wiki": "Girl with a Pearl Earring",
+  "ara": "Vermeer Girl with a Pearl Earring",
+  "baslik_tr": "İnci Küpeli Kız",
+  "ressam": "Johannes Vermeer",
+  "yil": "yaklaşık 1665"
+ },
+ {
+  "id": "gece-devriyesi",
+  "wiki": "The Night Watch",
+  "ara": "Rembrandt The Night Watch painting",
+  "baslik_tr": "Gece Devriyesi",
+  "ressam": "Rembrandt van Rijn",
+  "yil": "1642"
+ },
+ {
+  "id": "dunyevi-zevkler-bahcesi",
+  "wiki": "The Garden of Earthly Delights",
+  "ara": "Bosch Garden of Earthly Delights triptych",
+  "baslik_tr": "Dünyevi Zevkler Bahçesi",
+  "ressam": "Hieronymus Bosch",
+  "yil": "yaklaşık 1490-1510"
+ },
+ {
+  "id": "venusun-dogusu",
+  "wiki": "The Birth of Venus",
+  "ara": "Botticelli Birth of Venus painting",
+  "baslik_tr": "Venüs'ün Doğuşu",
+  "ressam": "Sandro Botticelli",
+  "yil": "yaklaşık 1485"
+ },
+ {
+  "id": "adem-in-yaratilisi",
+  "wiki": "The Creation of Adam",
+  "ara": "Michelangelo Creation of Adam fresco",
+  "baslik_tr": "Adem'in Yaratılışı",
+  "ressam": "Michelangelo",
+  "yil": "yaklaşık 1512"
+ },
+ {
+  "id": "sis-denizi-ustunde-gezgin",
+  "wiki": "Wanderer above the Sea of Fog",
+  "ara": "Friedrich Wanderer above the Sea of Fog",
+  "baslik_tr": "Sis Denizi Üstünde Gezgin",
+  "ressam": "Caspar David Friedrich",
+  "yil": "yaklaşık 1818"
+ },
+ {
+  "id": "medusa-nin-sali",
+  "wiki": "The Raft of the Medusa",
+  "ara": "Gericault Raft of the Medusa painting",
+  "baslik_tr": "Medusa'nın Salı",
+  "ressam": "Théodore Géricault",
+  "yil": "1818-1819"
+ },
+ {
+  "id": "sodom-ve-gomore",
+  "wiki": "The Destruction of Sodom and Gomorrah (Martin)",
+  "ara": "John Martin Destruction of Sodom and Gomorrah painting 1852",
+  "baslik_tr": "Sodom ve Gomore'nin Yıkılışı",
+  "ressam": "John Martin",
+  "yil": "1852"
+ },
+ {
+  "id": "kaplumbaga-terbiyecisi",
+  "wiki": "The Tortoise Trainer",
+  "ara": "Osman Hamdi Bey The Tortoise Trainer",
+  "baslik_tr": "Kaplumbağa Terbiyecisi",
+  "ressam": "Osman Hamdi Bey",
+  "yil": "1906"
+ }
+]

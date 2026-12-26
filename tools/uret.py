@@ -1,0 +1,404 @@
+#!/usr/bin/env python3
+"""Gunun Tablosu uretici.
+
+Her tablo icin:
+  1. Vikipedi'den tablo maddesini ve resmini bulur,
+  2. Wikimedia Commons'tan lisansi kontrol eder (sadece kamu malu) ve 1600 px resmi indirir,
+  3. Gemini'ye resmi + madde metnini verip Turkce hikaye ve detaylari (kutu koordinatlariyla) ister,
+  4. Her detayi, kirpilmis resme tekrar bakarak dogrulatir; uymayani eler,
+  5. tablolar/<id>/ klasorune tablo.json ve resim.jpg yazar, tablolar/index.json'u gunceller.
+"""
+import base64
+import io
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+
+import requests
+from PIL import Image
+
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CIKTI = os.path.join(KOK, "tablolar")
+UA = "gunun-tablosu/1.0 (kisisel sanat uygulamasi; GitHub Actions)"
+API = "https://generativelanguage.googleapis.com/v1beta"
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.5-pro"
+KEY = os.environ.get("GEMINI_API_KEY", "")
+ADET = int(os.environ.get("ADET") or 3)
+MAX_KENAR = 1600
+MIN_KUTU = 80  # 0-1000 olcekte en az %8
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+# ---------------------------------------------------------------- ag yardimcilari
+def get(url, **kw):
+    kw.setdefault("timeout", 60)
+    h = kw.pop("headers", {})
+    h["User-Agent"] = UA
+    for deneme in range(4):
+        try:
+            r = requests.get(url, headers=h, **kw)
+            if r.status_code in (429, 500, 502, 503):
+                raise RuntimeError("HTTP %d" % r.status_code)
+            r.raise_for_status()
+            return r
+        except Exception as e:
+            if deneme == 3:
+                raise
+            log("  ag hatasi (%s), tekrar deneniyor..." % e)
+            time.sleep(3 * (deneme + 1))
+
+
+def get_json(url, params=None):
+    return get(url, params=params).json()
+
+
+# ---------------------------------------------------------------- Vikipedi / Commons
+def wiki_sayfa(baslik):
+    d = get_json(
+        "https://en.wikipedia.org/w/api.php",
+        {
+            "action": "query", "format": "json", "formatversion": 2, "redirects": 1,
+            "titles": baslik, "prop": "pageimages|extracts", "piprop": "original",
+            "explaintext": 1, "exlimit": 1,
+        },
+    )
+    sayfalar = d.get("query", {}).get("pages", [])
+    if not sayfalar or sayfalar[0].get("missing"):
+        return None
+    return sayfalar[0]
+
+
+def wiki_bul(kayit):
+    s = wiki_sayfa(kayit["wiki"])
+    if not s or not s.get("original"):
+        log("  Vikipedi basligi bulunamadi, aramaya geciliyor:", kayit["ara"])
+        d = get_json(
+            "https://en.wikipedia.org/w/api.php",
+            {"action": "query", "format": "json", "formatversion": 2,
+             "list": "search", "srsearch": kayit["ara"], "srlimit": 3},
+        )
+        for sonuc in d.get("query", {}).get("search", []):
+            s = wiki_sayfa(sonuc["title"])
+            if s and s.get("original"):
+                log("  arama sonucu:", s["title"])
+                break
+        else:
+            return None
+    return s
+
+
+def commons_bilgi(resim_url):
+    dosya = urllib.parse.unquote(resim_url.rsplit("/", 1)[1])
+    d = get_json(
+        "https://commons.wikimedia.org/w/api.php",
+        {"action": "query", "format": "json", "formatversion": 2,
+         "titles": "File:" + dosya, "prop": "imageinfo",
+         "iiprop": "url|extmetadata|size", "iiurlwidth": MAX_KENAR},
+    )
+    sayfa = d["query"]["pages"][0]
+    ii = (sayfa.get("imageinfo") or [None])[0]
+    if not ii:
+        return None
+    meta = ii.get("extmetadata", {})
+    lisans = (meta.get("LicenseShortName", {}).get("value") or "") + " | " + (
+        meta.get("UsageTerms", {}).get("value") or "")
+    return {
+        "dosya": dosya,
+        "sayfa": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(dosya),
+        "indir": ii.get("thumburl") or ii["url"],
+        "lisans": lisans.strip(" |"),
+        "kamu_malu": bool(re.search(r"public domain|^pd|\bpd-|cc0|cc-zero|\bpd\b", lisans, re.I)),
+    }
+
+
+def resmi_indir(url):
+    r = get(url, timeout=120)
+    im = Image.open(io.BytesIO(r.content))
+    im = im.convert("RGB")
+    im.thumbnail((MAX_KENAR, MAX_KENAR))
+    return im
+
+
+def jpeg_bytes(im, kalite=88):
+    b = io.BytesIO()
+    im.save(b, "JPEG", quality=kalite, optimize=True)
+    return b.getvalue()
+
+
+# ---------------------------------------------------------------- Gemini
+def gemini(parcalar, sema, sicaklik=0.3):
+    govde = {
+        "contents": [{"parts": parcalar}],
+        "generationConfig": {
+            "temperature": sicaklik,
+            "responseMimeType": "application/json",
+            "responseSchema": sema,
+        },
+    }
+    url = "%s/models/%s:generateContent" % (API, MODEL)
+    for deneme in range(5):
+        r = requests.post(url, json=govde, timeout=300,
+                          headers={"x-goog-api-key": KEY, "User-Agent": UA})
+        if r.status_code in (429, 500, 503):
+            bekle = 10 * (deneme + 1)
+            log("  Gemini mesgul (%d), %d sn bekleniyor..." % (r.status_code, bekle))
+            time.sleep(bekle)
+            continue
+        if r.status_code == 404:
+            modelleri_yaz()
+            raise RuntimeError("Model bulunamadi: %s" % MODEL)
+        if r.status_code != 200:
+            raise RuntimeError("Gemini hatasi %d: %s" % (r.status_code, r.text[:400]))
+        d = r.json()
+        try:
+            metin = d["candidates"][0]["content"]["parts"][0]["text"]
+        except Exception:
+            raise RuntimeError("Gemini bos yanit verdi: %s" % json.dumps(d)[:400])
+        return json.loads(metin)
+    raise RuntimeError("Gemini cevap vermedi")
+
+
+def modelleri_yaz():
+    try:
+        r = requests.get(API + "/models", headers={"x-goog-api-key": KEY}, timeout=60,
+                         params={"pageSize": 200})
+        adlar = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+        log("Kullanilabilir modeller:", ", ".join(adlar))
+        log("GEMINI_MODEL degiskenine bunlardan birini yazin.")
+    except Exception as e:
+        log("Model listesi alinamadi:", e)
+
+
+SEMA_ANA = {
+    "type": "OBJECT",
+    "properties": {
+        "ozet": {"type": "STRING"},
+        "hikaye": {"type": "STRING"},
+        "detaylar": {
+            "type": "ARRAY",
+            "items": {
+                "type": "OBJECT",
+                "properties": {
+                    "baslik": {"type": "STRING"},
+                    "metin": {"type": "STRING"},
+                    "kutu": {"type": "ARRAY", "items": {"type": "INTEGER"}},
+                },
+                "required": ["baslik", "metin", "kutu"],
+            },
+        },
+    },
+    "required": ["ozet", "hikaye", "detaylar"],
+}
+
+SEMA_KONTROL = {
+    "type": "OBJECT",
+    "properties": {"uyuyor": {"type": "BOOLEAN"}, "neden": {"type": "STRING"}},
+    "required": ["uyuyor", "neden"],
+}
+
+
+def tr_temizle(s):
+    """Uygulama kurali: Turkce metinde 'â', 'î', 'û' yok."""
+    if not isinstance(s, str):
+        return s
+    for a, b in (("â", "a"), ("Â", "A"), ("î", "i"), ("Î", "İ"), ("û", "u"), ("Û", "U")):
+        s = s.replace(a, b)
+    return s.strip()
+
+
+def ana_istem(kayit, s, lisans):
+    kaynak_metin = (s.get("extract") or "")[:7000]
+    return """Sen bir sanat tarihcisisin. Ekteki resim su tablodur:
+Ad: %s
+(Vikipedi basligi: %s)
+
+Asagida bu tablo hakkinda Vikipedi maddesinin metni var. Bilgiyi once buna, sonra yerlesik sanat tarihi bilgisine dayandir.
+
+--- VIKIPEDI METNI ---
+%s
+--- METIN SONU ---
+
+GOREV: Turkce yaz. Bir sosyal medya sanat anlatimi gibi, ama dogru ve sade olsun.
+1) "ozet": tek cumle. Kim, ne zaman, nerede (muze) ve neyi gosteriyor.
+2) "hikaye": 3-4 cumle. Tablonun arka plani, onemi, neden bilinir.
+3) "detaylar": 5-7 adet. Resimde GERCEKTEN GORDUGUN ve izleyicinin ilgisini cekecek ayrintilar.
+   - "baslik": 2-4 kelime.
+   - "metin": 1-2 kisa cumle, en fazla 230 karakter. O ayrintinin ne oldugunu ve neden onemli ya da ilginc oldugunu soyle.
+   - "kutu": [ymin, xmin, ymax, xmax] seklinde 4 tamsayi, resmin tamamina gore 0 ile 1000 arasinda
+     (sol ust kose 0,0; sag alt kose 1000,1000). Kutu o ayrintiyi siki ama bagiyla birlikte cevrelesin.
+     Kutunun yuksekligi de genisligi de en az 100 olsun.
+   - Detaylari izleyicinin gozunu dolastiracak sirayla ver.
+
+KURALLAR:
+- Resimde gormedigin hicbir seyi yazma. Emin degilsen o detayi hic ekleme.
+- Tarih, isim, rakam uydurma. Metinde ve bildigin dogrularda olmayan bilgiyi yazma.
+- Yoruma dayali bilgiyi ("denir ki", "yorumlanir") diye belirt.
+- Turkcede "â", "î", "û" harflerini kullanma (a, i, u yaz).
+- Turkce karakterleri dogru yaz.""" % (kayit["baslik_tr"], s["title"], kaynak_metin)
+
+
+def kutu_duzelt(k):
+    try:
+        y1, x1, y2, x2 = [int(v) for v in k]
+    except Exception:
+        return None
+    y1, y2 = max(0, min(y1, y2)), min(1000, max(y1, y2))
+    x1, x2 = max(0, min(x1, x2)), min(1000, max(x1, x2))
+    if y2 - y1 < MIN_KUTU or x2 - x1 < MIN_KUTU:
+        return None
+    return [y1, x1, y2, x2]
+
+
+def kirp(im, kutu, pay=0.08):
+    w, h = im.size
+    y1, x1, y2, x2 = kutu
+    bw, bh = (x2 - x1) / 1000 * w, (y2 - y1) / 1000 * h
+    sol = max(0, int(x1 / 1000 * w - bw * pay))
+    ust = max(0, int(y1 / 1000 * h - bh * pay))
+    sag = min(w, int(x2 / 1000 * w + bw * pay))
+    alt = min(h, int(y2 / 1000 * h + bh * pay))
+    return im.crop((sol, ust, sag, alt))
+
+
+def dogrula(im, kayit, d):
+    kirpik = kirp(im, d["kutu"])
+    istem = (
+        "Bu goruntu, '%s' adli tablonun bir parcasidir. Bir editor su ayrinti aciklamasini yazdi:\n"
+        "Baslik: %s\nAciklama: %s\n\n"
+        "Sadece bu goruntuye bak. Aciklamada anlatilan sey bu parcada gercekten gorunuyor mu "
+        "ve aciklama goruntuyle celismiyor mu? Emin degilsen uyuyor=false de."
+        % (kayit["baslik_tr"], d["baslik"], d["metin"])
+    )
+    parca = [
+        {"text": istem},
+        {"inline_data": {"mime_type": "image/jpeg",
+                         "data": base64.b64encode(jpeg_bytes(kirpik)).decode()}},
+    ]
+    return gemini(parca, SEMA_KONTROL, sicaklik=0.0)
+
+
+# ---------------------------------------------------------------- ana is
+def index_yaz(liste):
+    satirlar = []
+    for k in liste:
+        yol = os.path.join(CIKTI, k["id"], "tablo.json")
+        if not os.path.exists(yol):
+            continue
+        t = json.load(open(yol, encoding="utf-8"))
+        satirlar.append({
+            "id": t["id"], "baslik": t["baslik"], "ressam": t["ressam"],
+            "yil": t["yil"], "onaylandi": t.get("onaylandi", False),
+            "detay_sayisi": len(t["detaylar"]),
+        })
+    with open(os.path.join(CIKTI, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(satirlar, f, ensure_ascii=False, indent=1)
+
+
+def tek_tablo(kayit):
+    log("\n=== %s ===" % kayit["baslik_tr"])
+    s = wiki_bul(kayit)
+    if not s:
+        raise RuntimeError("Vikipedi'de tablo veya resmi bulunamadi")
+    c = commons_bilgi(s["original"]["source"])
+    if not c:
+        raise RuntimeError("Commons dosya bilgisi alinamadi")
+    log("  resim:", c["dosya"], "| lisans:", c["lisans"])
+    if not c["kamu_malu"]:
+        raise RuntimeError("Lisans kamu malu gorunmuyor (%s), atlandi" % c["lisans"])
+
+    im = resmi_indir(c["indir"])
+    log("  indirildi: %dx%d" % im.size)
+
+    parca = [
+        {"text": ana_istem(kayit, s, c["lisans"])},
+        {"inline_data": {"mime_type": "image/jpeg",
+                         "data": base64.b64encode(jpeg_bytes(im)).decode()}},
+    ]
+    sonuc = gemini(parca, SEMA_ANA)
+
+    iyi, elenen = [], []
+    for d in sonuc.get("detaylar", []):
+        d["baslik"], d["metin"] = tr_temizle(d.get("baslik", "")), tr_temizle(d.get("metin", ""))
+        d["kutu"] = kutu_duzelt(d.get("kutu", []))
+        if not d["kutu"] or not d["baslik"] or not d["metin"]:
+            elenen.append((d.get("baslik"), "gecersiz kutu/metin"))
+            continue
+        k = dogrula(im, kayit, d)
+        time.sleep(1)
+        if k.get("uyuyor"):
+            iyi.append(d)
+        else:
+            elenen.append((d["baslik"], k.get("neden", "")))
+    log("  detay: %d kabul, %d elendi" % (len(iyi), len(elenen)))
+    for b, n in elenen:
+        log("    elendi:", b, "->", n)
+    if len(iyi) < 3:
+        raise RuntimeError("Yeterli dogrulanmis detay yok (%d)" % len(iyi))
+
+    klasor = os.path.join(CIKTI, kayit["id"])
+    os.makedirs(klasor, exist_ok=True)
+    with open(os.path.join(klasor, "resim.jpg"), "wb") as f:
+        f.write(jpeg_bytes(im, 85))
+
+    # ressam ve yil liste.json'dan gelir (modelin uydurmasina birakilmaz)
+    tablo = {
+        "id": kayit["id"],
+        "baslik": kayit["baslik_tr"],
+        "baslik_orijinal": s["title"],
+        "ressam": kayit.get("ressam", ""),
+        "yil": kayit.get("yil", ""),
+        "ozet": tr_temizle(sonuc["ozet"]),
+        "hikaye": tr_temizle(sonuc["hikaye"]),
+        "detaylar": iyi,
+        "resim": "resim.jpg",
+        "genislik": im.size[0],
+        "yukseklik": im.size[1],
+        "kaynak": {
+            "vikipedi": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(s["title"].replace(" ", "_")),
+            "commons": c["sayfa"],
+            "lisans": c["lisans"],
+        },
+        "uretim": {"model": MODEL, "tarih": time.strftime("%Y-%m-%d")},
+        "elenen_detaylar": [{"baslik": b, "neden": n} for b, n in elenen],
+        "onaylandi": False,
+    }
+    with open(os.path.join(klasor, "tablo.json"), "w", encoding="utf-8") as f:
+        json.dump(tablo, f, ensure_ascii=False, indent=1)
+    log("  yazildi:", klasor)
+
+
+def main():
+    if not KEY:
+        log("HATA: GEMINI_API_KEY bulunamadi. Settings > Secrets and variables > Actions altina ekleyin.")
+        sys.exit(1)
+    liste = json.load(open(os.path.join(KOK, "tools", "liste.json"), encoding="utf-8"))
+    os.makedirs(CIKTI, exist_ok=True)
+    log("Model:", MODEL, "| hedef adet:", ADET)
+
+    uretilen = denenen = 0
+    for kayit in liste:
+        if uretilen >= ADET:
+            break
+        if os.path.exists(os.path.join(CIKTI, kayit["id"], "tablo.json")):
+            continue
+        denenen += 1
+        try:
+            tek_tablo(kayit)
+            uretilen += 1
+        except Exception as e:
+            log("  HATA (%s): %s" % (kayit["id"], e))
+    index_yaz(liste)
+    log("\nBitti: %d tablo uretildi, %d denendi." % (uretilen, denenen))
+    if denenen and not uretilen:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

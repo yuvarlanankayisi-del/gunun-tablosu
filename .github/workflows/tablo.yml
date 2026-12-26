@@ -1,0 +1,45 @@
+name: Tablo uret
+
+on:
+  workflow_dispatch:
+    inputs:
+      adet:
+        description: "Kac yeni tablo uretilsin"
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Kutuphaneleri kur
+        run: pip install requests pillow
+
+      - name: Tablolari uret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          ADET: ${{ github.event.inputs.adet }}
+        run: python tools/uret.py
+
+      - name: Sonucu depoya kaydet
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tablolar
+          if git diff --cached --quiet; then
+            echo "Kaydedilecek degisiklik yok"
+          else
+            git commit -m "Yeni tablolar uretildi"
+            git push
+          fi
