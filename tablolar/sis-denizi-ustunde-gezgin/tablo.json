@@ -1,0 +1,85 @@
+{
+ "id": "sis-denizi-ustunde-gezgin",
+ "baslik": "Sis Denizi Üstünde Gezgin",
+ "baslik_orijinal": "Wanderer Above the Sea of Fog",
+ "ressam": "Caspar David Friedrich",
+ "yil": "yaklaşık 1818",
+ "ozet": "Alman sanatçı Caspar David Friedrich'in 1818 civarında yaptığı Sis Denizi Üstünde Gezgin tablosu, kayalık bir tepede sisler içindeki manzarayı seyreden sırtı dönük bir adamı gösterir ve Hamburg Kunsthalle'de sergilenmektedir.",
+ "hikaye": "Bu başyapıt, Romantizm akımının en bilinen ve temsil edici eserlerinden biridir. Tabloda sırtı dönük figür kullanma tekniği, izleyicinin kendini gezginin yerine koymasını ve doğanın yüceliği karşısında içsel bir yolculuğa çıkmasını sağlar. Eser, doğa ile insanın ilişkisini ve bireyin yalnızlığını yansıtan ikonik bir çalışmadır.",
+ "detaylar": [
+  {
+   "baslik": "Kaya Üzerindeki Gezgin",
+   "metin": "Ön planda kayalık bir çıkıntının üzerinde duran adam, koyu yeşil paltosu ve elindeki bastonuyla sisli manzaraya sırtı dönük olarak bakmaktadır.",
+   "kutu": [
+    323,
+    381,
+    742,
+    608
+   ]
+  },
+  {
+   "baslik": "Rüzgarda Dağınık Saçlar",
+   "metin": "Gezginin rüzgarda dalgalanan kumral saçları, yüksek bir zirvede esen soğuk dağ rüzgarını ve doğanın vahşi atmosferini hissettirir.",
+   "kutu": [
+    321,
+    453,
+    401,
+    533
+   ]
+  },
+  {
+   "baslik": "Sis Denizi ve Kayalıklar",
+   "metin": "Orta planda sis dalgaları arasından yükselen kayalık tepeler ve üzerlerindeki ormanlık alanlar manzaraya derinlik katar.",
+   "kutu": [
+    447,
+    78,
+    649,
+    412
+   ]
+  },
+  {
+   "baslik": "Uzak Dağ Silueti",
+   "metin": "Sol arkada sisin içinden soluk renklerle beliren büyük dağ kütlesi, manzaranın uçsuz bucaksızlığını gözler önüne serer.",
+   "kutu": [
+    287,
+    245,
+    413,
+    508
+   ]
+  },
+  {
+   "baslik": "Zirkelstein Kayalığı",
+   "metin": "Sağ arka planda ufukta dik bir şekilde yükselen karakteristik siluetiyle Zirkelstein kayalığı göze çarpar.",
+   "kutu": [
+    329,
+    712,
+    409,
+    807
+   ]
+  },
+  {
+   "baslik": "Bulutlu Gökyüzü",
+   "metin": "Tablonun üst kısmını kaplayan hafif bulutlu gökyüzü, ufuk çizgisiyle birleşerek resmin sakin ama gizemli atmosferini tamamlar.",
+   "kutu": [
+    0,
+    0,
+    314,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1247,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog",
+  "commons": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false
+}

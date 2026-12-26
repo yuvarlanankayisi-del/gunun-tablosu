@@ -1,0 +1,75 @@
+{
+ "id": "medusa-nin-sali",
+ "baslik": "Medusa'nın Salı",
+ "baslik_orijinal": "The Raft of the Medusa",
+ "ressam": "Théodore Géricault",
+ "yil": "1818-1819",
+ "ozet": "Fransız ressam Théodore Géricault'nun 1818-1819 yıllarında yaptığı Medusa'nın Salı tablosu, günümüzde Louvre Müzesi'nde sergilenmekte olup Medusa fırkateyninin batmasından sonra salda kalanların trajedisini ve kurtulma umudunu gösterir.",
+ "hikaye": "Tablo, 1816 yılında batan Medusa fırkateyninin mürettebatının derme çatma bir salda yaşadığı gerçek bir felaketi konu alır. On üç gün boyunca açlık, susuzluk ve yamyamlıkla mücadele eden kazazedelerin ufukta bir gemi görmesi anı resmedilmiştir. Fransız Romantizminin en önemli ve devasa ikonik eserlerinden biri olan bu tablo, sanatçının hastane morglarında yaptığı gerçekçi insan bedeni incelemeleriyle şekillenmiştir.",
+ "detaylar": [
+  {
+   "baslik": "Ufuktaki Kurtarma Gemisi",
+   "metin": "Ufuk çizgisine yakın sağ tarafta neredeyse seçilemeyen küçük nokta, saldakilerin kurtuluş umudu olan gemiyi simgeler.",
+   "kutu": [
+    390,
+    890,
+    480,
+    970
+   ]
+  },
+  {
+   "baslik": "Kurtuluş Sinyali Veren Adam",
+   "metin": "Fıçı üzerine çıkmış olan Afrikalı mürettebat Jean Charles, elindeki kumaşı sallayarak uzaktaki geminin dikkatini çekmeye çalışır.",
+   "kutu": [
+    110,
+    630,
+    580,
+    820
+   ]
+  },
+  {
+   "baslik": "Umutsuz Yaşlı Adam",
+   "metin": "Salın sol ön kısmında oturan yaşlı bir adam, bacakları üzerindeki cansız oğlunu tutarak derin bir keder ve çaresizlik içindedir.",
+   "kutu": [
+    510,
+    220,
+    800,
+    390
+   ]
+  },
+  {
+   "baslik": "Ön Plandaki Cansız Bedenler",
+   "metin": "Salın en önünde dalgaların arasında sürüklenmeye hazır cansız bedenler, felaketin ve ölümün ağırlığını gözler önüne serer.",
+   "kutu": [
+    630,
+    70,
+    950,
+    420
+   ]
+  },
+  {
+   "baslik": "Derme Çatma Yelken",
+   "metin": "Salın arkasında rüzgarla şişmiş büyük ve yıpranmış yelken, dalgaların arasında ilerlemeye çalışan salları ve yön arayışını gösterir.",
+   "kutu": [
+    20,
+    110,
+    480,
+    470
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1093,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+  "commons": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false
+}

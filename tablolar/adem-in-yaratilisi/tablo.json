@@ -1,0 +1,85 @@
+{
+ "id": "adem-in-yaratilisi",
+ "baslik": "Adem'in Yaratılışı",
+ "baslik_orijinal": "The Creation of Adam",
+ "ressam": "Michelangelo",
+ "yil": "yaklaşık 1512",
+ "ozet": "İtalyan sanatçı Michelangelo'nun 1508-1512 yılları arasında Sistina Şapeli tavanına yaptığı bu fresk, Tanrı'nın Adem'e hayat vermesini gösterir.",
+ "hikaye": "Papalığın isteğiyle yapılan bu eser, şapelin tavanındaki Genesis sahnelerinin en ünlülerindendir. Tanrı ve Adem'in birbirine uzanan elleri, sanat tarihinin en çok tekrarlanan ve bilinen imgelerinden biri haline gelmiştir.",
+ "detaylar": [
+  {
+   "baslik": "Uzanmış El",
+   "metin": "Adem'in yukarı uzanan eli, Tanrı'nın parmağıyla neredeyse temas edecek kadar yaklaşır ancak arada küçük bir boşluk kalır.",
+   "kutu": [
+    358,
+    304,
+    482,
+    384
+   ]
+  },
+  {
+   "baslik": "Tanri'nin Parmağı",
+   "metin": "Tanrı'nın sağ eli, hayat kıvılcımını aktarmak üzere Adem'e doğru uzatılmıştır.",
+   "kutu": [
+    372,
+    368,
+    497,
+    448
+   ]
+  },
+  {
+   "baslik": "Kırmızı Manto",
+   "metin": "Tanrı'yı ve melekleri saran kırmızı kumaş kütlesi, bazı araştırmacılar tarafından insan rahmine benzetilir.",
+   "kutu": [
+    69,
+    574,
+    693,
+    1000
+   ]
+  },
+  {
+   "baslik": "Adem'in Vücudu",
+   "metin": "Sol tarafta yer alan ilk insan Adem, yere uzanmış halde tamamen çıplak ve atıl bir pozisyondadır.",
+   "kutu": [
+    307,
+    1,
+    999,
+    474
+   ]
+  },
+  {
+   "baslik": "Melek Figürleri",
+   "metin": "Tanrı'yı çevreleyen kırmızı örtünün içinde, O'na eşlik eden melek benzeri figürler ve melek yüzleri yer alır.",
+   "kutu": [
+    114,
+    654,
+    396,
+    908
+   ]
+  },
+  {
+   "baslik": "Yesil Kumas Parçasi",
+   "metin": "Mantonun alt kısmından sarkan yeşil renkli kumaş şeridi, bazı yorumlara göre yeni kesilmiş bir göbek kordonunu simgeler.",
+   "kutu": [
+    542,
+    626,
+    882,
+    946
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 726,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
+  "commons": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false
+}

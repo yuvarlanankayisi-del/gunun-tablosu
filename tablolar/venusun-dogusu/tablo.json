@@ -1,0 +1,75 @@
+{
+ "id": "venusun-dogusu",
+ "baslik": "Venüs'ün Doğuşu",
+ "baslik_orijinal": "The Birth of Venus",
+ "ressam": "Sandro Botticelli",
+ "yil": "yaklaşık 1485",
+ "ozet": "Sandro Botticelli tarafindan 1480'lerde yapılan Venüs'ün Doğuşu tablosu Floransa'daki Uffizi Galerisi'nde sergilenmekte olup Venüs'ün denizden karaya çıkışını gösterir.",
+ "hikaye": "Büyük ölçekli ilk klasik mitoloji çıplak kadın figürlerinden biri olan bu eser, Rönesans'ın en ikonik başyapıtları arasında yer alır. Tablo, dönemin düğün kutlamaları ve neo-platonist fikirlerin etkisiyle şekillenmiştir. Batı sanatında insan anatomisinden ziyade Gotik kıvrımlara ve ritsel çizgilere odaklanan benzersiz bir üsluba sahiptir.",
+ "detaylar": [
+  {
+   "baslik": "Ruzgar Tanrisi ve Esisi",
+   "metin": "Sol üst köşede yer alan rüzgar tanrısı Zephyrus ve eşi, üfleyerek Venüs'ü karaya doğru taşır.",
+   "kutu": [
+    35,
+    17,
+    420,
+    480
+   ]
+  },
+  {
+   "baslik": "Deniz Kabugu",
+   "metin": "Venüs, tamamen büyümüş halde dev bir deniz kabuğunun içinde ayakta durmaktadır.",
+   "kutu": [
+    605,
+    230,
+    890,
+    670
+   ]
+  },
+  {
+   "baslik": "Venus'un Duruşu",
+   "metin": "Merkezde duran Venüs, antik heykellerden esinlenen pudica pozuyla utangaç bir şekilde bedenini kapatır.",
+   "kutu": [
+    90,
+    440,
+    860,
+    600
+   ]
+  },
+  {
+   "baslik": "Çiçekler ve Rüzgar",
+   "metin": "Hava akımıyla birlikte etrafa yayılan pembe güller tablonun hareketli ve masalsı havasını güçlendirir.",
+   "kutu": [
+    280,
+    200,
+    610,
+    470
+   ]
+  },
+  {
+   "baslik": "Karsilama Giysisi",
+   "metin": "Sağ taraftaki figür, Venüs'ü örtmek için çiçek desenli zengin bir pelerin uzatmaktadır.",
+   "kutu": [
+    115,
+    680,
+    885,
+    960
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1005,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Birth_of_Venus",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false
+}

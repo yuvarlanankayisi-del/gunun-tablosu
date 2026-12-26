@@ -22,5 +22,37 @@
   "yil": "yaklaşık 1490-1510",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "venusun-dogusu",
+  "baslik": "Venüs'ün Doğuşu",
+  "ressam": "Sandro Botticelli",
+  "yil": "yaklaşık 1485",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "adem-in-yaratilisi",
+  "baslik": "Adem'in Yaratılışı",
+  "ressam": "Michelangelo",
+  "yil": "yaklaşık 1512",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "sis-denizi-ustunde-gezgin",
+  "baslik": "Sis Denizi Üstünde Gezgin",
+  "ressam": "Caspar David Friedrich",
+  "yil": "yaklaşık 1818",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "medusa-nin-sali",
+  "baslik": "Medusa'nın Salı",
+  "ressam": "Théodore Géricault",
+  "yil": "1818-1819",
+  "onaylandi": false,
+  "detay_sayisi": 5
  }
 ]
