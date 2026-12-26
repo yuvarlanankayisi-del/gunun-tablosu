@@ -1,0 +1,76 @@
+{
+ "id": "izlenim-gun-dogumu",
+ "baslik": "İzlenim: Gün Doğumu",
+ "baslik_orijinal": "Impression, Sunrise",
+ "ressam": "Claude Monet",
+ "yil": "1872",
+ "ozet": "Claude Monet'in 1872 yılında yaptığı İzlenim: Gün Doğumu tablosu, sanatçının memleketi Le Havre limanını tasvir eder ve bugün Paris'teki Musée Marmottan Monet'de sergilenmektedir.",
+ "hikaye": "Monet bu tabloyu 1872 yılında memleketi olan Le Havre limanındaki sabah manzarasından yola çıkarak çizdi. Eser, 1874 yılında düzenlenen ilk İzlenimci sergide yer aldı ve eleştirmen Louis Leroy'un bu tablodan esinlenerek akıma 'İzlenimcilik' adını vermesiyle sanat tarihine geçti. Bu puslu ve serbest fırça darbeli tarz, geleneksel akademik resim anlayışına bir başkaldırı niteliği taşır.",
+ "detaylar": [
+  {
+   "baslik": "Kızıl Güneş",
+   "metin": "Tablonun merkezine yakın konumdaki parlak kızıl turuncu güneş, puslu mavi ve gri tonları arasındaki en dikkat çekici renktir.",
+   "kutu": [
+    267,
+    566,
+    347,
+    646
+   ]
+  },
+  {
+   "baslik": "Sudaki Kızıl Yansıma",
+   "metin": "Güneşin ışıltısı dalgalı suyun üzerinde kıvrılarak öndeki kayığa doğru uzanan kesik fırça darbeleriyle yansıtılmıştır.",
+   "kutu": [
+    504,
+    563,
+    893,
+    649
+   ]
+  },
+  {
+   "baslik": "Öndeki Küçük Kayık",
+   "metin": "Ön planda siluet halinde görülen kürekli teknedeki iki figür, kompozisyona derinlik katan odak noktalarındandır.",
+   "kutu": [
+    608,
+    417,
+    784,
+    532
+   ]
+  },
+  {
+   "baslik": "Limanın Endüstriyel Siluetleri",
+   "metin": "Arka planda sol tarafta yükselen direkler ve bacalar, limanın ticari ve sanayi yönünü simgeleyen yapılar olarak betimlenmiştir.",
+   "kutu": [
+    108,
+    126,
+    442,
+    421
+   ]
+  },
+  {
+   "baslik": "Sanatçının İmzası",
+   "metin": "Tablonun sol alt köşesinde Claude Monet'nin imzası ve yapım yılını belirten 72 ibaresi net bir şekilde seçilmektedir.",
+   "kutu": [
+    912,
+    44,
+    992,
+    248
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1241,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Impression%2C_Sunrise",
+  "commons": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

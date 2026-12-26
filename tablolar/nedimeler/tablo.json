@@ -1,0 +1,76 @@
+{
+ "id": "nedimeler",
+ "baslik": "Nedimeler",
+ "baslik_orijinal": "Las Meninas",
+ "ressam": "Diego Velázquez",
+ "yil": "1656",
+ "ozet": "Diego Velázquez tarafından 1656 yılında yapılan Nedimeler tablosu, Madrid'deki Prado Müzesi'nde sergilenmekte olup İspanya kraliyet sarayındaki bir anı gözler önüne serer.",
+ "hikaye": "Las Meninas, Batı resim sanatının en çok analiz edilen ve karmaşık kompozisyonlarından biridir. Tabloda İspanya Kralı IV. Philip'in beş yaşındaki kızı Infanta Margaret Theresa ve saraydaki maiyeti yer alır. Sanatçı Velázquez, sol tarafta büyük bir tuvalin başında kendi kendini de resme dahil etmiştir. Arka plandaki aynada ise kral ve kraliçenin yansımaları görülmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Sanatçının Kendisi",
+   "metin": "Sol tarafta devasa bir tuvalin arkasında duran kişi, tablonun ressamı Diego Velázquez'in kendisidir.",
+   "kutu": [
+    490,
+    156,
+    804,
+    321
+   ]
+  },
+  {
+   "baslik": "Infanta Margaret Theresa",
+   "metin": "Kompozisyonun merkezinde yer alan beş yaşındaki prenses, açık renkli elbisesiyle dikkat çeker.",
+   "kutu": [
+    631,
+    365,
+    921,
+    604
+   ]
+  },
+  {
+   "baslik": "Sadık Köpek",
+   "metin": "Ön planda sağda yere uzanmış duran köpek, tablonun sakin atmosferini tamamlayan figürlerdendir.",
+   "kutu": [
+    834,
+    597,
+    988,
+    921
+   ]
+  },
+  {
+   "baslik": "Arka Plandaki Ayna",
+   "metin": "Arka duvarda asılı duran küçük aynada, Kral IV. Philip ve Kraliçe Mariana'nın yansımaları yer alır.",
+   "kutu": [
+    504,
+    364,
+    621,
+    474
+   ]
+  },
+  {
+   "baslik": "Açık Kapıdaki Figür",
+   "metin": "Arka plandaki açık kapıdan merdivenlerde duran saray görevlisi ışığa doğru bakmaktadır.",
+   "kutu": [
+    525,
+    508,
+    663,
+    613
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1390,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Las_Meninas",
+  "commons": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

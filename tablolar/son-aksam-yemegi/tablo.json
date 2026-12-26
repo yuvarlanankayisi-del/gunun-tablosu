@@ -1,0 +1,71 @@
+{
+ "id": "son-aksam-yemegi",
+ "baslik": "Son Akşam Yemeği",
+ "baslik_orijinal": "The Last Supper (Leonardo)",
+ "ressam": "Leonardo da Vinci",
+ "yil": "1495-1498",
+ "ozet": "Leonardo da Vinci tarafindan 1495-1498 yillari arasinda Milano'daki Santa Maria delle Grazie manastirinda yapilan Son Aksam Yemekte, Ica'nin havarilerinden birinin ihanetini acikladigi ani gosterir.",
+ "hikaye": "Bu ünlü duvar resmi, Ludovico Sforza tarafından sipariş edilmiştir. Geleneksel fresk yöntemi yerine tempera ve farklı malzemeler kullanılması ve zamanla geçirdiği zarar ve restorasyonlar eserun bugünkü durumunu etkilemiştir. Mekan ve perspektif kullanımı yüksek rönesansa geçişin önemli bir örneğidir.",
+ "detaylar": [
+  {
+   "baslik": "Judas ve Peter",
+   "metin": "Judas karanlıkta ve geriye çekilmiş görünürken, Peter elinde bıçakla ve öfkeyle öne doğru eğilmektedir.",
+   "kutu": [
+    425,
+    260,
+    680,
+    440
+   ]
+  },
+  {
+   "baslik": "Merkezde İsa",
+   "metin": "İsa masanın tam ortasında sakin bir ifadeyle oturmakta ve dikkatleri üzerine çekmektedir.",
+   "kutu": [
+    390,
+    420,
+    685,
+    595
+   ]
+  },
+  {
+   "baslik": "Sağa Bakan Havariler",
+   "metin": "Thomas havaya kaldırdığı parmağıyle dikkat çekerken, Philip ve Yakup şaşkınlıkla tepki vermektedir.",
+   "kutu": [
+    400,
+    520,
+    675,
+    700
+   ]
+  },
+  {
+   "baslik": "Sağ Grup Havariler",
+   "metin": "En sağdaki Matthew, Jude Thaddeus ve Simon kendi aralarında tartışarak birbirlerine bakmaktadır.",
+   "kutu": [
+    415,
+    735,
+    685,
+    965
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 800,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Last_Supper_%28Leonardo%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Sol Grup Havariler",
+   "neden": "Açıklamada figürlerin ayakta durduğu belirtiliyor ancak görselde bu havariler masada oturur pozisyondadır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

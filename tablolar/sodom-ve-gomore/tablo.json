@@ -1,0 +1,86 @@
+{
+ "id": "sodom-ve-gomore",
+ "baslik": "Sodom ve Gomore'nin Yıkılışı",
+ "baslik_orijinal": "The Destruction of Sodom and Gomorrah",
+ "ressam": "John Martin",
+ "yil": "1852",
+ "ozet": "Ingiliz ressam John Martin tarafindan 1852 yilinda yapilan ve Newcastle upon Tyne'daki Laing Sanat Galerisi'nde bulunan bu tablo, Sodom ve Gomore'nin yikilisini gosterir.",
+ "hikaye": "Bu tablo, ilahi ceza olarak yikilan iki sehir hakkindaki biblical hikayeyi canlandirir. Sadece Lot ve kizlari bu felaketten kurtulmayi basarir. John Martin, kiyamet temali dramatik sahneleri ve siddetli kirmizi tonlariyla un salmistir.",
+ "detaylar": [
+  {
+   "baslik": "Kıyamet Gökyüzü",
+   "metin": "Gökyüzünde dönen fırtına bulutları ve şiddetli kırmızı tonlar, ressamın dramatik tarzını yansıtır.",
+   "kutu": [
+    0,
+    0,
+    500,
+    500
+   ]
+  },
+  {
+   "baslik": "Yıkılan Şehir",
+   "metin": "Alevler altında kalan binalar ve şehir kalıntıları, felaketin büyüklüğünü gözler önüne serer.",
+   "kutu": [
+    400,
+    150,
+    700,
+    500
+   ]
+  },
+  {
+   "baslik": "Kacan Figorler",
+   "metin": "Kayalık üzerinde güvenliğe doğru ilerleyen Lot ve kızları, yıkım sahnesinin sağ tarafında yer alır.",
+   "kutu": [
+    480,
+    670,
+    660,
+    790
+   ]
+  },
+  {
+   "baslik": "Yıldırım Düşerken",
+   "metin": "Gökyüzünden inen parlak yıldırım çizgisi, kompozisyona dramatik bir ışık ve hareket katar.",
+   "kutu": [
+    260,
+    530,
+    600,
+    740
+   ]
+  },
+  {
+   "baslik": "Uzaklardaki Mimari",
+   "metin": "Tablonun sağ arka planında yükselen yapılar ve kırmızı tonlardaki binalar dikkat çeker.",
+   "kutu": [
+    220,
+    830,
+    480,
+    990
+   ]
+  },
+  {
+   "baslik": "Ön Plandaki Kayalar",
+   "metin": "Ön planda uzanan karanlık ve engebeli kayalık zemin, izleyiciyi tablonun içine çeken bir derinlik yaratır.",
+   "kutu": [
+    600,
+    550,
+    990,
+    800
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1020,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Destruction_of_Sodom_and_Gomorrah",
+  "commons": "https://commons.wikimedia.org/wiki/File:John_Martin_-_Sodom_and_Gomorrah.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

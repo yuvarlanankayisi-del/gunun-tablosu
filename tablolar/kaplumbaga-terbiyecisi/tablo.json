@@ -1,0 +1,76 @@
+{
+ "id": "kaplumbaga-terbiyecisi",
+ "baslik": "Kaplumbağa Terbiyecisi",
+ "baslik_orijinal": "The Tortoise Trainer",
+ "ressam": "Osman Hamdi Bey",
+ "yil": "1906",
+ "ozet": "Osman Hamdi Bey'in 1906 yılında yaptığı Kaplumbağa Terbiyecisi tablosu, bugün İstanbul'daki Pera Müzesi'nde sergilenmekte olup geleneksel giysili yaşlı bir adamın kaplumbağaları eğitmeye çalışmasını göstermektedir.",
+ "hikaye": "Osman Hamdi Bey bu eseri Osmanlı İmparatorluğu'nun sosyal ve siyasi olarak çalkantılı olduğu bir dönemde yaratmıştır. Tabloda yer alan anaktornik figür ve kaplumbağalar, genellikle imparatorluğun yavaş ve etkisiz reform girişimlerine bir eleştiri veya satire olarak yorumlanır. Eser, sanatçının en bilinen ve en yüksek değere sahip tablolarından biridir.",
+ "detaylar": [
+  {
+   "baslik": "Kırmızı Giysi ve Sarık",
+   "metin": "Figür, işlemeli etek ucuna sahip uzun kırmızı bir giysi ve geleneksel bir sarık giymektedir.",
+   "kutu": [
+    223,
+    353,
+    936,
+    915
+   ]
+  },
+  {
+   "baslik": "Ney ve Davul",
+   "metin": "Adamın elinde geleneksel bir ney flütü bulunmakta ve sırtında nakkare adı verilen küçük bir davul taşımaktadır.",
+   "kutu": [
+    390,
+    483,
+    693,
+    977
+   ]
+  },
+  {
+   "baslik": "Yerdeki Kaplumbağalar",
+   "metin": "Yaşlı adamın etrafında, onun yerine yerde dağınık halde bulunan yeşil yaprakları yemeyi tercih eden kaplumbağalar yer alır.",
+   "kutu": [
+    816,
+    52,
+    990,
+    976
+   ]
+  },
+  {
+   "baslik": "Yazılı Kitabe",
+   "metin": "Pencereli kemer üstünde mavi çiniler üzerinde hat sanatıyla yazılmış Arapça bir kitabe yer almaktadır.",
+   "kutu": [
+    0,
+    24,
+    219,
+    870
+   ]
+  },
+  {
+   "baslik": "Yeşil Çini Duvarlar",
+   "metin": "Sahnede arka planda Bursa Yeşil Cami'nin harap olmuş üst odasına ait mavi ve yeşil tonlu çinili duvarlar görülmektedir.",
+   "kutu": [
+    215,
+    693,
+    401,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 855,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+  "commons": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

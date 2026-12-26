@@ -1,0 +1,76 @@
+{
+ "id": "buyuk-dalga",
+ "baslik": "Kanagawa'nın Büyük Dalgası",
+ "baslik_orijinal": "The Great Wave off Kanagawa",
+ "ressam": "Katsushika Hokusai",
+ "yil": "yaklaşık 1831",
+ "ozet": "Japon sanatçı Hokusai tarafından 1831 yılında üretilen ve dünya çapında farklı müzelerde korunan bu eser, fırtınalı bir denizde devasa bir dalgayı ve arka planda Fuji Dağı'nı gösterir.",
+ "hikaye": "Kanagawa'nın Büyük Dalgası, Edo döneminde Hokusai tarafından hazırlanan Fuji Dağı'nın Otuz Altı Görünümü serisinin ilk ve en ünlü eseridir. Prusya mavisi kullanımıyla Japon baskılarında devrim yaratan bu çalışma, geleneksel Japon stillerini Avrupa perspektifiyle birleştirir. Batı sanatını derinden etkileyen bu ahşap baskı, tüm sanat tarihinin en çok çoğaltılan görüntülerinden biri olarak kabul edilir.",
+ "detaylar": [
+  {
+   "baslik": "Devasa Devrilen Dalga",
+   "metin": "Kompozisyonun merkezinde yer alan bu dev dalga, pençeye benzer köpükleriyle dalgaların arasındaki tekneleri yutacak gibi durur.",
+   "kutu": [
+    36,
+    179,
+    646,
+    611
+   ]
+  },
+  {
+   "baslik": "Arka Planda Fuji Dağı",
+   "metin": "Dev dalganın altından görünen küçük ve sakin Fuji Dağı, eser boyunca devasa dalgayla tezat oluşturur.",
+   "kutu": [
+    631,
+    552,
+    755,
+    688
+   ]
+  },
+  {
+   "baslik": "Fırtınalı Denizdeki Tekneler",
+   "metin": "Dalgalar arasında savrulan oshiokuri-bune adındaki bu hızlı tekneler, balık taşımak için kullanılan geleneksel araçlardır.",
+   "kutu": [
+    504,
+    545,
+    804,
+    915
+   ]
+  },
+  {
+   "baslik": "Sol Üst Kösteki İmza",
+   "metin": "Sol üst köşedeki çerçeve içinde sanatçının seri adı ve Hokusai'nin imzası yer alır.",
+   "kutu": [
+    38,
+    37,
+    222,
+    117
+   ]
+  },
+  {
+   "baslik": "Köpüklü Su Damlacıkları",
+   "metin": "Dalganin tepesinden kopan köpükler, kar yagish gibi havada uçusarak arka plandaki Fuji Dagi'nin üzerine dogru serpilir.",
+   "kutu": [
+    500,
+    439,
+    638,
+    558
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1076,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

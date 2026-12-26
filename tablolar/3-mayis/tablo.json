@@ -1,0 +1,76 @@
+{
+ "id": "3-mayis",
+ "baslik": "3 Mayıs 1808",
+ "baslik_orijinal": "The Third of May 1808",
+ "ressam": "Francisco Goya",
+ "yil": "1814",
+ "ozet": "Francisco Goya tarafından 1814 yılında yapılan 3 Mayıs 1808 tablosu, İspanyol direnişçilerin kurşuna dizilmesini tasvir eder ve Madrid'deki Museo del Prado'da sergilenmektedir.",
+ "hikaye": "Bu eser, Napolyon'un Fransa'sının İspanya'yı işgaline karşı başlayan halk ayaklanmasının ardından yapılan idamları konu alır. Geleneksel savaş resimlerinden farklı olarak kahramanlığı değil, savaşın vahşetini ve acımasızlığını gözler önüne serer. Modern sanatın ilk büyük örneklerinden biri kabul edilen tablo, savaşın dehşetini simgeleyen zamansız bir başyapıttır.",
+ "detaylar": [
+  {
+   "baslik": "Aydınlık İçindeki Adam",
+   "metin": "Kollarni havaya kaldiran beyaz gomlekli ana figür, masumiyeti ve çaresizligi sembolize eder.",
+   "kutu": [
+    390,
+    160,
+    770,
+    420
+   ]
+  },
+  {
+   "baslik": "Karanlık Askerler",
+   "metin": "Sağ tarafta yüzleri gizlenen Fransız askerleri, kimliksiz ve acımasız bir katil makinesi gibi resmedilmiştir.",
+   "kutu": [
+    390,
+    530,
+    920,
+    930
+   ]
+  },
+  {
+   "baslik": "Aydınlatma Feneri",
+   "metin": "Askerlerin önündeki kare biçimli fener, sahneyi dramatik bir şekilde aydınlatarak dikkati kurbana çeker.",
+   "kutu": [
+    650,
+    560,
+    810,
+    650
+   ]
+  },
+  {
+   "baslik": "Kanlı Kurbanlar",
+   "metin": "Ön plandaki cansız bedenler ve yerdeki kan birikintisi, infazın acımasız sonucunu doğrudan gösterir.",
+   "kutu": [
+    720,
+    0,
+    940,
+    410
+   ]
+  },
+  {
+   "baslik": "Uzaktaki Şehir Silüeti",
+   "metin": "Arka planda karanlığa gömülen Madrid binaları ve kilise kulesi, olayların gece yarısı veya sabaha karşı geçtiğini gösterir.",
+   "kutu": [
+    200,
+    560,
+    360,
+    700
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1236,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
+  "commons": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

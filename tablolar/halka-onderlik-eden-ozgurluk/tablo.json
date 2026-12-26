@@ -1,0 +1,86 @@
+{
+ "id": "halka-onderlik-eden-ozgurluk",
+ "baslik": "Halka Yol Gösteren Özgürlük",
+ "baslik_orijinal": "Liberty Leading the People",
+ "ressam": "Eugène Delacroix",
+ "yil": "1830",
+ "ozet": "Eugene Delacroix'nün 1830 yılında yaptığı Halka Yol Gösteren Özgürlük tablosu Paris'teki Louvre Müzesi'nde sergilenmekte olup Temmuz Devrimi'ni simgelemektedir.",
+ "hikaye": "Sanatçı bu eseri 1830 Temmuz Devrimi'nden esinlenerek modern bir konu olarak resmetmiştir. Tablo, özgürlük kavramını simgeleyen bir kadın figürünün önderliğinde farklı toplumsal sınıflardan halkın barikatı aşıp ilerleyişini anlatır. Paris Salonu'nda sergilenen bu devrimci eser, Fransa'nın en tanınmış sembolik tablolarından biridir.",
+ "detaylar": [
+  {
+   "baslik": "Fransız Bayrağı",
+   "metin": "Özgürlük figürünün elinde tuttuğu üç renkli Fransız devrim bayrağı kompozisyonun merkezindedir.",
+   "kutu": [
+    0,
+    317,
+    203,
+    611
+   ]
+  },
+  {
+   "baslik": "Özgürlük Figürü",
+   "metin": "Yalınayak ve çıplak göğsüyle barikatın üzerinde yürüyen kadın figürü, devrimi ve özgürlüğü kişileştirir.",
+   "kutu": [
+    35,
+    439,
+    696,
+    680
+   ]
+  },
+  {
+   "baslik": "Silahlı Çocuk",
+   "metin": "Özgürlük figürünün yanında ellerinde tabancalarla koşan genç bir erkek çocuğu yer almaktadır.",
+   "kutu": [
+    189,
+    658,
+    762,
+    831
+   ]
+  },
+  {
+   "baslik": "Silindir Şapkalı Adam",
+   "metin": "Burjuva sınıfını temsil ettiği düşünülen silindir şapkalı ve ceketli erkek figürü tüfek taşımaktadır.",
+   "kutu": [
+    243,
+    169,
+    740,
+    362
+   ]
+  },
+  {
+   "baslik": "Öndeki Cesetler",
+   "metin": "Barikatın önünde ve yerde yatan cansız bedenler savaşın ve devrimin acı bedelini gözler önüne serer.",
+   "kutu": [
+    693,
+    385,
+    994,
+    996
+   ]
+  },
+  {
+   "baslik": "Notre Dame Kuleleri",
+   "metin": "Tablonun sağ arka planındaki sisin içinde Paris'in simgesi olan Notre Dame kuleleri ve küçük bir bayrak seçilir.",
+   "kutu": [
+    366,
+    837,
+    568,
+    994
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1280,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+  "commons": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

@@ -1,0 +1,71 @@
+{
+ "id": "mona-lisa",
+ "baslik": "Mona Lisa",
+ "baslik_orijinal": "Mona Lisa",
+ "ressam": "Leonardo da Vinci",
+ "yil": "yaklaşık 1503-1519",
+ "ozet": "Leonardo da Vinci tarafından 16. yüzyılın başında yapılan Mona Lisa, bugün Paris'teki Louvre Müzesi'nde sergilenmekte olup Lisa del Giocondo olduğu düşünülen yarım boy kadın portresini gösterir.",
+ "hikaye": "Tablo, Leonardo da Vinci'nin sfumato adı verilen yumuşak geçiş tekniği ve modelin gizemli gülüşüyle ün kazanmıştır. Geleneksel olarak Floransalı Lisa del Giocondo'yu betimlediği kabul edilir. 1911 yılındaki hırsızlık olayının ardından tüm dünyada benzeri görülmemiş bir popülerlik elde etmiştir.",
+ "detaylar": [
+  {
+   "baslik": "Koyu Renkli Peçe",
+   "metin": "Kişinin saçlarını örten ince, şeffaf ve koyu renkli peçe, portreye zarif bir derinlik katar.",
+   "kutu": [
+    50,
+    310,
+    520,
+    680
+   ]
+  },
+  {
+   "baslik": "Katlanmış Kollar",
+   "metin": "Modelin kollarını önünde kavuşturması, resmi daha sakin ve ölçülü bir kompozisyon haline getirir.",
+   "kutu": [
+    740,
+    220,
+    935,
+    580
+   ]
+  },
+  {
+   "baslik": "Uzak Arka Plan",
+   "metin": "Arka planda yer alan hayali manzara ve dağlar, hava perspektifi kullanılarak sisli ve uzak gösterilmiştir.",
+   "kutu": [
+    200,
+    70,
+    560,
+    290
+   ]
+  },
+  {
+   "baslik": "Manzara ve Köprü",
+   "metin": "Sağını ve solunu çevreleyen uzaktaki nehir ve küçük köprü, geniş doğal mekan hissiyatını güçlendirir.",
+   "kutu": [
+    220,
+    700,
+    550,
+    960
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1074,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Mona_Lisa",
+  "commons": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Gizemli Gulus",
+   "neden": "Görüntü Mona Lisa tablosunun yüz kısmını göstermektedir ancak açıklamadaki gülüşün farklı açılardan değiştiği iddiası bu tekil iki boyutlu görselden doğrudan doğrulanamaz ve çelişmektedir."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

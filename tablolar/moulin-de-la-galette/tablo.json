@@ -1,0 +1,71 @@
+{
+ "id": "moulin-de-la-galette",
+ "baslik": "Moulin de la Galette'de Dans",
+ "baslik_orijinal": "Bal du moulin de la Galette",
+ "ressam": "Pierre-Auguste Renoir",
+ "yil": "1876",
+ "ozet": "Fransız sanatçı Pierre-Auguste Renoir tarafından 1876 yılında yapılan ve Paris'teki Orsay Müzesi'nde sergilenen bu başyapıt, Montmartre'daki Moulin de la Galette'de pazar öğleden sonra eğlenen insanları gösterir.",
+ "hikaye": "Fransiz izlenimciliginin en unlu eserlerinden biri olan bu tablo, Paris'in isci sinifinin haftasonu eglencelerini canli bir atmosferde yansitir. Renoir, eseri gercekci bir an yakalamak icin acik havada, dogal isik altinda yapmistir. Tabloda sanatcinin arkadaslari ve cevredeki modeller yer almaktadir.",
+ "detaylar": [
+  {
+   "baslik": "Masa Başındaki Dostlar",
+   "metin": "Tablonun sağ alt kesiminde masada oturan kişiler arasında Renoir'ın arkadaşları ve ressamlar yer alıyor.",
+   "kutu": [
+    355,
+    592,
+    995,
+    995
+   ]
+  },
+  {
+   "baslik": "Asma Kat ve Işıklar",
+   "metin": "Arka plandaki ahşap yapının üzerindeki lambalar ve ağaçlar arasından süzülen güneş ışıkları sahneyi aydınlatıyor.",
+   "kutu": [
+    0,
+    0,
+    240,
+    995
+   ]
+  },
+  {
+   "baslik": "Bankta Oturan Kızlar",
+   "metin": "Ön plandaki bankta oturan mavi pembe çizgili elbiseli model ve yanındaki arkadaşları dikkat çekici bir grup oluşturuyor.",
+   "kutu": [
+    321,
+    335,
+    995,
+    650
+   ]
+  },
+  {
+   "baslik": "Kabalik ve Diger Dancers",
+   "metin": "Arka planda kalabalık bir şekilde dans eden ve sohbet eden diğer Parisli figürler görülmektedir.",
+   "kutu": [
+    160,
+    248,
+    545,
+    615
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1189,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette",
+  "commons": "https://commons.wikimedia.org/wiki/File:Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Dans Eden Cift",
+   "neden": "Açıklamada çiftin solda olduğu söyleniyor, ancak görüntüde pembe elbiseli kadın ve partneri ön planda ve sağ tarafa daha yakın bir konumda yer almaktadır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

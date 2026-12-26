@@ -1,0 +1,76 @@
+{
+ "id": "atina-okulu",
+ "baslik": "Atina Okulu",
+ "baslik_orijinal": "The School of Athens",
+ "ressam": "Raffaello",
+ "yil": "1509-1511",
+ "ozet": "Rönesans sanatçısı Raffaello tarafından 1509-1511 yılları arasında Vatikan Apostolik Sarayı'ndaki Stanze di Raffaello odalarına yapılan Atina Okulu freski, antik çağ filozoflarını ve bilim insanlarını bir araya getirmektedir.",
+ "hikaye": "Papa II. Julius'un siparişiyle yapılan bu eser, felsefeyi simgeleyen dönemin en önemli başyapıtlarındandır. Eser, antik yunan felsefesinin ve kültürünün avrupa'da yeniden doguşunu temsil eder. Resimde Platon ve Aristoteles merkezde yer alirken, pek cok antik donem dusunucu ustalarin tasvirleriyle bulusmustur.",
+ "detaylar": [
+  {
+   "baslik": "Merkezi Filozoflar",
+   "metin": "Tablonun tam ortasında gökyüzünü işaret eden Platon ve yeri gösteren Aristoteles yan yana durmaktadır.",
+   "kutu": [
+    396,
+    461,
+    608,
+    552
+   ]
+  },
+  {
+   "baslik": "Merdivendeki Düşünür",
+   "metin": "Merdivenlerin orta bölümünde tek başına oturan ve dalgın görünen figürün Heraklit olduğu düşünülmektedir.",
+   "kutu": [
+    573,
+    545,
+    664,
+    659
+   ]
+  },
+  {
+   "baslik": "Yerdeki Matematikçi",
+   "metin": "Sağ alt köşeye doğru eğilmiş, tahta üzerinde çizim yapan figürün Öklid olduğu kabul edilmektedir.",
+   "kutu": [
+    591,
+    674,
+    785,
+    781
+   ]
+  },
+  {
+   "baslik": "Sol Köşedeki Bilginler",
+   "metin": "Sol alt köşede kitaptan bilgi araştıran ve not alan kalabalık öğrenci grubu dikkati çekmektedir.",
+   "kutu": [
+    595,
+    178,
+    794,
+    335
+   ]
+  },
+  {
+   "baslik": "Aşık Yüzlü Figür",
+   "metin": "Sol kenarda beyaz cuberigi ve dogrudan izleyiciye bakan yuzuyle fark edilen gizemli bir karakter yer alir.",
+   "kutu": [
+    516,
+    266,
+    678,
+    346
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1242,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_School_of_Athens",
+  "commons": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

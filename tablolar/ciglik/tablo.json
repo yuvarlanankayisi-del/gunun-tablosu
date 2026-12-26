@@ -1,0 +1,76 @@
+{
+ "id": "ciglik",
+ "baslik": "Çığlık",
+ "baslik_orijinal": "The Scream",
+ "ressam": "Edvard Munch",
+ "yil": "1893",
+ "ozet": "Norvecli sanatci Edvard Munch tarafindan 1893 yilinda yapilan ve Oslo'daki Norveac Ulusal Muzesi'nde sergilenen Ciglik tablosu, varolusel korkuyu ve insanin ruhsal bunalimini simgelemektedir.",
+ "hikaye": "Norvecli sanatci Edvard Munch, gunbatimi sirasinda yuruyus yaparken gokyuzunun kan kirmizisina donustugunu ve dogadan gelen sonsuz bir ciglik hissettigini belirtmistir. Tablonun on yuzunde yer alan iskeletimsi ve aci icindeki figur, modern insanin evrensel kaygisini ve varolusel bunalimini temsil eder. Bu eser, disavurumculuk akiminin en bilinen ve simgesel yapitlarindan biri haline gelmistir.",
+ "detaylar": [
+  {
+   "baslik": "Kan Kırmızı Gökyüzü",
+   "metin": "Tablonun üst kısmını kaplayan dalgalı kırmızı ve turuncu tonları, sanatçının doğada hissettiği sonsuz çığlığı ve günbatımı manzarasını yansıtır.",
+   "kutu": [
+    0,
+    0,
+    310,
+    950
+   ]
+  },
+  {
+   "baslik": "Korku İçindeki Figür",
+   "metin": "On planda ellerini yanaklarina koymus, agzi acik iskeletimsi figur, varolusel korkunun ve saskinligin merkezidir.",
+   "kutu": [
+    480,
+    380,
+    1000,
+    630
+   ]
+  },
+  {
+   "baslik": "Ahşap Korkuluk",
+   "metin": "Sol taraftan başlayıp aşağı doğru uzanan çapraz korkuluk çizgileri, kompozisyona derinlik katar ve izleyicinin gözünü merkeze çeker.",
+   "kutu": [
+    420,
+    100,
+    990,
+    950
+   ]
+  },
+  {
+   "baslik": "Arkadaki Figürler",
+   "metin": "Korkuluğun yanında yürüyen iki siluet, sanatçının arkadaşlarını temsil eder ve ön plandaki yalnızlık hissiyatını güçlendirir.",
+   "kutu": [
+    320,
+    0,
+    550,
+    120
+   ]
+  },
+  {
+   "baslik": "Koyu Mavi Fjord",
+   "metin": "Arka planda kivrilarak akan koyu renkli su kutlesi ve koy sehir silueti Norvecli sanatcinin ilham aldigi Oslo gorunumunu olusturur.",
+   "kutu": [
+    230,
+    0,
+    480,
+    950
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1289,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Scream",
+  "commons": "https://commons.wikimedia.org/wiki/File:Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

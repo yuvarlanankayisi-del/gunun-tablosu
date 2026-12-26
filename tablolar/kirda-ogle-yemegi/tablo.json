@@ -1,0 +1,76 @@
+{
+ "id": "kirda-ogle-yemegi",
+ "baslik": "Kırda Öğle Yemeği",
+ "baslik_orijinal": "Le Déjeuner sur l'herbe",
+ "ressam": "Édouard Manet",
+ "yil": "1863",
+ "ozet": "Edouard Manet tarafindan 1863 yilinda yapilan Kirda Ogle Yemek tablosu, Paris'teki Musee d'Orsay'da sergilenmekte olup kirsal alanda piknik yapan giyinik iki erkek ve ciplak bir kadini gosterir.",
+ "hikaye": "Edouard Manet'nin bu unlu eseri, geleneksel akademik kurallari yikarak 1863 yilindaki unlu Salon des Refuses'de sergilenmistir. Giysi giymis erkeklerin yaninda yer alan ciplak kadin figuru ve izleyiciye yoneltilen dogrudan bakis doneminde buyuk bir tartisma ve nufuz yaratmistir. Tablo, modern sanatin dogusunde onemli bir baslangic olarak kabul edilir ve bugun sanat tarihinin en bilinen yapitlari arasindadir.",
+ "detaylar": [
+  {
+   "baslik": "Ciplak Kadin ve Bakis",
+   "metin": "On planda oturan ciplak kadin, dogrudan izleyiciye bakar ve geleneksel puruzsuz akademizmden farkli olarak sert bir isikla aydinlatilmistir.",
+   "kutu": [
+    432,
+    276,
+    814,
+    584
+   ]
+  },
+  {
+   "baslik": "Dandilik Erkek Figuru",
+   "metin": "Kadinla birlikte oturan ve koyu renkli sik kiyafetler giyen bu erkek figuru, Manet'nin cevresindeki gercek kisilerden esinlenerek resmedilmistir.",
+   "kutu": [
+    390,
+    363,
+    672,
+    597
+   ]
+  },
+  {
+   "baslik": "Konusan Erkek Figuru",
+   "metin": "Saga uzanmis olan ve kafasinda siyah duz bir sapka tasiyan erkek, el hareketleriyle kompozisyona dinamizm katar.",
+   "kutu": [
+    414,
+    403,
+    824,
+    898
+   ]
+  },
+  {
+   "baslik": "Sepet ve Meyveler",
+   "metin": "On planda yerde duran hasir sepet, meyveler, ekmek ve kiyafetler adeta bir olu doga tablosu gibi detayli sekilde yerlestirilmistir.",
+   "kutu": [
+    757,
+    196,
+    988,
+    419
+   ]
+  },
+  {
+   "baslik": "Arka Plandaki Kadin",
+   "metin": "Akarsuda yikanan hafif giyimli kadin figuru, on plandakilere gore olceksiz ve daha kaba bir firca darbesiyle boyanmistir.",
+   "kutu": [
+    318,
+    487,
+    472,
+    626
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1243,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l%27herbe",
+  "commons": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

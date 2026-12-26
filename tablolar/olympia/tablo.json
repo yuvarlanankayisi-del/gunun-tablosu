@@ -1,0 +1,86 @@
+{
+ "id": "olympia",
+ "baslik": "Olympia",
+ "baslik_orijinal": "Olympia (Manet)",
+ "ressam": "Édouard Manet",
+ "yil": "1863",
+ "ozet": "Edouard Manet'nin 1863 tarihli ünlü tablosu Olympia, yatakta uzanan çıplak bir kadını ve hizmetçisini gösterir, şimdi Paris'teki Orsay Müzesi'ndedir.",
+ "hikaye": "Tablo, ilk kez sergilendiginde izleyicide buyuk bir sok ve tartisma yaratmistir. Geleneksel mitolojik Venus figurlerinin aksine, cagirildigi donemin gercek bir Parisli fuzuresini yani cortesani konu alir. Sert isiklandirmasi ve dogrudan izleyiciye bakan meydan okuyucu bakislariyla akademik kanondan saparak modern sanatin milatrogundan biri kabul edilir.",
+ "detaylar": [
+  {
+   "baslik": "Karşıdan Bakan Yüz",
+   "metin": "Modelin doğrudan izleyiciye yönelen meydan okuyucu bakışları, dönemin salon sergisinde büyük bir skandala yol açmıştır.",
+   "kutu": [
+    185,
+    180,
+    370,
+    310
+   ]
+  },
+  {
+   "baslik": "Pembe Saç Tokası",
+   "metin": "Modelin saçına taktığı büyük pembe çiçek, dönemde zenginlik ve tenselliğin sembolleri arasında değerlendirilir.",
+   "kutu": [
+    195,
+    245,
+    285,
+    325
+   ]
+  },
+  {
+   "baslik": "Siyah Tasmalık",
+   "metin": "Boynundaki ince siyah kurdele, soluk teniyle kontrast oluşturarak tablonun provokatif atmosferini güçlendirir.",
+   "kutu": [
+    302,
+    215,
+    382,
+    310
+   ]
+  },
+  {
+   "baslik": "Çiçek Buketi",
+   "metin": "Hizmetçinin uzattığı kağıt sarılı çiçekler, bir müşteriden gelen hediye olarak yorumlanır.",
+   "kutu": [
+    290,
+    525,
+    515,
+    760
+   ]
+  },
+  {
+   "baslik": "Siyah Kedi",
+   "metin": "Yatağın ucundaki dik duran siyah kedi, geleneksel sadakat sembolü köpeğin yerine gece hayatını ve cinsel özgürlüğü simgeler.",
+   "kutu": [
+    410,
+    905,
+    730,
+    985
+   ]
+  },
+  {
+   "baslik": "Hizmetçi Figürü",
+   "metin": "Laure adlı modelin canlandırdığı siyah hizmetçi, beyaz kadının yanında dönem toplumsal dinamiklerini ve ırsal karşıtlıklarını yansıtır.",
+   "kutu": [
+    140,
+    530,
+    660,
+    890
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1083,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Olympia_%28Manet%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Olympia_-_Google_Art_ProjectFXD.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

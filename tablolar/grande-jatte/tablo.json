@@ -1,0 +1,81 @@
+{
+ "id": "grande-jatte",
+ "baslik": "Grande Jatte Adası'nda Pazar",
+ "baslik_orijinal": "A Sunday Afternoon on the Island of La Grande Jatte",
+ "ressam": "Georges Seurat",
+ "yil": "1884-1886",
+ "ozet": "Georges Seurat'ın 1884-1886 yılları arasında yaptığı bu dev tablosu, Chicago Sanat Enstitüsü'nde sergilenmekte olup Grande Jatte Adası'ndaki parkta dinlenen Parislileri gösterir.",
+ "hikaye": "Sanatçı, renkleri karıştırmak yerine yan yana küçük noktalar halinde uygulayarak optik karışım elde etmeyi amaçlamıştır. Divisionizm veya Pointillizm olarak bilinen bu teknik, neo-empresyonist akımın kurucu örneği olmasını sağlamıştır. Tablo, dönemin modern toplum yaşamını ve sınıf yapısını yansıtan anıtsal bir başyapıttır.",
+ "detaylar": [
+  {
+   "baslik": "Pipo İçen Adam",
+   "metin": "Ön planda uzanan bu adam rahat bir pozisyonda nehre bakmaktadır ve dönemin günlük kıyafetlerini giymektedir.",
+   "kutu": [
+    650,
+    13,
+    900,
+    307
+   ]
+  },
+  {
+   "baslik": "Tasmalı Maymun",
+   "metin": "Şık kadının yanında tasmasıyla duran bu küçük maymun, dönemin burjuva yaşam tarzının sırağan bir detayıdır.",
+   "kutu": [
+    805,
+    693,
+    905,
+    778
+   ]
+  },
+  {
+   "baslik": "Olta Atan Kadın",
+   "metin": "Sol kıyıda nehre olta uzatan bu kadın yer almaktadır. Bazı yorumculara göre bu detay o dönemki sosyal ilişkilere bir atıftır.",
+   "kutu": [
+    300,
+    64,
+    600,
+    144
+   ]
+  },
+  {
+   "baslik": "Turuncu Şemsiyeli Kadın",
+   "metin": "Kompozisyonun ortasında yer alan bu kadın, güneşten korunmak için dikkat çekici turuncu bir şemsiye taşımaktadır.",
+   "kutu": [
+    133,
+    438,
+    561,
+    542
+   ]
+  },
+  {
+   "baslik": "Nehirdeki Yelkenli",
+   "metin": "Arka plandaki Seine nehrinde süzülen bu beyaz yelkenli, tablonun sakin ve doğal atmosferini tamamlar.",
+   "kutu": [
+    140,
+    51,
+    256,
+    131
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1065,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+  "commons": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Bordo Elbiseli Çift",
+   "neden": "Açıklamada 'bordo elbiseli' olarak bahsedilen kadının elbisesi ve giysisi görselde siyah ve mavi tonlarındadır, bu nedenle açıklama görüntüyle çelişmektedir."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

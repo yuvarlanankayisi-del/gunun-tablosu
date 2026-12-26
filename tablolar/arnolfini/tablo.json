@@ -1,0 +1,96 @@
+{
+ "id": "arnolfini",
+ "baslik": "Arnolfini'nin Evlenmesi",
+ "baslik_orijinal": "Arnolfini Portrait",
+ "ressam": "Jan van Eyck",
+ "yil": "1434",
+ "ozet": "Jan van Eyck'in 1434 tarihli bu yağlı boya tablosu, Londra'daki National Gallery'de sergilenmekte olup tüccar Giovanni di Nicolao Arnolfini ve eşini ev içindeki bir odada göstermektedir.",
+ "hikaye": "Kuzey Rönesans'ının en karmaşık ve orijinal eserlerinden biri olan tablo, detaylardaki olağanüstü gerçekçilik ve yağlı boya tekniğinin ustaca kullanımıyla tanınır. Eserdeki figürlerin zengin kıyafetleri ve odadaki lüks eşyalar çiftin maddi zenginliğini yansıtır. Duvardaki dışbükey ayna ve sanatçının imzası gibi unsurlar dönemin sanat anlayışında çığır açmıştır.",
+ "detaylar": [
+  {
+   "baslik": "Pencere ve Portakallar",
+   "metin": "Sol taraftaki pencerenin önünde ve pervazda duran portakallar dönemin zenginliğini ve lüksünü gösterir.",
+   "kutu": [
+    26,
+    4,
+    520,
+    142
+   ]
+  },
+  {
+   "baslik": "Avize",
+   "metin": "Tavanda asılı duran büyük pirinç avize, odanın zenginliğini ve dönemin işçilik kalitesini gözler önüne serer.",
+   "kutu": [
+    0,
+    375,
+    218,
+    514
+   ]
+  },
+  {
+   "baslik": "Konveks Ayna",
+   "metin": "Arka duvardaki dışbükey ayna, odanın tamamını ve yansımadaki iki kişiyi göstererek mekan algısını genişletir.",
+   "kutu": [
+    215,
+    411,
+    355,
+    584
+   ]
+  },
+  {
+   "baslik": "Sanatçının İmzası",
+   "metin": "Aynanın hemen üstündeki duvarda ressam Jan van Eyck'in 1434 tarihli imzası yer almaktadır.",
+   "kutu": [
+    178,
+    461,
+    258,
+    549
+   ]
+  },
+  {
+   "baslik": "Kırmızı Yatak",
+   "metin": "Arka planda yer alan kırmızı perdeli büyük yatak, o dönemin moda anlayışında resepsiyon odalarının önemli bir parçasıydı.",
+   "kutu": [
+    0,
+    712,
+    735,
+    989
+   ]
+  },
+  {
+   "baslik": "Küçük Koyun Köpeği",
+   "metin": "Çiftin ayakları dibindeki küçük köpek sadakatin ve zengin ev yaşamının bir sembolü olarak tasvir edilmiştir.",
+   "kutu": [
+    818,
+    356,
+    986,
+    570
+   ]
+  },
+  {
+   "baslik": "Ahşap Nalınlar",
+   "metin": "Sol alt köşede duran ahşap nalınlar, mekanın içindeki günlük yaşam detaylarını vurgular.",
+   "kutu": [
+    852,
+    0,
+    984,
+    150
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1169,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+  "commons": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_%281434%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

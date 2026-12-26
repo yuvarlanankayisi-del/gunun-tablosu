@@ -62,5 +62,133 @@
   "yil": "1818-1819",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "sodom-ve-gomore",
+  "baslik": "Sodom ve Gomore'nin Yıkılışı",
+  "ressam": "John Martin",
+  "yil": "1852",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "kaplumbaga-terbiyecisi",
+  "baslik": "Kaplumbağa Terbiyecisi",
+  "ressam": "Osman Hamdi Bey",
+  "yil": "1906",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "mona-lisa",
+  "baslik": "Mona Lisa",
+  "ressam": "Leonardo da Vinci",
+  "yil": "yaklaşık 1503-1519",
+  "onaylandi": false,
+  "detay_sayisi": 4
+ },
+ {
+  "id": "son-aksam-yemegi",
+  "baslik": "Son Akşam Yemeği",
+  "ressam": "Leonardo da Vinci",
+  "yil": "1495-1498",
+  "onaylandi": false,
+  "detay_sayisi": 4
+ },
+ {
+  "id": "atina-okulu",
+  "baslik": "Atina Okulu",
+  "ressam": "Raffaello",
+  "yil": "1509-1511",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "arnolfini",
+  "baslik": "Arnolfini'nin Evlenmesi",
+  "ressam": "Jan van Eyck",
+  "yil": "1434",
+  "onaylandi": false,
+  "detay_sayisi": 7
+ },
+ {
+  "id": "nedimeler",
+  "baslik": "Nedimeler",
+  "ressam": "Diego Velázquez",
+  "yil": "1656",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "buyuk-dalga",
+  "baslik": "Kanagawa'nın Büyük Dalgası",
+  "ressam": "Katsushika Hokusai",
+  "yil": "yaklaşık 1831",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "halka-onderlik-eden-ozgurluk",
+  "baslik": "Halka Yol Gösteren Özgürlük",
+  "ressam": "Eugène Delacroix",
+  "yil": "1830",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "3-mayis",
+  "baslik": "3 Mayıs 1808",
+  "ressam": "Francisco Goya",
+  "yil": "1814",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "ciglik",
+  "baslik": "Çığlık",
+  "ressam": "Edvard Munch",
+  "yil": "1893",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "kirda-ogle-yemegi",
+  "baslik": "Kırda Öğle Yemeği",
+  "ressam": "Édouard Manet",
+  "yil": "1863",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "olympia",
+  "baslik": "Olympia",
+  "ressam": "Édouard Manet",
+  "yil": "1863",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "izlenim-gun-dogumu",
+  "baslik": "İzlenim: Gün Doğumu",
+  "ressam": "Claude Monet",
+  "yil": "1872",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "moulin-de-la-galette",
+  "baslik": "Moulin de la Galette'de Dans",
+  "ressam": "Pierre-Auguste Renoir",
+  "yil": "1876",
+  "onaylandi": false,
+  "detay_sayisi": 4
+ },
+ {
+  "id": "grande-jatte",
+  "baslik": "Grande Jatte Adası'nda Pazar",
+  "ressam": "Georges Seurat",
+  "yil": "1884-1886",
+  "onaylandi": false,
+  "detay_sayisi": 5
  }
 ]
