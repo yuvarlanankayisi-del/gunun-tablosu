@@ -24,7 +24,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CIKTI = os.path.join(KOK, "tablolar")
 UA = "gunun-tablosu/1.0 (https://github.com/yuvarlanankayisi-del/gunun-tablosu; kisisel sanat uygulamasi) python-requests"
 API = "https://generativelanguage.googleapis.com/v1beta"
-MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.5-pro"
+MODEL = os.environ.get("GEMINI_MODEL") or "gemini-pro-latest"
 KEY = os.environ.get("GEMINI_API_KEY", "")
 ADET = int(os.environ.get("ADET") or 3)
 MAX_KENAR = 1600
@@ -166,6 +166,7 @@ def gemini(parcalar, sema, sicaklik=0.3):
             time.sleep(bekle)
             continue
         if r.status_code == 404:
+            log("  404 cevabi:", r.text[:300])
             modelleri_yaz()
             raise RuntimeError("Model bulunamadi: %s" % MODEL)
         if r.status_code != 200:
