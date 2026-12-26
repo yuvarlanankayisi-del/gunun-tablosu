@@ -260,16 +260,50 @@ KURALLAR:
 - Şapkalı a, i, u harflerini kullanma.""" % (kayit["baslik_tr"], s["title"], kaynak_metin)
 
 
-def turkce_mi(metin):
-    """Turkce karakterleri dusurulmus metni yakalar (ı, ş, ğ orani)."""
-    return sum(metin.count(c) for c in "ığşİĞŞ") >= len(metin) * 0.03
+def sade(s):
+    """Turkce harfleri ASCII'ye indirger; duzeltme baska bir sey degistirmis mi diye karsilastirmak icin."""
+    return s.translate(str.maketrans("çğıöşüÇĞİÖŞÜâîûÂÎÛ", "cgiosuCGIOSUaiuAIU"))
 
 
-def tablo_tamam(yol):
-    if not os.path.exists(yol):
+def imla_duzelt(t):
+    """Eksik Turkce karakterleri ekletir. Harf isareti disinda degisen cevap kabul edilmez."""
+    yerler = [(t, "ozet"), (t, "hikaye")] + [(d, a) for d in t["detaylar"] for a in ("baslik", "metin")]
+    eski = [o[a] for o, a in yerler]
+    istem = (
+        "Aşağıdaki JSON listesindeki Türkçe metinlerde bazı harflerin noktaları ve işaretleri eksik "
+        "(c/ç, g/ğ, i/ı, I/İ, o/ö, s/ş, u/ü). Yalnızca bu harfleri düzelt. Başka hiçbir şeyi değiştirme, "
+        "sırayı ve eleman sayısını koru.\n\n" + json.dumps(eski, ensure_ascii=False)
+    )
+    yeni = gemini([{"text": istem}], {"type": "ARRAY", "items": {"type": "STRING"}}, sicaklik=0.0)
+    if len(yeni) != len(eski):
+        log("  imla: eleman sayisi uyusmadi")
         return False
-    t = json.load(open(yol, encoding="utf-8"))
-    return turkce_mi(" ".join([t["ozet"], t["hikaye"]] + [d["metin"] for d in t["detaylar"]]))
+    for (o, a), e, y in zip(yerler, eski, yeni):
+        y = tr_temizle(y)
+        if sade(y) == sade(e):
+            o[a] = y
+        else:
+            log("  imla: metin degistigi icin atlandi:", e[:50])
+    t["imla_duzeltildi"] = True
+    return True
+
+
+def eskileri_duzelt(liste):
+    for k in liste:
+        yol = os.path.join(CIKTI, k["id"], "tablo.json")
+        if not os.path.exists(yol):
+            continue
+        t = json.load(open(yol, encoding="utf-8"))
+        if t.get("imla_duzeltildi"):
+            continue
+        log("imla duzeltiliyor:", k["id"])
+        try:
+            if imla_duzelt(t):
+                with open(yol, "w", encoding="utf-8") as f:
+                    json.dump(t, f, ensure_ascii=False, indent=1)
+        except Exception as e:
+            log("  HATA (imla %s): %s" % (k["id"], e))
+        time.sleep(5)
 
 
 def kutu_duzelt(k):
@@ -359,13 +393,7 @@ def tek_tablo(kayit):
         {"inline_data": {"mime_type": "image/jpeg",
                          "data": base64.b64encode(jpeg_bytes(im)).decode()}},
     ]
-    for _ in range(3):
-        sonuc = gemini(parca, SEMA_ANA)
-        if turkce_mi(" ".join([sonuc["ozet"], sonuc["hikaye"]] + [d.get("metin", "") for d in sonuc.get("detaylar", [])])):
-            break
-        log("  metinde Turkce karakter eksik, yeniden isteniyor...")
-    else:
-        raise RuntimeError("Turkce karakterli metin alinamadi")
+    sonuc = gemini(parca, SEMA_ANA)
 
     iyi, elenen = [], []
     for d in sonuc.get("detaylar", []):
@@ -413,6 +441,10 @@ def tek_tablo(kayit):
         "elenen_detaylar": [{"baslik": b, "neden": n} for b, n in elenen],
         "onaylandi": False,
     }
+    try:
+        imla_duzelt(tablo)
+    except Exception as e:
+        log("  imla duzeltilemedi:", e)
     with open(os.path.join(klasor, "tablo.json"), "w", encoding="utf-8") as f:
         json.dump(tablo, f, ensure_ascii=False, indent=1)
     log("  yazildi:", klasor)
@@ -426,11 +458,12 @@ def main():
     os.makedirs(CIKTI, exist_ok=True)
     log("Model:", MODEL, "| hedef adet:", ADET)
 
+    eskileri_duzelt(liste)
     uretilen = denenen = 0
     for kayit in liste:
         if uretilen >= ADET:
             break
-        if tablo_tamam(os.path.join(CIKTI, kayit["id"], "tablo.json")):
+        if os.path.exists(os.path.join(CIKTI, kayit["id"], "tablo.json")):
             continue
         denenen += 1
         time.sleep(3)
