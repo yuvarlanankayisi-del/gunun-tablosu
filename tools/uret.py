@@ -231,33 +231,45 @@ def tr_temizle(s):
 
 def ana_istem(kayit, s, lisans):
     kaynak_metin = (s.get("extract") or "")[:7000]
-    return """Sen bir sanat tarihcisisin. Ekteki resim su tablodur:
+    return """Sen bir sanat tarihçisisin. Ekteki resim şu tablodur:
 Ad: %s
-(Vikipedi basligi: %s)
+(Vikipedi başlığı: %s)
 
-Asagida bu tablo hakkinda Vikipedi maddesinin metni var. Bilgiyi once buna, sonra yerlesik sanat tarihi bilgisine dayandir.
+Aşağıda bu tablo hakkında Vikipedi maddesinin metni var. Bilgiyi önce buna, sonra yerleşik sanat tarihi bilgisine dayandır.
 
---- VIKIPEDI METNI ---
+--- VİKİPEDİ METNİ ---
 %s
---- METIN SONU ---
+--- METİN SONU ---
 
-GOREV: Turkce yaz. Bir sosyal medya sanat anlatimi gibi, ama dogru ve sade olsun.
-1) "ozet": tek cumle. Kim, ne zaman, nerede (muze) ve neyi gosteriyor.
-2) "hikaye": 3-4 cumle. Tablonun arka plani, onemi, neden bilinir.
-3) "detaylar": 5-7 adet. Resimde GERCEKTEN GORDUGUN ve izleyicinin ilgisini cekecek ayrintilar.
+GÖREV: Türkçe yaz. Bir sosyal medya sanat anlatımı gibi, ama doğru ve sade olsun.
+1) "ozet": tek cümle. Kim, ne zaman, nerede (müze) ve neyi gösteriyor.
+2) "hikaye": 3-4 cümle. Tablonun arka planı, önemi, neden bilinir.
+3) "detaylar": 5-7 adet. Resimde GERÇEKTEN GÖRDÜĞÜN ve izleyicinin ilgisini çekecek ayrıntılar.
    - "baslik": 2-4 kelime.
-   - "metin": 1-2 kisa cumle, en fazla 230 karakter. O ayrintinin ne oldugunu ve neden onemli ya da ilginc oldugunu soyle.
-   - "kutu": [ymin, xmin, ymax, xmax] seklinde 4 tamsayi, resmin tamamina gore 0 ile 1000 arasinda
-     (sol ust kose 0,0; sag alt kose 1000,1000). Kutu o ayrintiyi siki ama bagiyla birlikte cevrelesin.
-     Kutunun yuksekligi de genisligi de en az 100 olsun.
-   - Detaylari izleyicinin gozunu dolastiracak sirayla ver.
+   - "metin": 1-2 kısa cümle, en fazla 230 karakter. O ayrıntının ne olduğunu ve neden önemli ya da ilginç olduğunu söyle.
+   - "kutu": [ymin, xmin, ymax, xmax] şeklinde 4 tamsayı, resmin tamamına göre 0 ile 1000 arasında
+     (sol üst köşe 0,0; sağ alt köşe 1000,1000). Kutu o ayrıntıyı sıkı ama bağlamıyla birlikte çevrelesin.
+     Kutunun yüksekliği de genişliği de en az 100 olsun.
+   - Detayları izleyicinin gözünü dolaştıracak sırayla ver.
 
 KURALLAR:
-- Resimde gormedigin hicbir seyi yazma. Emin degilsen o detayi hic ekleme.
-- Tarih, isim, rakam uydurma. Metinde ve bildigin dogrularda olmayan bilgiyi yazma.
-- Yoruma dayali bilgiyi ("denir ki", "yorumlanir") diye belirt.
-- Turkcede "â", "î", "û" harflerini kullanma (a, i, u yaz).
-- Turkce karakterleri dogru yaz.""" % (kayit["baslik_tr"], s["title"], kaynak_metin)
+- Resimde görmediğin hiçbir şeyi yazma. Emin değilsen o detayı hiç ekleme.
+- Tarih, isim, rakam uydurma. Metinde ve bildiğin doğrularda olmayan bilgiyi yazma.
+- Yoruma dayalı bilgiyi ("denir ki", "yorumlanır") diye belirt.
+- Türkçe karakterleri (ç, ğ, ı, İ, ö, ş, ü) MUTLAKA kullan. "gokyuzu" değil "gökyüzü" yaz.
+- Şapkalı a, i, u harflerini kullanma.""" % (kayit["baslik_tr"], s["title"], kaynak_metin)
+
+
+def turkce_mi(metin):
+    """Turkce karakterleri dusurulmus metni yakalar (ı, ş, ğ orani)."""
+    return sum(metin.count(c) for c in "ığşİĞŞ") >= len(metin) * 0.03
+
+
+def tablo_tamam(yol):
+    if not os.path.exists(yol):
+        return False
+    t = json.load(open(yol, encoding="utf-8"))
+    return turkce_mi(" ".join([t["ozet"], t["hikaye"]] + [d["metin"] for d in t["detaylar"]]))
 
 
 def kutu_duzelt(k):
@@ -267,8 +279,18 @@ def kutu_duzelt(k):
         return None
     y1, y2 = max(0, min(y1, y2)), min(1000, max(y1, y2))
     x1, x2 = max(0, min(x1, x2)), min(1000, max(x1, x2))
-    if y2 - y1 < MIN_KUTU or x2 - x1 < MIN_KUTU:
+    if y2 <= y1 or x2 <= x1:
         return None
+
+    def buyut(a, b):
+        # kucuk kutuyu elemek yerine ortasindan buyut
+        if b - a >= MIN_KUTU:
+            return a, b
+        a = max(0, min(1000 - MIN_KUTU, (a + b - MIN_KUTU) // 2))
+        return a, a + MIN_KUTU
+
+    y1, y2 = buyut(y1, y2)
+    x1, x2 = buyut(x1, x2)
     return [y1, x1, y2, x2]
 
 
@@ -286,10 +308,10 @@ def kirp(im, kutu, pay=0.08):
 def dogrula(im, kayit, d):
     kirpik = kirp(im, d["kutu"])
     istem = (
-        "Bu goruntu, '%s' adli tablonun bir parcasidir. Bir editor su ayrinti aciklamasini yazdi:\n"
-        "Baslik: %s\nAciklama: %s\n\n"
-        "Sadece bu goruntuye bak. Aciklamada anlatilan sey bu parcada gercekten gorunuyor mu "
-        "ve aciklama goruntuyle celismiyor mu? Emin degilsen uyuyor=false de."
+        "Bu görüntü, '%s' adlı tablonun bir parçasıdır. Bir editör şu ayrıntı açıklamasını yazdı:\n"
+        "Başlık: %s\nAçıklama: %s\n\n"
+        "Sadece bu görüntüye bak. Açıklamada anlatılan şey bu parçada gerçekten görünüyor mu "
+        "ve açıklama görüntüyle çelişmiyor mu? Emin değilsen uyuyor=false de. Nedeni Türkçe yaz."
         % (kayit["baslik_tr"], d["baslik"], d["metin"])
     )
     parca = [
@@ -337,7 +359,13 @@ def tek_tablo(kayit):
         {"inline_data": {"mime_type": "image/jpeg",
                          "data": base64.b64encode(jpeg_bytes(im)).decode()}},
     ]
-    sonuc = gemini(parca, SEMA_ANA)
+    for _ in range(3):
+        sonuc = gemini(parca, SEMA_ANA)
+        if turkce_mi(" ".join([sonuc["ozet"], sonuc["hikaye"]] + [d.get("metin", "") for d in sonuc.get("detaylar", [])])):
+            break
+        log("  metinde Turkce karakter eksik, yeniden isteniyor...")
+    else:
+        raise RuntimeError("Turkce karakterli metin alinamadi")
 
     iyi, elenen = [], []
     for d in sonuc.get("detaylar", []):
@@ -402,7 +430,7 @@ def main():
     for kayit in liste:
         if uretilen >= ADET:
             break
-        if os.path.exists(os.path.join(CIKTI, kayit["id"], "tablo.json")):
+        if tablo_tamam(os.path.join(CIKTI, kayit["id"], "tablo.json")):
             continue
         denenen += 1
         time.sleep(3)
