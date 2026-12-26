@@ -4,8 +4,8 @@
  "baslik_orijinal": "The Scream",
  "ressam": "Edvard Munch",
  "yil": "1893",
- "ozet": "Norvecli sanatci Edvard Munch tarafindan 1893 yilinda yapilan ve Oslo'daki Norveac Ulusal Muzesi'nde sergilenen Ciglik tablosu, varolusel korkuyu ve insanin ruhsal bunalimini simgelemektedir.",
- "hikaye": "Norvecli sanatci Edvard Munch, gunbatimi sirasinda yuruyus yaparken gokyuzunun kan kirmizisina donustugunu ve dogadan gelen sonsuz bir ciglik hissettigini belirtmistir. Tablonun on yuzunde yer alan iskeletimsi ve aci icindeki figur, modern insanin evrensel kaygisini ve varolusel bunalimini temsil eder. Bu eser, disavurumculuk akiminin en bilinen ve simgesel yapitlarindan biri haline gelmistir.",
+ "ozet": "Norveçli sanatçı Edvard Munch'un 1893'te yaptığı ve Oslo'daki Norveç Ulusal Müzesi'nde sergilenen Çığlık, varoluşsal korkuyu ve insanın ruhsal bunalımını simgeler.",
+ "hikaye": "Norveçli sanatçı Edvard Munch, gün batımında yürüyüşe çıktığında gökyüzünün kan kırmızısına dönüştüğünü ve doğadan gelen sonsuz bir çığlık duyduğunu anlatmıştır. Tablonun ön planındaki iskeletimsi ve acı içindeki figür, modern insanın evrensel kaygısını ve varoluşsal bunalımını temsil eder. Bu eser, dışavurumculuk akımının en bilinen ve simgesel yapıtlarından biri haline gelmiştir.",
  "detaylar": [
   {
    "baslik": "Kan Kırmızı Gökyüzü",
@@ -19,7 +19,7 @@
   },
   {
    "baslik": "Korku İçindeki Figür",
-   "metin": "On planda ellerini yanaklarina koymus, agzi acik iskeletimsi figur, varolusel korkunun ve saskinligin merkezidir.",
+   "metin": "Ön planda ellerini yanaklarına koymuş, ağzı açık iskeletimsi figür, varoluşsal korkunun ve şaşkınlığın merkezidir.",
    "kutu": [
     480,
     380,
@@ -49,7 +49,7 @@
   },
   {
    "baslik": "Koyu Mavi Fjord",
-   "metin": "Arka planda kivrilarak akan koyu renkli su kutlesi ve koy sehir silueti Norvecli sanatcinin ilham aldigi Oslo gorunumunu olusturur.",
+   "metin": "Arka planda kıvrılarak akan koyu renkli su kütlesi ile koyun ve şehrin silueti, Norveçli sanatçının ilham aldığı Oslo görünümünü oluşturur.",
    "kutu": [
     230,
     0,

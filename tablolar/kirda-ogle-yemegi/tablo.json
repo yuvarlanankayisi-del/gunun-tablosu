@@ -4,12 +4,12 @@
  "baslik_orijinal": "Le Déjeuner sur l'herbe",
  "ressam": "Édouard Manet",
  "yil": "1863",
- "ozet": "Edouard Manet tarafindan 1863 yilinda yapilan Kirda Ogle Yemek tablosu, Paris'teki Musee d'Orsay'da sergilenmekte olup kirsal alanda piknik yapan giyinik iki erkek ve ciplak bir kadini gosterir.",
- "hikaye": "Edouard Manet'nin bu unlu eseri, geleneksel akademik kurallari yikarak 1863 yilindaki unlu Salon des Refuses'de sergilenmistir. Giysi giymis erkeklerin yaninda yer alan ciplak kadin figuru ve izleyiciye yoneltilen dogrudan bakis doneminde buyuk bir tartisma ve nufuz yaratmistir. Tablo, modern sanatin dogusunde onemli bir baslangic olarak kabul edilir ve bugun sanat tarihinin en bilinen yapitlari arasindadir.",
+ "ozet": "Édouard Manet'nin 1863'te yaptığı Kırda Öğle Yemeği, Paris'teki Orsay Müzesi'nde sergilenir ve kırda piknik yapan iki giyinik erkekle çıplak bir kadını gösterir.",
+ "hikaye": "Manet'nin bu ünlü eseri, geleneksel akademik kuralları yıkarak 1863'te Reddedilenler Salonu'nda (Salon des Refusés) sergilenmiştir. Giyinik erkeklerin yanında yer alan çıplak kadın figürü ve izleyiciye yöneltilen doğrudan bakış, dönemin sanat çevresinde büyük tartışma yaratmıştır. Tablo, modern sanatın doğuşunda önemli bir başlangıç sayılır ve bugün sanat tarihinin en bilinen yapıtları arasındadır.",
  "detaylar": [
   {
-   "baslik": "Ciplak Kadin ve Bakis",
-   "metin": "On planda oturan ciplak kadin, dogrudan izleyiciye bakar ve geleneksel puruzsuz akademizmden farkli olarak sert bir isikla aydinlatilmistir.",
+   "baslik": "Çıplak Kadın ve Bakış",
+   "metin": "Ön planda oturan çıplak kadın doğrudan izleyiciye bakar ve geleneksel pürüzsüz akademizmden farklı olarak sert bir ışıkla aydınlatılmıştır.",
    "kutu": [
     432,
     276,
@@ -18,8 +18,8 @@
    ]
   },
   {
-   "baslik": "Dandilik Erkek Figuru",
-   "metin": "Kadinla birlikte oturan ve koyu renkli sik kiyafetler giyen bu erkek figuru, Manet'nin cevresindeki gercek kisilerden esinlenerek resmedilmistir.",
+   "baslik": "Şık Erkek Figürü",
+   "metin": "Kadınla birlikte oturan ve koyu renkli şık kıyafetler giyen bu erkek figürü, Manet'nin çevresindeki gerçek kişilerden esinlenerek resmedilmiştir.",
    "kutu": [
     390,
     363,
@@ -28,8 +28,8 @@
    ]
   },
   {
-   "baslik": "Konusan Erkek Figuru",
-   "metin": "Saga uzanmis olan ve kafasinda siyah duz bir sapka tasiyan erkek, el hareketleriyle kompozisyona dinamizm katar.",
+   "baslik": "Konuşan Erkek Figürü",
+   "metin": "Sağa uzanmış olan ve başında siyah düz bir şapka taşıyan erkek, el hareketleriyle kompozisyona dinamizm katar.",
    "kutu": [
     414,
     403,
@@ -39,7 +39,7 @@
   },
   {
    "baslik": "Sepet ve Meyveler",
-   "metin": "On planda yerde duran hasir sepet, meyveler, ekmek ve kiyafetler adeta bir olu doga tablosu gibi detayli sekilde yerlestirilmistir.",
+   "metin": "Ön planda yerde duran hasır sepet, meyveler, ekmek ve kıyafetler adeta bir ölü doğa gibi ayrıntılı biçimde yerleştirilmiştir.",
    "kutu": [
     757,
     196,
@@ -48,8 +48,8 @@
    ]
   },
   {
-   "baslik": "Arka Plandaki Kadin",
-   "metin": "Akarsuda yikanan hafif giyimli kadin figuru, on plandakilere gore olceksiz ve daha kaba bir firca darbesiyle boyanmistir.",
+   "baslik": "Arka Plandaki Kadın",
+   "metin": "Akarsuda yıkanan hafif giyimli kadın figürü, ön plandakilere oranla orantısız ve daha kaba fırça darbeleriyle boyanmıştır.",
    "kutu": [
     318,
     487,
