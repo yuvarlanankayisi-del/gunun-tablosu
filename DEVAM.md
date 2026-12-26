@@ -14,9 +14,12 @@ Tablo detaylara sırayla yakınlaşarak kısa Türkçe metinle anlatılır, sond
   iki kart, geçiş animasyonu, detay turu, parmağı izleyen bordo tozlar.
   Telefon boyutunda tarayıcıda denendi; gerçek telefonda denenmedi.
 
+## Güncel durum (yayınlandı)
+- 8 tablo üretildi, metinler Türkçe karakterli. Küçük kutular artık büyütülüyor.
+- Uygulama sürüm 10 `main`e gönderildi; telefon güncellemeyi kendisi kurar.
+
 ## Sırada
-1. Metinlerde Türkçe karakter eksik: uret.py komutlarını düzelt, 3 tabloyu yeniden üret.
-2. İnci Küpeli Kız küçük kutu yüzünden atlandı: küçük kutuları elemek yerine büyüt.
-3. Metinler düzelince dalı `main`e birleştir (kullanıcı onay verdi).
-   DİKKAT: uygulama güncellemeyi main'deki index.html'den kendiliğinden kurar.
-4. Sonra: ilk 10 tabloyu kullanıcıyla gözden geçir. Bildirim (yeni APK) en sona.
+1. Telefonda dene: kart geçişi, tozlar, detay turu, müzik.
+2. 8 tabloyu kullanıcıyla gözden geçir (hepsinde onaylandi=false).
+3. Kalan 2 tablo: Sodom ve Gomore, Kaplumbağa Terbiyecisi. Sonra listeyi büyüt.
+4. Bildirim (yeni APK) en sona.
