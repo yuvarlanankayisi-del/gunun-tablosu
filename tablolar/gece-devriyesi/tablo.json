@@ -4,8 +4,8 @@
  "baslik_orijinal": "The Night Watch",
  "ressam": "Rembrandt van Rijn",
  "yil": "1642",
- "ozet": "Rembrandt van Rijn tarafindan 1642 yilinda yapilan Gece Devriyesi, Amsterdam Rijksmuseum'da sergilenmekte olup sivil milis birliginin hareket anini gosterir.",
- "hikaye": "Bu buyuk olcekli tablo, Amsterdam'daki Kloveniersdoelen'in ziyafet salonu icin siparis edilmistir. Rembrandt, siradan bir grup portresini isik ve golge oyunlariyla dinamik bir dramaya donusturmustur. Yillar boyunca uzerindeki koyu vernik tabakasi yuzunden yanlislikla Gece Devriyesi adiyla anilmistir ve Hollanda Altin Cagi'nin en unlu eserlerinden biridir.",
+ "ozet": "Rembrandt van Rijn tarafından 1642 yılında yapılan Gece Devriyesi, Amsterdam Rijksmuseum'da sergilenmekte olup sivil milis birliğinin hareket anını gösterir.",
+ "hikaye": "Bu büyük ölçekli tablo, Amsterdam'daki Kloveniersdoelen'in ziyafet salonu için sipariş edilmiştir. Rembrandt, sıradan bir grup portresini ışık ve gölge oyunlarıyla dinamik bir dramaya dönüştürmüştür. Yıllar boyunca üzerindeki koyu vernik tabakası yüzünden yanlışlıkla Gece Devriyesi adıyla anılmıştır ve Hollanda Altın Çağı'nın en ünlü eserlerinden biridir.",
  "detaylar": [
   {
    "baslik": "Kaptan Frans Banninck Cocq",
@@ -18,7 +18,7 @@
    ]
   },
   {
-   "baslik": "Tegmen Willem van Ruytenburch",
+   "baslik": "Teğmen Willem van Ruytenburch",
    "metin": "Kaptanin hemen yaninda duran tegmen, tamamen sari rengin hakim oldugu kiyafeti ve beyaz kuskagiyla dikkat ceker.",
    "kutu": [
     482,
@@ -28,8 +28,8 @@
    ]
   },
   {
-   "baslik": "Kucuk Kiz ve Amblem",
-   "metin": "Kaptanin arkasinda parlayan isigin altinda gorunen kucuk kiz, kemerindeki olu tavukla milis birliginin geleneksel amblemini tasir.",
+   "baslik": "Küçük Kız ve Amblem",
+   "metin": "Kaptanın arkasında parlayan ışığın altında görünen küçük kız, kemerindeki ölü tavukla milis birliğinin geleneksel amblemini taşır.",
    "kutu": [
     583,
     243,
@@ -39,7 +39,7 @@
   },
   {
    "baslik": "Sancaktar ve Bayrak",
-   "metin": "Tablonun sol ust kisminda yer alan sancaktar, birligin renkli buyuk bayragini yukari kaldirmaktadir.",
+   "metin": "Tablonun sol üst kısmında yer alan sancaktar, birliğin renkli büyük bayrağını yukarı kaldırmaktadır.",
    "kutu": [
     267,
     137,
@@ -48,8 +48,8 @@
    ]
   },
   {
-   "baslik": "Davul Calan Adam",
-   "metin": "Sahnede sag alt tarafta yer alan ve davul calan muhafiz, hareketli kompozisyona ritim katar.",
+   "baslik": "Davul Çalan Adam",
+   "metin": "Sahnede sağ alt tarafta yer alan ve davul çalan muhafız, hareketli kompozisyona ritim katar.",
    "kutu": [
     390,
     898,
@@ -58,8 +58,8 @@
    ]
   },
   {
-   "baslik": "Kirmizi Giysili Silahli Muhafiz",
-   "metin": "Sol on planda kirmizi giysisiyle tufegini tutan muhafiz, grubun hazirlik anini vurgular.",
+   "baslik": "Kırmızı Giysili Silahlı Muhafız",
+   "metin": "Sol ön planda kırmızı giysisiyle tüfeğini tutan muhafız, grubun hazırlık anını vurgular.",
    "kutu": [
     468,
     128,
@@ -81,5 +81,6 @@
   "tarih": "2026-12-26"
  },
  "elenen_detaylar": [],
- "onaylandi": false
+ "onaylandi": false,
+ "imla_duzeltildi": true
 }

@@ -1,0 +1,76 @@
+{
+ "id": "inci-kupeli-kiz",
+ "baslik": "İnci Küpeli Kız",
+ "baslik_orijinal": "Girl with a Pearl Earring",
+ "ressam": "Johannes Vermeer",
+ "yil": "yaklaşık 1665",
+ "ozet": "Hollandalı ressam Johannes Vermeer tarafından 1665 civarında yapılan İnci Küpeli Kız tablosu, Lahey'deki Mauritshuis müzesinde sergilenmekte olup egzotik giysili genç bir kızı tasvir eder.",
+ "hikaye": "Bu eser bir portre değil, 17. yüzyıl Hollanda geleneğinde baş tasviri olarak bilinen bir troniedir. Yıllar boyunca farklı isimler alan ve 1994'teki restorasyonla renk incelikleri ortaya çıkan tablo, kızın izleyiciye yönelen samimi bakışıyla ün kazanmıştır. Modelin kimliği kesin olarak bilinmemekle birlikte gerçek veya hayali bir karakter olabileceği düşünülmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Mavi ve Sarı Türban",
+   "metin": "Kızın başında egzotik tarzda sarılmış mavi ve sarı kumaş bir türban bulunur. Bu örtü tablonun en çarpıcı renk unsurlarından biridir.",
+   "kutu": [
+    160,
+    310,
+    830,
+    950
+   ]
+  },
+  {
+   "baslik": "Etkileyici İnce Küpe",
+   "metin": "Kulağında asılı olan ve çok büyük görünen inci küpe, tablonun adını aldığı unsurdur ve uzaktan ışık yansımasıyla dikkat çeker.",
+   "kutu": [
+    480,
+    580,
+    580,
+    660
+   ]
+  },
+  {
+   "baslik": "Omzunun Üzerinden Bakış",
+   "metin": "Kız hafifçe omzunun üzerinden arkaya, doğrudan izleyiciye doğru bakar. Bu pozisyondaki yüz ifadesi ve hafif aralanmış dudakları esere canlılık katar.",
+   "kutu": [
+    250,
+    300,
+    610,
+    680
+   ]
+  },
+  {
+   "baslik": "Koyu Arka Plan",
+   "metin": "Figürün arkasındaki koyu renkli boşluk, yapıldığı dönemde düz ve yekpare sanılmış olsa da son araştırmalar burada hafif kumaş katları olduğunu göstermiştir.",
+   "kutu": [
+    50,
+    40,
+    520,
+    350
+   ]
+  },
+  {
+   "baslik": "Zeytin Yeşili Giysi",
+   "metin": "Kızın üzerinde zeytin yeşili tonlarında basit bir giysi ve altında beyaz bir yaka görünür.",
+   "kutu": [
+    570,
+    300,
+    1000,
+    850
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1351,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+  "commons": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

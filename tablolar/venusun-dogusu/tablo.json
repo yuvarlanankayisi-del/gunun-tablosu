@@ -4,7 +4,7 @@
  "baslik_orijinal": "The Birth of Venus",
  "ressam": "Sandro Botticelli",
  "yil": "yaklaşık 1485",
- "ozet": "Sandro Botticelli tarafindan 1480'lerde yapılan Venüs'ün Doğuşu tablosu Floransa'daki Uffizi Galerisi'nde sergilenmekte olup Venüs'ün denizden karaya çıkışını gösterir.",
+ "ozet": "Sandro Botticelli tarafından 1480'lerde yapılan Venüs'ün Doğuşu tablosu Floransa'daki Uffizi Galerisi'nde sergilenmekte olup Venüs'ün denizden karaya çıkışını gösterir.",
  "hikaye": "Büyük ölçekli ilk klasik mitoloji çıplak kadın figürlerinden biri olan bu eser, Rönesans'ın en ikonik başyapıtları arasında yer alır. Tablo, dönemin düğün kutlamaları ve neo-platonist fikirlerin etkisiyle şekillenmiştir. Batı sanatında insan anatomisinden ziyade Gotik kıvrımlara ve ritsel çizgilere odaklanan benzersiz bir üsluba sahiptir.",
  "detaylar": [
   {
@@ -18,7 +18,7 @@
    ]
   },
   {
-   "baslik": "Deniz Kabugu",
+   "baslik": "Deniz Kabuğu",
    "metin": "Venüs, tamamen büyümüş halde dev bir deniz kabuğunun içinde ayakta durmaktadır.",
    "kutu": [
     605,
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "baslik": "Venus'un Duruşu",
+   "baslik": "Venüs'ün Duruşu",
    "metin": "Merkezde duran Venüs, antik heykellerden esinlenen pudica pozuyla utangaç bir şekilde bedenini kapatır.",
    "kutu": [
     90,
@@ -48,7 +48,7 @@
    ]
   },
   {
-   "baslik": "Karsilama Giysisi",
+   "baslik": "Karşılama Giysisi",
    "metin": "Sağ taraftaki figür, Venüs'ü örtmek için çiçek desenli zengin bir pelerin uzatmaktadır.",
    "kutu": [
     115,
@@ -71,5 +71,6 @@
   "tarih": "2026-12-26"
  },
  "elenen_detaylar": [],
- "onaylandi": false
+ "onaylandi": false,
+ "imla_duzeltildi": true
 }

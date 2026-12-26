@@ -4,12 +4,12 @@
  "baslik_orijinal": "The Garden of Earthly Delights",
  "ressam": "Hieronymus Bosch",
  "yil": "yaklaşık 1490-1510",
- "ozet": "Erken Kuzeyli sanatci Hieronymus Bosch tarafindan 1490-1510 yillari arasinda yapilan Dunyevi Zevkler Bahcesi, Madrid'deki Museo del Prado'da sergilenen ve cennet, dunyevi zevkler ile cehennemi gosteren uclu bir eserdir.",
- "hikaye": "Bu unlu triptik, sol panelde Cennet'i, orta panelde insanligin dunyevi zevklerini ve sag panelde Cehennem'i betimler. Bosch'un dini inanclarina dayanan eser, genellikle gunaha karsi bir uyari olarak yorumlanir. Sembollerinin karmasikligi ve carpici hayal gucu onu sanat tarihinin en bilinen ve tartisilan eserlerinden biri yapar.",
+ "ozet": "Erken Kuzeyli sanatçı Hieronymus Bosch tarafından 1490-1510 yılları arasında yapılan Dünyevi Zevkler Bahçesi, Madrid'deki Museo del Prado'da sergilenen ve cennet, dünyevi zevkler ile cehennemi gösteren üçlü bir eserdir.",
+ "hikaye": "Bu ünlü triptik, sol panelde Cennet'i, orta panelde insanlığın dünyevi zevklerini ve sağ panelde Cehennem'i betimler. Bosch'un dini inançlarına dayanan eser, genellikle günaha karşı bir uyarı olarak yorumlanır. Sembollerinin karmaşıklığı ve çarpıcı hayal gücü onu sanat tarihinin en bilinen ve tartışılan eserlerinden biri yapar.",
  "detaylar": [
   {
    "baslik": "Sol Panel ve Cennet",
-   "metin": "Sol panelde Tanri, Adem ve Havva'nin birlikteligini temsil eden cennet sahnesini baslatir.",
+   "metin": "Sol panelde Tanrı, Adem ve Havva'nın birlikteliğini temsil eden cennet sahnesini başlatır.",
    "kutu": [
     595,
     47,
@@ -18,8 +18,8 @@
    ]
   },
   {
-   "baslik": "Ortadaki Kalabalik Bahce",
-   "metin": "Orta panel, cok sayida ciplak insanin garip yaratiklar ve dev meyveler esliginde zevk arayisini gosterir.",
+   "baslik": "Ortadaki Kalabalık Bahçe",
+   "metin": "Orta panel, çok sayıda çıplak insanın garip yaratıklar ve dev meyveler eşliğinde zevk arayışını gösterir.",
    "kutu": [
     32,
     241,
@@ -28,8 +28,8 @@
    ]
   },
   {
-   "baslik": "Cehennem ve Karanlik",
-   "metin": "Sag panelde gunahkarlarin cezalandirildigi, karanlik ve kabus dolu bir cehennem manzarasi yer alir.",
+   "baslik": "Cehennem ve Karanlık",
+   "metin": "Sağ panelde günahkarların cezalandırıldığı, karanlık ve kabus dolu bir cehennem manzarası yer alır.",
    "kutu": [
     26,
     755,
@@ -38,8 +38,8 @@
    ]
   },
   {
-   "baslik": "Dev Kus ve Meyveler",
-   "metin": "Orta panelin ust kisminda yer alan pembe ve mavi yapilar, eserin fantastik evrenini vurgular.",
+   "baslik": "Dev Kuş ve Meyveler",
+   "metin": "Orta panelin üst kısmında yer alan pembe ve mavi yapılar, eserin fantastik evrenini vurgular.",
    "kutu": [
     30,
     290,
@@ -48,8 +48,8 @@
    ]
   },
   {
-   "baslik": "Karanlik Cehennem Aletleri",
-   "metin": "Sag panelin altinda, insanlari cezalandirmak icin kullanilan garip enstrumanlar ve nesneler gorulur.",
+   "baslik": "Karanlık Cehennem Aletleri",
+   "metin": "Sağ panelin altında, insanları cezalandırmak için kullanılan garip enstrümanlar ve nesneler görülür.",
    "kutu": [
     552,
     758,
@@ -71,5 +71,6 @@
   "tarih": "2026-12-26"
  },
  "elenen_detaylar": [],
- "onaylandi": false
+ "onaylandi": false,
+ "imla_duzeltildi": true
 }

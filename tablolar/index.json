@@ -8,6 +8,14 @@
   "detay_sayisi": 5
  },
  {
+  "id": "inci-kupeli-kiz",
+  "baslik": "İnci Küpeli Kız",
+  "ressam": "Johannes Vermeer",
+  "yil": "yaklaşık 1665",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
   "id": "gece-devriyesi",
   "baslik": "Gece Devriyesi",
   "ressam": "Rembrandt van Rijn",

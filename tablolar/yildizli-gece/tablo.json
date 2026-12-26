@@ -4,12 +4,12 @@
  "baslik_orijinal": "The Starry Night",
  "ressam": "Vincent van Gogh",
  "yil": "1889",
- "ozet": "Hollandali ressam Vincent van Gogh tarafindan 1889 yilinda yapilan Yildizli Gece, New York Modern Sanat Muzesi'nde sergilenmekte olup akil hastanesindeki odasinin penceresinden gorunen gokyuzunu ve hayali bir koyu gosterir.",
+ "ozet": "Hollandalı ressam Vincent van Gogh tarafından 1889 yılında yapılan Yıldızlı Gece, New York Modern Sanat Müzesi'nde sergilenmekte olup akıl hastanesindeki odasının penceresinden görünen gökyüzünü ve hayali bir köyü gösterir.",
  "hikaye": "Van Gogh bu eseri Saint-Remy-de-Provence'taki akil hastanesinde gonullu olarak kaldigi sirada yapmistir. Gokyuzunun hareketli ve dalgali yapisi sanatcinin duygusal calkantilarinin bir ifadesi olarak yorumlanir. Batis sanatinin en taninmis basyapitlarindan biri olan tablo, gunumuzde modern sanatin simgelerinden biridir.",
  "detaylar": [
   {
    "baslik": "Parlak Hilal Ay",
-   "metin": "Tablonun sag ust kosesinde yer alan stilize edilmis hilal ay, gokyuzunu aydinlatan en buyuk ve dikkat cekici ogedir.",
+   "metin": "Tablonun sağ üst köşesinde yer alan stilize edilmiş hilal ay, gökyüzünü aydınlatan en büyük ve dikkat çekici öğedir.",
    "kutu": [
     20,
     770,
@@ -18,8 +18,8 @@
    ]
   },
   {
-   "baslik": "Dev Selvi Agaci",
-   "metin": "Sol on planda yukselen koyu renkli selvi agaci, olcegi abartilarak on plana cikarilmistir ve gokyuzune dogru uzanir.",
+   "baslik": "Dev Selvi Ağacı",
+   "metin": "Sol ön planda yükselen koyu renkli selvi ağacı, ölçeği abartılarak ön plana çıkarılmıştır ve gökyüzüne doğru uzanır.",
    "kutu": [
     50,
     110,
@@ -28,8 +28,8 @@
    ]
   },
   {
-   "baslik": "Dalgali Gokyuzu",
-   "metin": "Ultramarin ve kobalt mavisi tonlarinin hakim oldugu gokyuzu, girdap seklindeki firca darbeleriyle hareketli bir gorunum sunar.",
+   "baslik": "Dalgalı Gökyüzü",
+   "metin": "Ultramarin ve kobalt mavisi tonlarının hakim olduğu gökyüzü, girdap şeklindeki fırça darbeleriyle hareketli bir görünüm sunar.",
    "kutu": [
     40,
     250,
@@ -48,8 +48,8 @@
    ]
   },
   {
-   "baslik": "Hayali Koy ve Kilise",
-   "metin": "Tablonun alt kismina yerlestirilen evler ve sivri kuleli kilise, gercekte pencereden gorunmeyen hayali bir eklemedir.",
+   "baslik": "Hayali Köy ve Kilise",
+   "metin": "Tablonun alt kısmına yerleştirilen evler ve sivri kuleli kilise, gerçekte pencereden görünmeyen hayali bir eklemedir.",
    "kutu": [
     620,
     400,
@@ -76,5 +76,6 @@
    "neden": "Görüntüde sadece etrafında geniş halkalar oluşturan parlak bir yıldız (Venüs) yer almaktadır; ancak açıklamada geçen selvi ağacı bu kırpılmış görselde görünmemektedir ve çelişki yaratmaktadır."
   }
  ],
- "onaylandi": false
+ "onaylandi": false,
+ "imla_duzeltildi": true
 }

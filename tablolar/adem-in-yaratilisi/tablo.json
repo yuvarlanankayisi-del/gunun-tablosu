@@ -18,7 +18,7 @@
    ]
   },
   {
-   "baslik": "Tanri'nin Parmağı",
+   "baslik": "Tanrı'nın Parmağı",
    "metin": "Tanrı'nın sağ eli, hayat kıvılcımını aktarmak üzere Adem'e doğru uzatılmıştır.",
    "kutu": [
     372,
@@ -58,7 +58,7 @@
    ]
   },
   {
-   "baslik": "Yesil Kumas Parçasi",
+   "baslik": "Yeşil Kumaş Parçası",
    "metin": "Mantonun alt kısmından sarkan yeşil renkli kumaş şeridi, bazı yorumlara göre yeni kesilmiş bir göbek kordonunu simgeler.",
    "kutu": [
     542,
@@ -81,5 +81,6 @@
   "tarih": "2026-12-26"
  },
  "elenen_detaylar": [],
- "onaylandi": false
+ "onaylandi": false,
+ "imla_duzeltildi": true
 }
