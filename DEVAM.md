@@ -16,7 +16,7 @@ Tablo detaylara sırayla yakınlaşarak kısa Türkçe metinle anlatılır, sond
 
 ## Güncel durum (yayınlandı)
 - 8 tablo üretildi, metinler Türkçe karakterli. Küçük kutular artık büyütülüyor.
-- Uygulama sürüm 10 `main`e gönderildi; telefon güncellemeyi kendisi kurar.
+- Uygulama sürüm 11 `main`e gönderildi (toz ayarı ve akıcı geçiş); telefon güncellemeyi kendisi kurar.
 
 ## Sırada
 1. Telefonda dene: kart geçişi, tozlar, detay turu, müzik.
