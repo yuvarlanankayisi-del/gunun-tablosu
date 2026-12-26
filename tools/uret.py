@@ -112,7 +112,8 @@ def imageinfo_sor(site, dosya):
 
 
 def commons_bilgi(resim_url):
-    dosya = urllib.parse.unquote(resim_url.rsplit("/", 1)[1]).replace("_", " ")
+    yol = urllib.parse.urlparse(resim_url).path  # ?utm_... gibi ekleri at
+    dosya = urllib.parse.unquote(yol.rsplit("/", 1)[1]).replace("_", " ")
     ii = imageinfo_sor("https://commons.wikimedia.org/w/api.php", dosya)
     if not ii:
         ii = imageinfo_sor("https://en.wikipedia.org/w/api.php", dosya)
