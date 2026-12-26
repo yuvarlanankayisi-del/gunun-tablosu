@@ -1,0 +1,76 @@
+{
+ "id": "gece-kahve-terasi",
+ "baslik": "Gece Kahve Terası",
+ "baslik_orijinal": "Café Terrace at Night",
+ "ressam": "Vincent van Gogh",
+ "yil": "1888",
+ "ozet": "Vincent van Gogh tarafından 1888 yılında Fransa'da yapılan Gece Kahve Terası tablosu, Hollanda'daki Kröller-Müller Müzesi'nde sergilenmekte olup Arles sokağındaki aydınlık bir kafe terasını ve yıldızlı gökyüzünü gösterir.",
+ "hikaye": "Van Gogh bu eseri 1888 Eylül ayında Arles'ta, yerinde ve gece gözlemiyle boyamıştır. Resim, sanatçının siyah renk kullanmadan geceyi anlatma denemelerinin ilkidir ve gökyüzünde yıldızların ilk kez kullanıldığı eser olarak bilinir. Kompozisyonu oluştururken mavi, menekşe ve yeşil tonları ile sarının sıcaklığını mükemmel şekilde harmanlamıştır.",
+ "detaylar": [
+  {
+   "baslik": "Yıldızlı Gökyüzü",
+   "metin": "Tablonun üst kısmını kaplayan koyu mavi gökyüzünde, sarı ve beyaz tonlarıyla resmedilmiş parlayan yıldızlar yer alır.",
+   "kutu": [
+    0,
+    484,
+    381,
+    995
+   ]
+  },
+  {
+   "baslik": "Koca Sarı Tente",
+   "metin": "Kafenin üzerini örten büyük sarı tente, mekanın sıcak ve davetkar atmosferini belirleyen en baskın unsurdur.",
+   "kutu": [
+    149,
+    137,
+    508,
+    551
+   ]
+  },
+  {
+   "baslik": "Aydınlık Kafe Terası",
+   "metin": "Sarı fenerin ışığı altında oturan müşteriler ve masalar, mavi ve mor sokak gölgeleriyle güzel bir zıtlık oluşturur.",
+   "kutu": [
+    510,
+    142,
+    814,
+    599
+   ]
+  },
+  {
+   "baslik": "Karanlık Sokak",
+   "metin": "Kafenin yanından yukarı doğru uzanan rue du Palais caddesi, mavi ve lacivert tonların hakim olduğu karanlık bir atmosfere sahiptir.",
+   "kutu": [
+    323,
+    532,
+    608,
+    989
+   ]
+  },
+  {
+   "baslik": "Kaldin Taslari",
+   "metin": "Ön planda görünen ve ışığın yansımasıyla mor, pembe ve sarı tonları alan kaldırım taşları gece görüntüsünü güçlendirir.",
+   "kutu": [
+    595,
+    0,
+    999,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1283,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+  "commons": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

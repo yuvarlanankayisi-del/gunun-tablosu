@@ -1,0 +1,76 @@
+{
+ "id": "ay-cicekleri",
+ "baslik": "Ayçiçekleri",
+ "baslik_orijinal": "Sunflowers (Van Gogh series)",
+ "ressam": "Vincent van Gogh",
+ "yil": "1888",
+ "ozet": "Vincent van Gogh tarafından 1888 yılında Arles'da yapılan Ayçiçekleri tablosu, vazo içerisinde sarı tonlarındaki çiçek demetini gösterir.",
+ "hikaye": "Van Gogh bu seriyi dostu Paul Gauguin'i Sarı Ev'deki misafir odasında ağırlamak ve etkilemek için hazırlamıştır. Yeni icat edilen boyalar ve sarı spektrumunun yenilikçi kullanımıyla dikkat çeken eser, sanatçının en bilinen çalışmalarından biridir. Çiçekler tam açmış halden solmaya yüz tutmuş evrelere kadar farklı aşamalarda resmedilmiştir.",
+ "detaylar": [
+  {
+   "baslik": "Üst Kısımdaki Çiçek",
+   "metin": "Kompozisyonun en tepesinde yer alan bu ayçiçeği, tablonun dikey eksenini tamamlar.",
+   "kutu": [
+    0,
+    461,
+    203,
+    686
+   ]
+  },
+  {
+   "baslik": "Solüstteki Solmuş Çiçek",
+   "metin": "Sol üst köşedeki çiçeğin yaprakları yeşil tonlarıyla birlikte sola doğru dağılmaktadır.",
+   "kutu": [
+    158,
+    16,
+    401,
+    277
+   ]
+  },
+  {
+   "baslik": "Merkezdeki Parlak Çiçek",
+   "metin": "Demetin ortasında yer alan bu çiçek, koyu turuncu merkeziyle tüm kompozisyonun odak noktasıdır.",
+   "kutu": [
+    200,
+    458,
+    442,
+    684
+   ]
+  },
+  {
+   "baslik": "Vazonun Üzerindeki İmza",
+   "metin": "Sarı vazonun sol alt kısmında sanatçının mavi renkle attığı Vincent imzası seçilmektedir.",
+   "kutu": [
+    756,
+    343,
+    836,
+    453
+   ]
+  },
+  {
+   "baslik": "Sarı Masa Yüzeyi",
+   "metin": "Vazonun durduğu masa, arka planla bütünleşen yoğun sarı tonlarıyla betimlenmiştir.",
+   "kutu": [
+    818,
+    0,
+    1000,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1268,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Sunflowers_%28Van_Gogh_series%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

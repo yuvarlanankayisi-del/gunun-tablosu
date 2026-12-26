@@ -190,5 +190,37 @@
   "yil": "1884-1886",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "ay-cicekleri",
+  "baslik": "Ayçiçekleri",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "gece-kahve-terasi",
+  "baslik": "Gece Kahve Terası",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "opucuk",
+  "baslik": "Öpücük",
+  "ressam": "Gustav Klimt",
+  "yil": "1907-1908",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "ophelia",
+  "baslik": "Ophelia",
+  "ressam": "John Everett Millais",
+  "yil": "1851-1852",
+  "onaylandi": false,
+  "detay_sayisi": 5
  }
 ]

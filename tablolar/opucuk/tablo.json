@@ -1,0 +1,86 @@
+{
+ "id": "opucuk",
+ "baslik": "Öpücük",
+ "baslik_orijinal": "The Kiss (Klimt)",
+ "ressam": "Gustav Klimt",
+ "yil": "1907-1908",
+ "ozet": "Avusturyalı sembolist ressam Gustav Klimt tarafından 1907-1908 yıllarında yapılan Öpücük, Viyana'daki Oesterreichische Galerie Belvedere müzesinde sergilenen ve altın varak süslemeli çiftin kucaklaşmasını gösteren başyapıt bir eserdir.",
+ "hikaye": "Sanatcinin Altin Donemi'nin en onemli eseri olan bu tablo, ask, yakinlik ve cinsellik temalarini isler. Sanatci altin varak kullanmini Ravenna'daki Bizans mozaiklerinden esinlenerek gelistirmistir. Eser tamamlanmadan Avusturya hukumeti tarafindan satin alinmistir.",
+ "detaylar": [
+  {
+   "baslik": "Erkeğe Ait Asil Rob",
+   "metin": "Eregin uzerinde dikdortgen ve siyah-beyaz geometric desenlerle suslenmis genis bir rob yer alir.",
+   "kutu": [
+    26,
+    269,
+    818,
+    502
+   ]
+  },
+  {
+   "baslik": "Kadin Cicek TacI",
+   "metin": "Kadının saçında renkli çiçeklerden oluşan zarif bir taç bulunur ve yüzü hafifçe yukarı dönüktür.",
+   "kutu": [
+    35,
+    497,
+    241,
+    672
+   ]
+  },
+  {
+   "baslik": "Erkege Ait Yaprak Tac",
+   "metin": "Eregin basinda ise yesil yapraklardan ve sarmaasiklardan yapilmis bir tac dikkat ceker.",
+   "kutu": [
+    12,
+    440,
+    169,
+    604
+   ]
+  },
+  {
+   "baslik": "Kadın Çiçekli Elbisesi",
+   "metin": "Kadının kıyafeti yuvarlak, renkli çiçek motifleri ve spiral desenlerle bezenmiştir.",
+   "kutu": [
+    227,
+    461,
+    712,
+    608
+   ]
+  },
+  {
+   "baslik": "Çiçekli Çayır Zemini",
+   "metin": "Çift, sarı, mor ve mavi çiçeklerin kaplı olduğu rengarenk bir çayır üzerinde durmaktadır.",
+   "kutu": [
+    672,
+    0,
+    1000,
+    825
+   ]
+  },
+  {
+   "baslik": "Kadın Diz Kırmış Ayakları",
+   "metin": "Kadin cayirin kenarinda diz cokmus ve cicekli sarmaasiklarla suslenmis ayagi gorunmektedir.",
+   "kutu": [
+    595,
+    614,
+    762,
+    814
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1594,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Kiss_%28Klimt%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

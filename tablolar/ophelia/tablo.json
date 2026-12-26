@@ -1,0 +1,76 @@
+{
+ "id": "ophelia",
+ "baslik": "Ophelia",
+ "baslik_orijinal": "Ophelia (Millais)",
+ "ressam": "John Everett Millais",
+ "yil": "1851-1852",
+ "ozet": "John Everett Millais tarafından 1852 yılında yapılan Ophelia, Londra'daki Tate Britain koleksiyonunda yer alır ve Shakespeare'in Hamlet oyunundaki Ophelia'nın suda boğulma anını betimler.",
+ "hikaye": "Pre-Raphaelite akiminin en onemli eserlerinden biri olan bu tablo, dogaya sadakat amaciyla Surrey'deki Hogsmill Nehri kenarinda aylarca calisilinarak resmedilmistir. Ophelia karakterine model olan Elizabeth Siddal, tam giyinik halde kuvette poz vermis ve bu surecte hastalanmistir. Eser, dogadaki ayrintilarin zenginligi ve ciceklerin sembolik anlamlari ile un kazanmistir.",
+ "detaylar": [
+  {
+   "baslik": "Ophelia'nın Yüzü",
+   "metin": "Ophelia, açık kolları ve yukarı bakan gözleriyle sular üzerinde yüzmektedir. Bu duruş, geleneksel aziz veya şehit tasvirlerini andırır.",
+   "kutu": [
+    515,
+    195,
+    680,
+    490
+   ]
+  },
+  {
+   "baslik": "İşlemeli Elbise",
+   "metin": "Ophelia'nın su altında genişleyen ve havayı hapseden elbisesi, onu bir süreliğine su üstünde tutmaktadır. Elbisenin üzerindeki ayrıntılar çok özenle işlenmiştir.",
+   "kutu": [
+    530,
+    275,
+    805,
+    930
+   ]
+  },
+  {
+   "baslik": "Suda Yüzen Çiçekler",
+   "metin": "Nehir üzerinde yüzen çiçekler Shakespeare'in tarifine uygun olarak seçilmiştir ve her biri Victorian çiçek diline göre sembolik anlamlar taşır.",
+   "kutu": [
+    635,
+    270,
+    785,
+    470
+   ]
+  },
+  {
+   "baslik": "Solustaki Sazliklar",
+   "metin": "Nehir kenarindaki uzun yesil sazliklar, kompozisyonun sol alt kosesinde dogal cevherin ayrintili bir yansimasidir.",
+   "kutu": [
+    390,
+    0,
+    930,
+    220
+   ]
+  },
+  {
+   "baslik": "Yabani Güller",
+   "metin": "Nehir kıyısındaki çalılıklar üzerinde açmış olan beyaz yabani güller ve diğer bitkiler, resmin doğaya bağlılığını gösterir.",
+   "kutu": [
+    55,
+    510,
+    560,
+    780
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1088,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Ophelia_%28Millais%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-26"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
