@@ -27,3 +27,5 @@ Tablo detaylara sırayla yakınlaşarak kısa Türkçe metinle anlatılır, sond
 ## Otomatik liste doldurma (26.12.2026)
 - Üretilmemiş tablo 10'un altına inince gece çalışması yeni tablolar bulup tools/liste.json'a ekler.
 - Sahte yanıtlarla denendi; gerçek Gemini ve Vikipedi ile henüz denenmedi.
+
+- Uygulama sürüm 15 main dalında: daha küçülen kart geçişi, müzik seçimi, ayrı geçmiş/favoriler. Telefonda denenmedi.
