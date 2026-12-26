@@ -22,7 +22,7 @@ from PIL import Image
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CIKTI = os.path.join(KOK, "tablolar")
-UA = "gunun-tablosu/1.0 (kisisel sanat uygulamasi; GitHub Actions)"
+UA = "gunun-tablosu/1.0 (https://github.com/yuvarlanankayisi-del/gunun-tablosu; kisisel sanat uygulamasi) python-requests"
 API = "https://generativelanguage.googleapis.com/v1beta"
 MODEL = os.environ.get("GEMINI_MODEL") or "gemini-2.5-pro"
 KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -40,18 +40,20 @@ def get(url, **kw):
     kw.setdefault("timeout", 60)
     h = kw.pop("headers", {})
     h["User-Agent"] = UA
-    for deneme in range(4):
+    for deneme in range(5):
         try:
+            time.sleep(1.5)
             r = requests.get(url, headers=h, **kw)
             if r.status_code in (429, 500, 502, 503):
                 raise RuntimeError("HTTP %d" % r.status_code)
             r.raise_for_status()
             return r
         except Exception as e:
-            if deneme == 3:
+            if deneme == 4:
                 raise
-            log("  ag hatasi (%s), tekrar deneniyor..." % e)
-            time.sleep(3 * (deneme + 1))
+            bekle = 8 * (2 ** deneme)
+            log("  ag hatasi (%s), %d sn sonra tekrar..." % (e, bekle))
+            time.sleep(bekle)
 
 
 def get_json(url, params=None):
@@ -93,24 +95,36 @@ def wiki_bul(kayit):
     return s
 
 
-def commons_bilgi(resim_url):
-    dosya = urllib.parse.unquote(resim_url.rsplit("/", 1)[1])
+def imageinfo_sor(site, dosya):
     d = get_json(
-        "https://commons.wikimedia.org/w/api.php",
-        {"action": "query", "format": "json", "formatversion": 2,
+        site,
+        {"action": "query", "format": "json", "formatversion": 2, "redirects": 1,
          "titles": "File:" + dosya, "prop": "imageinfo",
          "iiprop": "url|extmetadata|size", "iiurlwidth": MAX_KENAR},
     )
-    sayfa = d["query"]["pages"][0]
-    ii = (sayfa.get("imageinfo") or [None])[0]
+    sayfalar = d.get("query", {}).get("pages", [])
+    if sayfalar:
+        ii = (sayfalar[0].get("imageinfo") or [None])[0]
+        if ii:
+            return ii
+    log("  %s bos dondu: %s" % (site.split("/")[2], json.dumps(d, ensure_ascii=False)[:350]))
+    return None
+
+
+def commons_bilgi(resim_url):
+    dosya = urllib.parse.unquote(resim_url.rsplit("/", 1)[1]).replace("_", " ")
+    ii = imageinfo_sor("https://commons.wikimedia.org/w/api.php", dosya)
     if not ii:
+        ii = imageinfo_sor("https://en.wikipedia.org/w/api.php", dosya)
+    if not ii:
+        log("  dosya adi:", dosya, "| kaynak url:", resim_url)
         return None
     meta = ii.get("extmetadata", {})
     lisans = (meta.get("LicenseShortName", {}).get("value") or "") + " | " + (
         meta.get("UsageTerms", {}).get("value") or "")
     return {
         "dosya": dosya,
-        "sayfa": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(dosya),
+        "sayfa": "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(dosya.replace(" ", "_")),
         "indir": ii.get("thumburl") or ii["url"],
         "lisans": lisans.strip(" |"),
         "kamu_malu": bool(re.search(r"public domain|^pd|\bpd-|cc0|cc-zero|\bpd\b", lisans, re.I)),
@@ -389,6 +403,7 @@ def main():
         if os.path.exists(os.path.join(CIKTI, kayit["id"], "tablo.json")):
             continue
         denenen += 1
+        time.sleep(3)
         try:
             tek_tablo(kayit)
             uretilen += 1
