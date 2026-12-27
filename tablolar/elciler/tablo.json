@@ -1,0 +1,76 @@
+{
+ "id": "elciler",
+ "baslik": "Elçiler",
+ "baslik_orijinal": "The Ambassadors (Holbein)",
+ "ressam": "Hans Holbein",
+ "yil": "1533",
+ "ozet": "Hans Holbein'in 1533 tarihli Elçiler tablosu, Londra Ulusal Galerisi'nde sergilenen ve iki önemli figürü ile aralarındaki nesneleri gösteren çifte portredir.",
+ "hikaye": "Hans Holbein the Younger tarafından Tudor döneminde yapılan bu eser, sol tarafta Fransız elçi Jean de Dinteville'i, sağ tarafta ise Katolik piskopos Georges de Selve'i tasvir eder. Tablonun ortasında ve raflarında yer alan bilimsel aletler, müzik aletleri ile zengin detaylar dönemin entelektüel ve dini atmosferini yansıtır. En dikkat çekici unsurlarından biri, ön planda yer alan ve belirli bir açıdan bakıldığında görülebilen anamorfik kurukafadır.",
+ "detaylar": [
+  {
+   "baslik": "Sol Figür",
+   "metin": "Sol tarafta yer alan Jean de Dinteville, zengin kıyafetleri ve elindeki hançeriyle dönemin ihtişamlı secular yaşamını simgeler.",
+   "kutu": [
+    89,
+    78,
+    903,
+    483
+   ]
+  },
+  {
+   "baslik": "Sağ Figür",
+   "metin": "Sağ taraftaki Georges de Selve, koyu renkli kıyafetiyle piskoposluk kimliğini ve dini otoriteyi temsil eder.",
+   "kutu": [
+    99,
+    654,
+    874,
+    995
+   ]
+  },
+  {
+   "baslik": "Üst Raf Bilim Aletleri",
+   "metin": "Üst rafta gökyüzünü ve zamanı ölçmeye yarayan usturlap, küre ve çeşitli astronomik aletler yer alır.",
+   "kutu": [
+    146,
+    376,
+    362,
+    597
+   ]
+  },
+  {
+   "baslik": "Alt Raf Nesneleri",
+   "metin": "Alt rafta yeryüzü küresi, açık bir kitap ve telleri kopmuş bir lavta bulunarak dünyaya dair unsurları gösterir.",
+   "kutu": [
+    538,
+    401,
+    706,
+    755
+   ]
+  },
+  {
+   "baslik": "Anamorfik Kurukafa",
+   "metin": "Ön planda uzatılmış şekilde duran bu nesne, belirli bir açıdan bakıldığında insan kurukafasına dönüşen bir ölüm simgesidir.",
+   "kutu": [
+    763,
+    187,
+    1000,
+    725
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1577,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Ambassadors_%28Holbein%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-27"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

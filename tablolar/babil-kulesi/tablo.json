@@ -1,0 +1,76 @@
+{
+ "id": "babil-kulesi",
+ "baslik": "Babil Kulesi",
+ "baslik_orijinal": "The Tower of Babel (Bruegel)",
+ "ressam": "Pieter Bruegel",
+ "yil": "1563",
+ "ozet": "Pieter Bruegel the Elder'in 1563 tarihli Babil Kulesi tablosu, Viyana'daki Kunsthistorisches Museum'da yer alır ve devasa kulenin inşasını tüm detaylarıyla gösterir.",
+ "hikaye": "Flaman Rönesansının usta ismi Bruegel, bu devasa eserde İncil'de geçen Babil Kulesi'nin yapımını resmeder. Roma'daki Kolezyum'dan esinlenilen bu mimari, insan gururunun ve kibirinin cezalandırılmasının yanı sıra dönemin dini çatışmalarını da simgeler. Tablo, sanatçının detaylardaki ansiklopedik ustalığını ve mimari bilgisini gözler önüne serer.",
+ "detaylar": [
+  {
+   "baslik": "Kral ve Heyeti",
+   "metin": "Ön planda Nimrod olduğu düşünülen kral ve adamları yer alır. İşçiler kralın huzurunda yere kapanarak saygı göstermektedir.",
+   "kutu": [
+    715,
+    60,
+    965,
+    275
+   ]
+  },
+  {
+   "baslik": "Taş İşleme Atölyesi",
+   "metin": "Ön plandaki alanda işçiler büyük taş blokları yontmaktadır. Bu detay sanatçının inşaat tekniklerine olan hakimiyetini gösterir.",
+   "kutu": [
+    835,
+    270,
+    995,
+    480
+   ]
+  },
+  {
+   "baslik": "Liman ve Gemiler",
+   "metin": "Kulenin sağ tarafındaki sahil şeridinde hareketli bir liman görünür. Yelkenli gemiler inşaat için malzeme taşıyor gibi görünmektedir.",
+   "kutu": [
+    595,
+    840,
+    890,
+    995
+   ]
+  },
+  {
+   "baslik": "Kuleye Tırmanan Yol",
+   "metin": "Devasa kulenin etrafını saran spiral yol boyunca küçük insan figürleri ve malzeme taşıyan araçlar yukarı doğru ilerlemektedir.",
+   "kutu": [
+    260,
+    480,
+    520,
+    680
+   ]
+  },
+  {
+   "baslik": "Bulutlara Değen Zirve",
+   "metin": "Kulenin en üst katları bulutların arasına kadar yükselir. İnşaatın bu en üst kısmında hala süren yoğun çaba ve iskeleler dikkat çeker.",
+   "kutu": [
+    35,
+    435,
+    255,
+    610
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1171,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_%28Bruegel%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-27"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

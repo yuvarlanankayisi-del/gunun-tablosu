@@ -1,0 +1,76 @@
+{
+ "id": "karda-avcilar",
+ "baslik": "Karda Avcılar",
+ "baslik_orijinal": "The Hunters in the Snow",
+ "ressam": "Pieter Bruegel",
+ "yil": "1565",
+ "ozet": "Pieter Bruegel the Elder'in 1565 tarihli Karda Avcılar tablosu Viyana'daki Kunsthistorisches Müzesi'nde sergilenmekte olup, kış mevsimindeki avcıları ve karlı köy manzarasını tasvir eder.",
+ "hikaye": "Bu eser, sanatçının yılın farklı aylarını anlatan serisinin bir parçasıdır ve erken dönemin Labours of the Months geleneğini takip eder. Tablo, Küçük Buz Çağı'nın sert kış koşullarında geçen kırsal yaşamı gözler önüne serer. Günümüzde Kuzey Rönesans'ının en ünlü ve popüler seküler resimlerinden biri olarak kabul edilmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Yorgun Avcılar ve Köpekleri",
+   "metin": "Avdan dönen yorgun avcılar ve zayıf düşmüş köpekleri, pek de verimli geçmeyen bir günün izlerini taşır.",
+   "kutu": [
+    480,
+    0,
+    990,
+    420
+   ]
+  },
+  {
+   "baslik": "Kuytu Hanın Ateşi",
+   "metin": "Hanın önünde toplanan insanlar, dışarıda yaktıkları ateşle domuz tütsüleme hazırlığı yapmaktadır.",
+   "kutu": [
+    500,
+    0,
+    710,
+    200
+   ]
+  },
+  {
+   "baslik": "Dondurucu Gölde Buz Pateni",
+   "metin": "Uzaktaki donmuş gölün üzerinde insanları buz pateni yaparken ve çeşitli kış oyunları oynarken görürüz.",
+   "kutu": [
+    480,
+    500,
+    680,
+    950
+   ]
+  },
+  {
+   "baslik": "Donmuş Su Değirmeni",
+   "metin": "Manzaranın sağ alt köşesinde yer alan su değirmeninin çarkı, şiddetli soğuktan dolayı donmuş durumdadır.",
+   "kutu": [
+    630,
+    780,
+    930,
+    990
+   ]
+  },
+  {
+   "baslik": "Uzaklardaki Sarp Dağlar",
+   "metin": "Alçak ülkeler coğrafyasında normalde bulunmayan sarp ve sivri dağ zirveleri ufuk çizgisinde yükselir.",
+   "kutu": [
+    100,
+    800,
+    400,
+    990
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1138,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+  "commons": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-27"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

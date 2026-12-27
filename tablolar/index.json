@@ -222,5 +222,37 @@
   "yil": "1851-1852",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "sutcu-kadin",
+  "baslik": "Süt Döken Kadın",
+  "ressam": "Johannes Vermeer",
+  "yil": "yaklaşık 1658",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "karda-avcilar",
+  "baslik": "Karda Avcılar",
+  "ressam": "Pieter Bruegel",
+  "yil": "1565",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "babil-kulesi",
+  "baslik": "Babil Kulesi",
+  "ressam": "Pieter Bruegel",
+  "yil": "1563",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "elciler",
+  "baslik": "Elçiler",
+  "ressam": "Hans Holbein",
+  "yil": "1533",
+  "onaylandi": false,
+  "detay_sayisi": 5
  }
 ]

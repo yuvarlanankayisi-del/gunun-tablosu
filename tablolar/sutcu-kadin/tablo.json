@@ -1,0 +1,81 @@
+{
+ "id": "sutcu-kadin",
+ "baslik": "Süt Döken Kadın",
+ "baslik_orijinal": "The Milkmaid (Vermeer)",
+ "ressam": "Johannes Vermeer",
+ "yil": "yaklaşık 1658",
+ "ozet": "Johannes Vermeer tarafından 1658 civarında yapılan Süt Döken Kadın tablosu, Amsterdam'daki Rijksmuseum'da sergilenmektedir ve sade bir odada süt döken bir hizmetçiyi tasvir eder.",
+ "hikaye": "Johannes Vermeer'in en unlu eserlerinden biri olan bu tablo, siradan bir ev isini olağanustu bir isik ve doku hassasiyetiyle ele alir. Hizmetci kadin figuresi, Hollanda resim sanatinda hem caliskanligin hem de donemin sembolik geleneginin bir yansimasidir. Bugun muzenin en buyuk cazibe merkezlerinden biri olarak kabul edilmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Sol Pencere",
+   "metin": "Sol taraftaki penceraden iceri giren yogun isik, sahneyi ve objeleri aydinlatarak resme derinlik katar.",
+   "kutu": [
+    0,
+    0,
+    480,
+    140
+   ]
+  },
+  {
+   "baslik": "Başlık ve Yüz",
+   "metin": "Kadın başında beyaz keten bir başlık takmaktadır ve yüzünde hafif bir dalgınlık ifadesi görülür.",
+   "kutu": [
+    150,
+    465,
+    335,
+    695
+   ]
+  },
+  {
+   "baslik": "Süt Kabı",
+   "metin": "Kadın elindeki toprak kaptan yayvan toprak kaba özenle süt dökmektedir.",
+   "kutu": [
+    440,
+    275,
+    615,
+    435
+   ]
+  },
+  {
+   "baslik": "Ekmek Sepeti",
+   "metin": "Masanın üzerindeki sepetin içinde ve etrafında farklı çeşitlerde ekmekler yer alır.",
+   "kutu": [
+    595,
+    55,
+    775,
+    335
+   ]
+  },
+  {
+   "baslik": "Ayak Isıtıcısı",
+   "metin": "Arka planda zeminde ahşap bir ayak ısıtıcısı bulunmaktadır.",
+   "kutu": [
+    825,
+    765,
+    960,
+    920
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1424,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Milkmaid_%28Vermeer%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-27"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Hasir Sepet",
+   "neden": "Açıklamada sepetin altında metal bir kap olduğu belirtiliyor ancak görüntüde sepetin altında metal kap yerine başka bir sepet veya farklı bir hasır örgü nesne bulunmaktadır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
