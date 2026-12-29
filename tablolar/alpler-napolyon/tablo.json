@@ -1,0 +1,81 @@
+{
+ "id": "alpler-napolyon",
+ "baslik": "Napolyon Alpleri Geçerken",
+ "baslik_orijinal": "Jacques-Louis David",
+ "ressam": "Jacques-Louis David",
+ "yil": "1801-1805",
+ "ozet": "Jacques-Louis David, 1794 yılında Paris'te kendisini ressam olarak tasvir ettiği bu portrede neoklasik dönemin öncü sanatçısını gösterir.",
+ "hikaye": "Sanat tarihi kaynaklarına göre Jacques-Louis David, Fransa'da altı farklı siyasi rejim döneminde yaşamış üretken bir ressamdır. Robespierre'in düşüşünden sonra hapsedilen sanatçı daha sonra Napolyon ile yakın ilişki kurmuştur. Bu eser, onun erken dönem portre anlayışını ve teknik başarısını yansıtır.",
+ "detaylar": [
+  {
+   "baslik": "Kıvırcık Saçlar",
+   "metin": "Sanatçının başını çevreleyen kahverengi kıvırcık saçları, yüze odaklanmayı sağlar.",
+   "kutu": [
+    48,
+    332,
+    335,
+    712
+   ]
+  },
+  {
+   "baslik": "Beyaz Boyun Bağıtı",
+   "metin": "Dönemin modasını yansıtan büyük beyaz kumaş boyun bağı, koyu renkli giysilerle tezat oluşturur.",
+   "kutu": [
+    339,
+    321,
+    680,
+    638
+   ]
+  },
+  {
+   "baslik": "Kahverengi Ceket",
+   "metin": "Üzerindeki geniş yakalı kahverengi ceket, ressamın kıyafet seçimindeki dönemsel özellikleri gösterir.",
+   "kutu": [
+    314,
+    176,
+    1000,
+    860
+   ]
+  },
+  {
+   "baslik": "Palet ve Fırça",
+   "metin": "Sol elinde tuttuğu boya paleti ve fırçalar, onun ressam kimliğini doğrudan vurgular.",
+   "kutu": [
+    647,
+    0,
+    999,
+    390
+   ]
+  },
+  {
+   "baslik": "Ahşap Koltuk",
+   "metin": "Sağ tarafta görülen oyma ahşap detaylı koltuk, portrenin iç mekan atmosferini tamamlar.",
+   "kutu": [
+    603,
+    730,
+    1000,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1255,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Jacques-Louis_David",
+  "commons": "https://commons.wikimedia.org/wiki/File:Autoportrait_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3705_%3B_MN_102.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-29"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Yuz Hatlari",
+   "neden": "Açıklamada 'ressamın' yüz hatlarından bahsedilmektedir ancak bu tablo Jacques-Louis David tarafından yapılmış Napolyon'un portresidir ve bu yüz Napoleon'a aittir, ressamın kendisine ait değildir."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

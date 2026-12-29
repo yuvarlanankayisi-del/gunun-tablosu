@@ -1,0 +1,71 @@
+{
+ "id": "temeraire",
+ "baslik": "Savaşçı Temeraire",
+ "baslik_orijinal": "The Fighting Temeraire",
+ "ressam": "J. M. W. Turner",
+ "yil": "1839",
+ "ozet": "İngiliz sanatçı Joseph Mallord William Turner tarafından 1838'de yapılan ve Londra'daki National Gallery'de sergilenen Savaşçı Temeraire tablosu, Trafalgar Savaşı'nın eski kahramanı olan devasa savaş gemisinin hurdaya çıkarılmak üzere bir buharkarlı tugboat tarafindan çekilişini gösterir.",
+ "hikaye": "Resim, Trafalgar Savaşı'nın ünlü savaş gemisi Temeraire'in son yolculuğunu ve buharkarlı gemilerin devrinin başlayışını konu alır. Dönemin sanat zirvesindeki Turner, bu eseri kendi favorisi olarak görmüş ve ölümüne dek saklamıştır. 2005 yılında halk oylamasıyla Britanya'nın en sevilen tablosu seçilmiştir ve 2020'de yeni 20 sterlinlik banknotların üzerinde yer almıştır.",
+ "detaylar": [
+  {
+   "baslik": "Hayaletimsi Savaş Gemisi",
+   "metin": "Sol tarafta yer alan soluk renkli devasa gemi, Trafalgar Savaşı'nın ünlü savaş gemisi Temeraire'dir.",
+   "kutu": [
+    200,
+    130,
+    780,
+    420
+   ]
+  },
+  {
+   "baslik": "Karakimli Buharkarlı Tugboat",
+   "metin": "Temeraire'i çeken, yüksek bacasından koyu dumanlar çıkan küçük ve siyah buharkarlı teknedir.",
+   "kutu": [
+    350,
+    250,
+    800,
+    430
+   ]
+  },
+  {
+   "baslik": "Soluk Ay Işığı",
+   "metin": "Sol üst köşede görünen ince hilal ve nehir üzerindeki yansıması yeni endüstri çağını simgeler.",
+   "kutu": [
+    120,
+    70,
+    300,
+    160
+   ]
+  },
+  {
+   "baslik": "Nehir ve Yansımalar",
+   "metin": "Nehrin sakin yüzeyi güneş batımının kırmızı tonlarını ve teknelerin siluetlerini pürüzsüz şekilde yansıtır.",
+   "kutu": [
+    750,
+    0,
+    1000,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1188,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire",
+  "commons": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-29"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Batan Gunes",
+   "neden": "Açıklamada güneşin sağ tarafta olduğu belirtiliyor, ancak görselde güneş orta kısımda yer almaktadır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

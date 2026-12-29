@@ -254,5 +254,37 @@
   "yil": "1533",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "kabus",
+  "baslik": "Kâbus",
+  "ressam": "Henry Fuseli",
+  "yil": "1781",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "marat",
+  "baslik": "Marat'nın Ölümü",
+  "ressam": "Jacques-Louis David",
+  "yil": "1793",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "alpler-napolyon",
+  "baslik": "Napolyon Alpleri Geçerken",
+  "ressam": "Jacques-Louis David",
+  "yil": "1801-1805",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "temeraire",
+  "baslik": "Savaşçı Temeraire",
+  "ressam": "J. M. W. Turner",
+  "yil": "1839",
+  "onaylandi": false,
+  "detay_sayisi": 4
  }
 ]

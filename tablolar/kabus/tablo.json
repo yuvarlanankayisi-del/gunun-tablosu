@@ -1,0 +1,76 @@
+{
+ "id": "kabus",
+ "baslik": "Kâbus",
+ "baslik_orijinal": "The Nightmare",
+ "ressam": "Henry Fuseli",
+ "yil": "1781",
+ "ozet": "Isvicreli sanatci Henry Fuseli tarafindan 1781 yilinda yapilan Kabus tablosu, derin bir uykudaki kadinin gogusune cokmus seytani bir yaratigi ve karanliktan bakan bir ati gosterir.",
+ "hikaye": "Tablo, 1782 yılında Londra'daki Kraliyet Akademisi'nde sergilendiğinde büyük bir sansasyon yarattı ve sanatçının ilk ticari başarısı oldu. Eser, kabus kelimesinin etimolojisindeki folklorik inançları ve insan bilinçaltını görselleştirmesiyle ünlendi. Dönemin edebi ve gotik eserlerine ilham veren bu tablo, aşk acısının ve bastırılmış arzuların bir temsili olarak yorumlanmıştır.",
+ "detaylar": [
+  {
+   "baslik": "Uyuyan Kadın",
+   "metin": "Kadin yatakta asagi sarkmis basi ve beyaz geceligiyle derin ve olumsuzi bir uykuda gorunuyor.",
+   "kutu": [
+    353,
+    105,
+    969,
+    876
+   ]
+  },
+  {
+   "baslik": "Kabus Yaratığı",
+   "metin": "Kadinin gogusune cokmus olan maymun benzeri seytani incubus, dogrudan izleyiciye bakiyor.",
+   "kutu": [
+    65,
+    532,
+    442,
+    755
+   ]
+  },
+  {
+   "baslik": "Karanlıktaki At",
+   "metin": "Kırmızı perdelerin arasından bakan kör gözlü at başı, ingilizce kabus kelimesindeki mare'yi simgeler.",
+   "kutu": [
+    81,
+    191,
+    353,
+    335
+   ]
+  },
+  {
+   "baslik": "Komodin ve Eşyalar",
+   "metin": "Yatağın başucundaki küçük masanın üzerinde bir şişe ve ayna yer alıyor.",
+   "kutu": [
+    530,
+    48,
+    680,
+    253
+   ]
+  },
+  {
+   "baslik": "Kırmızı Perdeler",
+   "metin": "Arka plandaki koyu kırmızı kadife perdeler, tabloya tiyatral ve gotik bir hava katıyor.",
+   "kutu": [
+    10,
+    150,
+    894,
+    915
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1284,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Nightmare",
+  "commons": "https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-29"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
