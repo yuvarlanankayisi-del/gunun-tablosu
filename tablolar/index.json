@@ -286,5 +286,37 @@
   "yil": "1839",
   "onaylandi": false,
   "detay_sayisi": 4
+ },
+ {
+  "id": "basak-toplayanlar",
+  "baslik": "Başak Toplayan Kadınlar",
+  "ressam": "Jean-François Millet",
+  "yil": "1857",
+  "onaylandi": false,
+  "detay_sayisi": 4
+ },
+ {
+  "id": "salincak",
+  "baslik": "Salıncak",
+  "ressam": "Jean-Honoré Fragonard",
+  "yil": "yaklaşık 1767",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "primavera",
+  "baslik": "İlkbahar",
+  "ressam": "Sandro Botticelli",
+  "yil": "yaklaşık 1480",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "aziz-matta",
+  "baslik": "Aziz Matta'nın Çağrılışı",
+  "ressam": "Caravaggio",
+  "yil": "1599-1600",
+  "onaylandi": false,
+  "detay_sayisi": 4
  }
 ]

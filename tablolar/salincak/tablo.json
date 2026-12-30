@@ -1,0 +1,76 @@
+{
+ "id": "salincak",
+ "baslik": "Salıncak",
+ "baslik_orijinal": "The Swing (Fragonard)",
+ "ressam": "Jean-Honoré Fragonard",
+ "yil": "yaklaşık 1767",
+ "ozet": "Jean-Honore Fragonard'in 18. yuzyila tarihlenen ve Londra'daki Wallace Collection'da sergilenen Salincak adli tablosu,, yemyesil bir bahcede salincakta sallanan pembe elbiseli zarafet sahibi bir kadini ve ona eslik eden iki erkegi gosterir.",
+ "hikaye": "Bu unlu Rokoko basyapiti, bir saray mensubunun sevgilisini salincakta sallarken resmetmesini istemesiyle baslar; ancak ilk ressam bu hafif mesrep isi reddetmis ve is Fragonard'a kalmistir. Donemin aristokratik zevkini, ayrintilardaki gizli ask oyunlarini ve hafifligi en net yansitansanat eserlerinden biridir. Bugun sanat tarihinin en bilinen ve en cok gonderme yapilan tablolari arasinda yer almaktadir.",
+ "detaylar": [
+  {
+   "baslik": "Salinctaki Kadin",
+   "metin": "Pembe, kabarık elbisesiyle salıncakta sallanan kadın tablonun merkezindedir ve sol ayağındaki ayakkabıyı havaya fırlatmaktadır.",
+   "kutu": [
+    486,
+    252,
+    796,
+    686
+   ]
+  },
+  {
+   "baslik": "Gizlenen Genç Adam",
+   "metin": "Sol alttaki caliliklarin arasina gizlenmis genc adam, elindeki sapkasiyla kadinin elbisesine dogru isaret etmektedir.",
+   "kutu": [
+    722,
+    57,
+    908,
+    313
+   ]
+  },
+  {
+   "baslik": "Şapkalı Heykel",
+   "metin": "Sol kenarda kaide üzerinde yer alan putto heykeli, parmağını dudaklarına götürerek bu gizli ilişkiye sessiz olunmasını işaret etmektedir.",
+   "kutu": [
+    471,
+    0,
+    663,
+    107
+   ]
+  },
+  {
+   "baslik": "Salıncağı Sallayan Yaşlı Adam",
+   "metin": "Sağdaki karanlık gölgelerin arasında neredeyse kaybolmuş yaşlı adam, halatları çekerek salıncağı sallamaktadır.",
+   "kutu": [
+    693,
+    715,
+    928,
+    900
+   ]
+  },
+  {
+   "baslik": "Küçük Beyaz Köpek",
+   "metin": "Sağdaki yaşlı adamın yakınında, yerde duran küçük beyaz köpek olayları izlerken havlamaktadır.",
+   "kutu": [
+    899,
+    741,
+    979,
+    821
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1239,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Swing_%28Fragonard%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:The_Swing_%28P430%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-30"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

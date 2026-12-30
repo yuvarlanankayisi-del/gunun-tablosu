@@ -1,0 +1,71 @@
+{
+ "id": "aziz-matta",
+ "baslik": "Aziz Matta'nın Çağrılışı",
+ "baslik_orijinal": "The Calling of Saint Matthew",
+ "ressam": "Caravaggio",
+ "yil": "1599-1600",
+ "ozet": "İtalyan Barok ustası Caravaggio'nun 1599-1600 yıllarında yaptığı Aziz Matta'nın Çağrılışı tablosu, Roma'daki San Luigi dei Francesi kilisesinde sergilenmekte olup İsa'nın vergi toplama memuru Matta'yı çağırdığı anı betimler.",
+ "hikaye": "Bu eser, kardinalin vasiyeti üzerine Contarelli Şapeli'ni süslemek için Caravaggio'ya verilen ilk büyük kilise siparişidir. Sanatçı, İncil'deki bu sahneyi dönemin sıradan bir meyhane ortamına taşıyarak büyük bir yenilik yapmıştır. Eserdeki dramatik ışık kullanımı ve doğalcı üslup, Barok sanatının en ikonik örneklerinden biri olmasını sağlamıştır.",
+ "detaylar": [
+  {
+   "baslik": "Işın Demeti",
+   "metin": "Üst sağdaki pencereden girerek odalara yayılan bu güçlü ışık demeti, sahneye hem ilahi bir anlam katar hem de karanlık mekani aydınlatır.",
+   "kutu": [
+    0,
+    470,
+    360,
+    810
+   ]
+  },
+  {
+   "baslik": "Aziz Petrus",
+   "metin": "İsa'nın hemen önünde duran Petrus, sanki İsa'nın hareketini korumacı bir duruşla takip eder.",
+   "kutu": [
+    340,
+    765,
+    630,
+    930
+   ]
+  },
+  {
+   "baslik": "Matta'nın Tepkisi",
+   "metin": "Sanat tarihçilerine göre sakallı matta, şaşkınlıkla kendi göğsünü işaret ederek \"Beni mi?\" diye sormaktadır.",
+   "kutu": [
+    410,
+    235,
+    875,
+    450
+   ]
+  },
+  {
+   "baslik": "Masadaki Paralar",
+   "metin": "Masanın başında oturan gençler önlerindeki madeni paraları saymakla meşguldür, bu da onların dünyevi işlerle uğraştığını gösterir.",
+   "kutu": [
+    470,
+    60,
+    680,
+    280
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1511,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+  "commons": "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+  "lisans": "CC0 | Creative Commons Zero, Public Domain Dedication"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-30"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "İsa'nın Eli",
+   "neden": "Açıklamada İsa'nın uzanan elinden bahsedilmektedir, ancak sağlanan görüntüde esas olarak insan figürlerinin yüzleri ve üst gövdeleri görünmektedir, İsa'nın uzanan eli bu kesitte net olarak yer almamaktadır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

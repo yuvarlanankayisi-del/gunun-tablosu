@@ -1,0 +1,66 @@
+{
+ "id": "basak-toplayanlar",
+ "baslik": "Başak Toplayan Kadınlar",
+ "baslik_orijinal": "The Gleaners",
+ "ressam": "Jean-François Millet",
+ "yil": "1857",
+ "ozet": "Jean-Francois Millet tarafindan 1857 yilinda tamamlanan Başak Toplayan Kadınlar, Paris'teki Orsay Müzesi'nde sergilenmekte olup hasat sonrası tarlada kalan başakları toplayan üç köylü kadını tasvir eder.",
+ "hikaye": "Dönemin üst sınıfları, bu tabloyu alt sınıf işçileri yücelttiği ve devrim korkusu uyandırdığı için eleştirmiştir. Normalde dini veya mitolojik sahneler için ayrılan büyük bir tuvalin işçilik gibi sıradan bir konuya ayrılması tepki çekmiştir. Zamanla değeri anlaşılan eser, realist sanatın ve sosyal gerçekçiliğin başyapıtı olarak kabul edilmiştir.",
+ "detaylar": [
+  {
+   "baslik": "Eğilen Başak Toplayıcıları",
+   "metin": "Ön planda bel vermiş halde çalışan üç kadın, yoksulluğun ve ağır emeğin sembolü olarak gösterilmektedir.",
+   "kutu": [
+    292,
+    198,
+    864,
+    860
+   ]
+  },
+  {
+   "baslik": "Hasat ve Saman Yığınları",
+   "metin": "Arka planda yükselen büyük saman yığınları, başarıyla tamamlanmış zengin bir hasada işaret eder.",
+   "kutu": [
+    200,
+    131,
+    355,
+    313
+   ]
+  },
+  {
+   "baslik": "Uzaktaki Atlı Gözetmen",
+   "metin": "Tarlanın sağ kenarında at üstünde duran figür, çalışanları denetleyen bir toprak sahibini veya yöneticiyi temsil eder.",
+   "kutu": [
+    271,
+    844,
+    351,
+    924
+   ]
+  },
+  {
+   "baslik": "Arka Plandaki Ischiler",
+   "metin": "Ufuk çizgisine yakın bölgede hasat toplayan diğer kalabalık işçi grubu ve arabalar görülmektedir.",
+   "kutu": [
+    263,
+    298,
+    362,
+    597
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1198,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Gleaners",
+  "commons": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-30"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

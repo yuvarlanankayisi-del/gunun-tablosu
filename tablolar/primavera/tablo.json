@@ -1,0 +1,86 @@
+{
+ "id": "primavera",
+ "baslik": "İlkbahar",
+ "baslik_orijinal": "Primavera (Botticelli)",
+ "ressam": "Sandro Botticelli",
+ "yil": "yaklaşık 1480",
+ "ozet": "Sandro Botticelli tarafından on dokuzuncu yüzyılda Floransa Uffizi Galerisi'ne giren ve klasik mitolojiden figürleri bir bahçede buluşturan Primavera tablosu.",
+ "hikaye": "Sanat tarihinin en çok tartışılan ve bilinen eserlerinden biri olan Primavera, geç on beşinci yüzyılda yapılmıştır. Klasik mitolojiden figürleri bir araya getiren tablo, ilkbaharın doğuşunu ve doğanın bolluğunu simgeleyen bir alegori olarak kabul edilir. Eser, bugün Floransa'daki Uffizi Galerisi'nde sergilenmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Rüzgarın Nymph'i Yakalaması",
+   "metin": "Sağsa köşede mavi renkli rüzgar figürü Zefir, nymph Chloris'i yakalıyor. Ağzından çiçekler dökülen Chloris'in baharın tanrıçasına dönüştüğü an resmediliyor.",
+   "kutu": [
+    201,
+    755,
+    878,
+    989
+   ]
+  },
+  {
+   "baslik": "Çiçekli Elbiseli Flora",
+   "metin": "Zefir'in hemen solunda yer alan Flora, üzerinde yüzlerce farklı çiçek bulunan süslü elbisesiyle yere çiçek saçıyor. Gülüşü dönemin sanatında çok sıra dışı kabul edilir.",
+   "kutu": [
+    279,
+    584,
+    987,
+    780
+   ]
+  },
+  {
+   "baslik": "Ortadaki Venüs",
+   "metin": "Tablonun merkezinde kırmızı örtüsü ve mavi peleriniyle Venüs yer alıyor. Arkasındaki ağaçlar onun başının üzerinde kırdığı kemerle bir odak noktası oluşturuyor.",
+   "kutu": [
+    202,
+    442,
+    853,
+    638
+   ]
+  },
+  {
+   "baslik": "Ateş Eden Kupidon",
+   "metin": "Venüs'ün hemen üzerindeki havada asılı duran kör gözlü Kupidon, okunmuş yayını sola doğru yöneltmiş durumda.",
+   "kutu": [
+    0,
+    426,
+    126,
+    622
+   ]
+  },
+  {
+   "baslik": "Üç Güzellerin Dansı",
+   "metin": "Tablonun sol tarafına yakın bir konumda, ince beyaz giysileri içinde el ele tutuşarak dans eden üç kadın yani Üç Güzeller yer alıyor.",
+   "kutu": [
+    323,
+    149,
+    959,
+    468
+   ]
+  },
+  {
+   "baslik": "Merkür ve Bulutlar",
+   "metin": "En sol köşede kırmızı giysisi, kelesi ve kılıcıyla duran Merkür,ağaçların arasından yukarıya, gri bulutlara doğru değneğini uzatıyor.",
+   "kutu": [
+    253,
+    27,
+    952,
+    178
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1051,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Primavera_%28Botticelli%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-30"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
