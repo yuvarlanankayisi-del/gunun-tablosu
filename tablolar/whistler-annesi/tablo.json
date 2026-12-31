@@ -1,0 +1,76 @@
+{
+ "id": "whistler-annesi",
+ "baslik": "Ressamın Annesi",
+ "baslik_orijinal": "Whistler's Mother",
+ "ressam": "James McNeill Whistler",
+ "yil": "1871",
+ "ozet": "James McNeill Whistler tarafindan 1871 yilinda yapilan Ressamın Annesi tablosu, bugun Paris'teki Musee d'Orsay'de sergilenmekte olup sanatcinin annesi Anna McNeill Whistler'i profil portresi olarak gosterir.",
+ "hikaye": "James McNeill Whistler bu eseri Londra'da yasadigi donemde annesi model olarak poz veremeyecek kadar yorgun oldugu icin once ayakta tasarlamis ancak daha sonra oturur pozisyonda resmetmistir. Sanatcinin resmi bir portre olarak degil gri ve siyah renklerin bir duzenlemesi olarak gormesi ve Victorian donem seyircisinin buna tepki gostermesi eserin populerligini artirmistir. Gunumuzde Amerikan ikonasi ve Victorian Mona Lisa olarak bilinen tablo, annelik degerlerinin evrensel bir sembolu haline gelmistir.",
+ "detaylar": [
+  {
+   "baslik": "Sol Perde Deseni",
+   "metin": "Kompozisyonun sol tarafını kaplayan koyu renkli perde üzerindeki beyaz ve sarı motifler, tablonun monotonluğunu kırar.",
+   "kutu": [
+    34,
+    18,
+    796,
+    313
+   ]
+  },
+  {
+   "baslik": "Çerçeveli Tablo",
+   "metin": "Arkadaki gri duvar uzerinde asili duran siyah cerceveli manzara resmi, mekazin derinligini vurgular.",
+   "kutu": [
+    44,
+    311,
+    230,
+    563
+   ]
+  },
+  {
+   "baslik": "Annenin Kafa Profili",
+   "metin": "Anna McNeill Whistler profilden sola doğru bakmakta olup başında beyaz dantelli geleneksel bir bone taşır.",
+   "kutu": [
+    116,
+    725,
+    423,
+    853
+   ]
+  },
+  {
+   "baslik": "Koyu Elbise Ve Dantel",
+   "metin": "Siyah elbisenin kollarındaki beyaz dantel detayları, karanlık kıyafetin üzerinde hafiflik oluşturur.",
+   "kutu": [
+    435,
+    538,
+    526,
+    655
+   ]
+  },
+  {
+   "baslik": "Ayak Dayaması",
+   "metin": "Annenin ayaklarının altında bulunan sarı renkli küçük tabure, uzun poz süresince rahat etmesini sağlar.",
+   "kutu": [
+    792,
+    219,
+    878,
+    345
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1423,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Whistler%27s_Mother",
+  "commons": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-31"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

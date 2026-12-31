@@ -318,5 +318,37 @@
   "yil": "1599-1600",
   "onaylandi": false,
   "detay_sayisi": 4
+ },
+ {
+  "id": "anatomi-dersi",
+  "baslik": "Dr. Tulp'un Anatomi Dersi",
+  "ressam": "Rembrandt van Rijn",
+  "yil": "1632",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "arles-yatak-odasi",
+  "baslik": "Arles'daki Yatak Odası",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "whistler-annesi",
+  "baslik": "Ressamın Annesi",
+  "ressam": "James McNeill Whistler",
+  "yil": "1871",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "saturn",
+  "baslik": "Oğlunu Yiyen Satürn",
+  "ressam": "Francisco Goya",
+  "yil": "yaklaşık 1819-1823",
+  "onaylandi": false,
+  "detay_sayisi": 5
  }
 ]

@@ -1,0 +1,76 @@
+{
+ "id": "arles-yatak-odasi",
+ "baslik": "Arles'daki Yatak Odası",
+ "baslik_orijinal": "Bedroom in Arles",
+ "ressam": "Vincent van Gogh",
+ "yil": "1888",
+ "ozet": "Vincent van Gogh'un 1888 yılında Arles'da yaptığı bu ünlü tablo, sanatçının Sarı Ev'deki yatak odasını ve dinlenme temasını gösterir.",
+ "hikaye": "Van Gogh, Fransa'nın Arles kentinde tuttuğu Sarı Ev'deki odasını bu tabloda canlı renklerle resmetmiştir. Renklerin sadeliği ve eşyaların sağlamlığı ile zihinsel bir dinlenme hissi vermeyi amaçlamıştır. Sanatçının bu kompozisyonun üç farklı versiyonu bulunmaktadır ve bunlardan biri Amsterdam'daki Van Gogh Müzesi'nde sergilenmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Ahşap Yatak",
+   "metin": "Odada sağ tarafta yer alan parlak sarı renkli tahta yatak, kompozisyonun merkezindedir ve üzerinde kırmızı battaniye bulunur.",
+   "kutu": [
+    245,
+    452,
+    843,
+    934
+   ]
+  },
+  {
+   "baslik": "Kırmızı Battaniye",
+   "metin": "Yatağın üzerindeki canlı kırmızı battaniye, odanın sarı ve mavi tonlarındaki renk paleti içinde güçlü bir kontrast oluşturur.",
+   "kutu": [
+    366,
+    486,
+    565,
+    574
+   ]
+  },
+  {
+   "baslik": "Ahşap Masa ve Eşyalar",
+   "metin": "Pencerenin altında yer alan ahşap masanın üzerinde sürahi, lavabo ve diğer günlük eşyalar düzenli bir şekilde durur.",
+   "kutu": [
+    278,
+    149,
+    595,
+    349
+   ]
+  },
+  {
+   "baslik": "Sarıtaş Sandalye",
+   "metin": "Ön planda sol tarafta görülen sarı hasır oturaklı ahşap sandalye, odanın samimi ve sade atmosferini tamamlar.",
+   "kutu": [
+    372,
+    0,
+    853,
+    169
+   ]
+  },
+  {
+   "baslik": "Duvardaki Tablolar",
+   "metin": "Sağdaki duvarda sanatçının dostlarının portreleri olduğu düşünülen çerçeveli tablolar ve çizimler asılıdır.",
+   "kutu": [
+    0,
+    631,
+    287,
+    861
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1269,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+  "commons": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-31"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

@@ -358,5 +358,69 @@
   "baslik_tr": "Dokuzuncu Dalga",
   "ressam": "Ivan Ayvazovski",
   "yil": "1850"
+ },
+ {
+  "id": "gece-kafesi",
+  "wiki": "The Night Café",
+  "ara": "Vincent van Gogh The Night Café painting",
+  "baslik_tr": "Gece Kafesi",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888"
+ },
+ {
+  "id": "filibeyazi-niluferler",
+  "wiki": "Water Lilies (Monet series)",
+  "ara": "Claude Monet Water Lilies (Monet series) painting",
+  "baslik_tr": "Filibeyazı Nilüferler",
+  "ressam": "Claude Monet",
+  "yil": ""
+ },
+ {
+  "id": "kurekcilerin-ogle-yemegi",
+  "wiki": "Luncheon of the Boating Party",
+  "ara": "Pierre-Auguste Renoir Luncheon of the Boating Party painting",
+  "baslik_tr": "Kürekçilerin Öğle Yemeği",
+  "ressam": "Pierre-Auguste Renoir",
+  "yil": "1881"
+ },
+ {
+  "id": "kirmizi-mavi-ve-sari-kompozisyon",
+  "wiki": "Composition with Red, Blue and Yellow",
+  "ara": "Piet Mondrian Composition with Red, Blue and Yellow painting",
+  "baslik_tr": "Kırmızı, Mavi ve Sarı Kompozisyon",
+  "ressam": "Piet Mondrian",
+  "yil": "1930"
+ },
+ {
+  "id": "uyuyan-cingene",
+  "wiki": "The Sleeping Gypsy",
+  "ara": "Henri Rousseau The Sleeping Gypsy painting",
+  "baslik_tr": "Uyuyan Çingene",
+  "ressam": "Henri Rousseau",
+  "yil": "1897"
+ },
+ {
+  "id": "sari-isa",
+  "wiki": "The Yellow Christ",
+  "ara": "Paul Gauguin The Yellow Christ painting",
+  "baslik_tr": "Sarı İsa",
+  "ressam": "Paul Gauguin",
+  "yil": "1889"
+ },
+ {
+  "id": "adele-bloch-bauer-in-portresi-i",
+  "wiki": "Portrait of Adele Bloch-Bauer I",
+  "ara": "Gustav Klimt Portrait of Adele Bloch-Bauer I painting",
+  "baslik_tr": "Adele Bloch-Bauer'in Portresi I",
+  "ressam": "Gustav Klimt",
+  "yil": "1907"
+ },
+ {
+  "id": "yasli-gitarist",
+  "wiki": "The Old Guitarist",
+  "ara": "Pablo Picasso The Old Guitarist painting",
+  "baslik_tr": "Yaşlı Gitarist",
+  "ressam": "Pablo Picasso",
+  "yil": "1904"
  }
 ]

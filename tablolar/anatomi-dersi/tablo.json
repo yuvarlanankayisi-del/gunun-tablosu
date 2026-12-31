@@ -1,0 +1,76 @@
+{
+ "id": "anatomi-dersi",
+ "baslik": "Dr. Tulp'un Anatomi Dersi",
+ "baslik_orijinal": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+ "ressam": "Rembrandt van Rijn",
+ "yil": "1632",
+ "ozet": "Rembrandt'ın 1632 tarihli ünlü eseri Dr. Tulp'un Anatomi Dersi, Lahey'deki Mauritshuis müzesinde sergilenmekte olup Dr. Nicolaes Tulp'un bir grubu anatomi üzerine bilgilendirdiği anı gösterir.",
+ "hikaye": "Amsterdam Cerrahlar Lonbasi tarafindan siparis edilen bu tablo, Rembrandt'in sehirdeki ilk buyuk grup portresidir. Eserde anatomi dersi veren Dr. Tulp, sol kolun kas yapisini doktorlara aciklamaktadir. Olum golgesi altindaki cansiz beden ise ayni gun idam edilen Aris Kindt adli sucluya aittir ve eser sanatcinin erken donem basyapiti olarak kabul edilir.",
+ "detaylar": [
+  {
+   "baslik": "Anatomi Kitabı",
+   "metin": "Tablonun sağ alt köşesinde yer alan devasa açık kitap, muhtemelen Andreas Vesalius'un ünlü anatomi eseridir.",
+   "kutu": [
+    690,
+    735,
+    1000,
+    995
+   ]
+  },
+  {
+   "baslik": "Dr. Nicolaes Tulp",
+   "metin": "Geniş kenarlı şapkası ve koyu renkli kıyafetiyle sağ tarafta oturan Dr. Tulp, el hareketleriyle kolun kaslarını açıklamaktadır.",
+   "kutu": [
+    250,
+    508,
+    775,
+    875
+   ]
+  },
+  {
+   "baslik": "Diseke Edilen Kol",
+   "metin": "Dr. Tulp'un cimbizla gosterdigi sol kolun kas ve tendon yapisi, Rembrandt tarafindanbuyuk bir dikkatle resmedilmistir.",
+   "kutu": [
+    595,
+    475,
+    780,
+    650
+   ]
+  },
+  {
+   "baslik": "Cansız Beden",
+   "metin": "Yatay olarak uzanan ve yüzü hafif gölgede kalan beden, dönemin idam edilen suçlusu Aris Kindt'a aittir.",
+   "kutu": [
+    585,
+    255,
+    880,
+    875
+   ]
+  },
+  {
+   "baslik": "İzleyen Doktorlar",
+   "metin": "Tablonun sol ve arka kısımlarında yer alan yakalı kıyafetli doktorlar, dersi büyük bir dikkatle takip etmektedir.",
+   "kutu": [
+    90,
+    0,
+    990,
+    595
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1205,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp",
+  "commons": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-31"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

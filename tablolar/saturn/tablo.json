@@ -1,0 +1,76 @@
+{
+ "id": "saturn",
+ "baslik": "Oğlunu Yiyen Satürn",
+ "baslik_orijinal": "Saturn Devouring His Son",
+ "ressam": "Francisco Goya",
+ "yil": "yaklaşık 1819-1823",
+ "ozet": "Francisco Goya tarafindan 1820-1823 yillari arasinda evinin duvarina yapilan ve günümüzde Madrid'deki Prado Müzesi'nde bulunan Ogulunu Yiyen Satürn, mitolojik bir figürün cocugunu yemesini tasvir eder.",
+ "hikaye": "Francisco Goya bu eseri, Madrid yakınlarındaki evinin duvarlarına yaptığı ve Kara Resimler olarak bilinen 14 duvara boyanmış çalışmadan biri olarak üretti. Kamuoyu için tasarlanmamış bu eserler, sanatçının yalnızlık, karanlık ve zihinsel durumunu yansıtır. Geleneksel olarak Satürn'ün çocuğunu yemesi mitine dayandırılır.",
+ "detaylar": [
+  {
+   "baslik": "Korku Dolu Gözler",
+   "metin": "Satürn'ün genişlemiş ve beyazlaşmış gözleri, delilik ve paranoyanın en çarpıcı göstergesidir.",
+   "kutu": [
+    108,
+    290,
+    248,
+    436
+   ]
+  },
+  {
+   "baslik": "Karanlık Ağız ve Kan",
+   "metin": "Devasa ağız ve kurbanın vücudundan akan kırmızı kan, şiddetin ve vahşetin dozunu artırır.",
+   "kutu": [
+    178,
+    362,
+    332,
+    532
+   ]
+  },
+  {
+   "baslik": "Sıkı Kavrama",
+   "metin": "Satürn'ün elleri, kurbanın sırtına ve kollarına öfkeyle saplanmıştır.",
+   "kutu": [
+    351,
+    434,
+    461,
+    574
+   ]
+  },
+  {
+   "baslik": "Kurbanın Vücudu",
+   "metin": "Sol kolu ve kafası yenmiş olan kurbanın beyaz teni karanlıkta belirginleşir.",
+   "kutu": [
+    267,
+    477,
+    482,
+    663
+   ]
+  },
+  {
+   "baslik": "Karanlık Arka Plan",
+   "metin": "Tablonun etrafındaki yoğun siyah fon, figürü tamamen karanlığın içinden fırlamış gibi gösterir.",
+   "kutu": [
+    0,
+    0,
+    1000,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 871,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Saturn_Devouring_His_Son",
+  "commons": "https://commons.wikimedia.org/wiki/File:Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2026-12-31"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
