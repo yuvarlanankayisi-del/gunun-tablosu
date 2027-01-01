@@ -1,0 +1,86 @@
+{
+ "id": "kurekcilerin-ogle-yemegi",
+ "baslik": "Kürekçilerin Öğle Yemeği",
+ "baslik_orijinal": "Luncheon of the Boating Party",
+ "ressam": "Pierre-Auguste Renoir",
+ "yil": "1881",
+ "ozet": "Fransiz izlenimci Pierre-Auguste Renoir tarafindan 1880-1881 yillarinda yapilan Kurekcilerin Ogle Yemekte tablosu, Washington D.C.'deki The Phillips Collection'da sergilenmekte olup sanatcinin arkadaslarini Chatou'daki Maison Fournaise restorannin balkonunda dinlenirken gosterir.",
+ "hikaye": "Bu unlu eser, figurleri, naturmorte ve manzarayi tek bir kompozisyonda basariyla birlestirir. Renoir tablosunda gelecekteki esi Aline Charigot ve sanat patronu Gustave Caillebotte dahil bircok yakin arkadasina yer vermistir. Izlenimci sergilerde buyuk begeni toplayan bu tablo, isigin venesais renklerin ustaca kullanimiyla bilinir.",
+ "detaylar": [
+  {
+   "baslik": "Sol Köşedeki Kürekçi",
+   "metin": "Sol tarafta ayakta duran, askılı atlet giymiş iri yararı adam, Chatou'daki restoranda tekne kiralama işleriyle ilgilenen Alphonse Fournaise, Jr.'dir.",
+   "kutu": [
+    88,
+    38,
+    597,
+    237
+   ]
+  },
+  {
+   "baslik": "Küçük Köpek ve Aline",
+   "metin": "Sol ön planda oturan ve küçük bir köpeği sevmekte olan kadın, Renoir'in ileride evleneceği Aline Charigot'dur.",
+   "kutu": [
+    396,
+    96,
+    888,
+    344
+   ]
+  },
+  {
+   "baslik": "Korkuluktaki Kadın",
+   "metin": "Balkon korkuluğuna yaslanmış şarap şapkalı güleryüzlü kadın, mekanın sahibi Fournaise'in kızı Louise-Alphonsine Fournaise'dir.",
+   "kutu": [
+    206,
+    335,
+    513,
+    497
+   ]
+  },
+  {
+   "baslik": "Masadaki Meyve ve Şişeler",
+   "metin": "Beyaz örtülü masanın üzerinde meyveler, üzüm salkımları ve çeşitli içecek şişeleri yer alarak canlı bir natürmort oluşturur.",
+   "kutu": [
+    504,
+    321,
+    804,
+    613
+   ]
+  },
+  {
+   "baslik": "Arkada İçiçe Girenler",
+   "metin": "Kompozisyonun arka planında silindir şapkalı adam ve diğer arkadaşlar sohbet ederek kalabalık bir sosyal ortam oluşturur.",
+   "kutu": [
+    103,
+    523,
+    442,
+    731
+   ]
+  },
+  {
+   "baslik": "Sağ Ön Plandaki Adam",
+   "metin": "Sag on planda sirtini donerek oturan beyaz atletli adam, izlenimci ceurenin onemli ismi ve ressam Gustave Caillebotte'dir.",
+   "kutu": [
+    398,
+    599,
+    994,
+    922
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1185,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party",
+  "commons": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-01"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

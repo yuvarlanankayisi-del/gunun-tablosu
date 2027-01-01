@@ -350,5 +350,37 @@
   "yil": "yaklaşık 1819-1823",
   "onaylandi": false,
   "detay_sayisi": 5
+ },
+ {
+  "id": "dokuzuncu-dalga",
+  "baslik": "Dokuzuncu Dalga",
+  "ressam": "Ivan Ayvazovski",
+  "yil": "1850",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "gece-kafesi",
+  "baslik": "Gece Kafesi",
+  "ressam": "Vincent van Gogh",
+  "yil": "1888",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "filibeyazi-niluferler",
+  "baslik": "Filibeyazı Nilüferler",
+  "ressam": "Claude Monet",
+  "yil": "",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "kurekcilerin-ogle-yemegi",
+  "baslik": "Kürekçilerin Öğle Yemeği",
+  "ressam": "Pierre-Auguste Renoir",
+  "yil": "1881",
+  "onaylandi": false,
+  "detay_sayisi": 6
  }
 ]

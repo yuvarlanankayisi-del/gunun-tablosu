@@ -1,0 +1,76 @@
+{
+ "id": "filibeyazi-niluferler",
+ "baslik": "Filibeyazı Nilüferler",
+ "baslik_orijinal": "Water Lilies (Monet series)",
+ "ressam": "Claude Monet",
+ "yil": "",
+ "ozet": "Claude Monet'in hayatının son döneminde ürettiği ünlü Filibeyazı Nilüferler serisinden devasa bir pano, bir müze salonunda sergilenirken görülüyor.",
+ "hikaye": "Fransız İzlenimci ressam Claude Monet, Giverny'deki evinin bahçesinde yer alan nilüfer havuzunu yaklaşık 250 yağlı boya tabloda ele almıştır. Yaşamının son otuz bir yılında odak noktası haline gelen bu eserler, sanatçının doğayı ve ışığı ele alış biçiminin zirvesini oluşturur. Bu devasa panolar dünya çapındaki önemli müzelerde sergilenmektedir.",
+ "detaylar": [
+  {
+   "baslik": "Sol Kenar Mavi Tonlar",
+   "metin": "Tablonun en sol kısmında suya yansıyan derin mavi tonlar ve ufak yeşil nilüfer yaprakları yer alır.",
+   "kutu": [
+    230,
+    20,
+    680,
+    240
+   ]
+  },
+  {
+   "baslik": "Aydınlık Pembe Alanlar",
+   "metin": "Kompozisyonun sol-orta bölümünde yumuşak pembe ve mor geçişler su yüzeyindeki ışığı yansıtır.",
+   "kutu": [
+    190,
+    240,
+    680,
+    480
+   ]
+  },
+  {
+   "baslik": "Koyu Ağaç Gölgeleri",
+   "metin": "Tablonun sağ orta kısmında su yüzeyine düşen koyu yeşil ve siyah ağaç gölgeleri dikkat çeker.",
+   "kutu": [
+    180,
+    480,
+    670,
+    720
+   ]
+  },
+  {
+   "baslik": "Sag Tarftaki Niluferler",
+   "metin": "Sağ taraftaki koyu kısımlarda su üstünde beliren nilüfer çiçekleri ve yaprak detayları bulunur.",
+   "kutu": [
+    300,
+    720,
+    750,
+    960
+   ]
+  },
+  {
+   "baslik": "Sergi Salonu Zemini",
+   "metin": "Tablonun hemen önünde ahşap parke zemin ve eseri korumak için çekilmiş ince bariyer teli uzanır.",
+   "kutu": [
+    580,
+    60,
+    890,
+    990
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 914,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Water_Lilies_%28Monet_series%29",
+  "commons": "https://commons.wikimedia.org/wiki/File:Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-01"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

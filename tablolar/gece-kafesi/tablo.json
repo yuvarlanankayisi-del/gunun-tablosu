@@ -1,0 +1,76 @@
+{
+ "id": "gece-kafesi",
+ "baslik": "Gece Kafesi",
+ "baslik_orijinal": "The Night Café",
+ "ressam": "Vincent van Gogh",
+ "yil": "1888",
+ "ozet": "Vincent van Gogh'un 1888 yilinda Arles'da yaptigi ve bugun Yale Universitesi Sanat Galerisi'nde bulunan Gece Kafesi tablosu, bir gece kuluplerinin ic mekanini ve yalniz insanlari gosterir.",
+ "hikaye": "Van Gogh, eylul 1888'de uc gece ust uste uyumadan bu resmi yapmistir. Amaci, kafe ortaminda insanin mahvoldugu veya kotuluklere bulastigi cehennemsi bir atmosferi kirmizi ve yesil gibi zit renklerle yansitmakti. Ekspresyonizmin erken bir ornegi olan eser, sanatcinin duygularini renkler yoluyla nasil aktardigini gosterir.",
+ "detaylar": [
+  {
+   "baslik": "Yesil Bilardo Masasi",
+   "metin": "Odanin ortasinda duran bu yesil masa, kirmizi duvarlarla siddetli bir zitlik olusturur.",
+   "kutu": [
+    390,
+    360,
+    780,
+    710
+   ]
+  },
+  {
+   "baslik": "Beyaz Giysili Sahip",
+   "metin": "Bilardo masasinin arkasinda, mekanin sahibi oldugu bilinen beyaz giysili bir adam izleyiciye bakar.",
+   "kutu": [
+    300,
+    620,
+    520,
+    720
+   ]
+  },
+  {
+   "baslik": "Uyuyan Musteriler",
+   "metin": "Sol taraftaki masada baslarini masaya dayamis uyuyan ya da sizmis insanlar gorulur.",
+   "kutu": [
+    380,
+    30,
+    550,
+    115
+   ]
+  },
+  {
+   "baslik": "Parildayan Lambalar",
+   "metin": "Tavandaki gaz lambalarinin etrafindaki sari ve yesil halkalar mekana sinirli bir hava katar.",
+   "kutu": [
+    50,
+    460,
+    310,
+    640
+   ]
+  },
+  {
+   "baslik": "Arka Kapi",
+   "metin": "Arka plandaki yarim perdeli kapi, izleyicinin gozunu derinliklere dogru ceken guclu perspektifin odak noktasidir.",
+   "kutu": [
+    230,
+    240,
+    490,
+    330
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1263,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+  "commons": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-01"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dokuzuncu-dalga",
+ "baslik": "Dokuzuncu Dalga",
+ "baslik_orijinal": "The Ninth Wave",
+ "ressam": "Ivan Ayvazovski",
+ "yil": "1850",
+ "ozet": "Rus ressam Ivan Ayvazovsky tarafindan 1850 yilinda yapilan ve Rus Devlet Muzesi'nde sergilenen Dokuzuncu Dalga tablosu, siddetli bir firtina sonrasi denizde hayatta kalmaya calisan insanlari gosterir.",
+ "hikaye": "Bu eser, Ivan Ayvazovsky'nin en unlu calismasi olarak bilinir ve sanatcinin okyanusun buyuklugunu renk ve isikla nasil yansittigini gosterir. Tablonun adi, denizcilikteki ust uste gelen buyuk dalgalardan sonra gelen inanilmaz buyuklukteki dalgayi ifade eden eski bir deyimden gelir. Gecenin firtinasindan sonra sicak tonlarin kullanilmasi, doganin siddetinin yaninda insanlara bir hayatta kalma umudu ve guzellik de katar.",
+ "detaylar": [
+  {
+   "baslik": "Aydinlik Gokyuzu ve Gunes",
+   "metin": "Tablonun ust kismini kaplayan sicak sari tonlari ve bulutlar arasindan sizan gunes isigi, firtinanin ardindan gelen umudu simgeler.",
+   "kutu": [
+    20,
+    480,
+    580,
+    980
+   ]
+  },
+  {
+   "baslik": "Devasa Yesil Dalga",
+   "metin": "Sol tarafta yukselen ve kopuklu zirvesiyle dikkat ceken dev dalga, doganin gucunu ve tehlikesini gozler onune serer.",
+   "kutu": [
+    440,
+    160,
+    680,
+    480
+   ]
+  },
+  {
+   "baslik": "Parcalanmis Gemi Kalintisi",
+   "metin": "On planda denizin uzerinde yuzen ve hactan izler tasiyan ahsap kalintilar, insanlara son siginak olmustur.",
+   "kutu": [
+    770,
+    220,
+    990,
+    580
+   ]
+  },
+  {
+   "baslik": "Hayatta Kalan Insanlar",
+   "metin": "Kalintilara tutunan ve ellerini kaldirarak yardim isteyen veya durumu kabullenen kisiler firtinanin insan uzerindeki etkisini gosterir.",
+   "kutu": [
+    740,
+    360,
+    890,
+    490
+   ]
+  },
+  {
+   "baslik": "Karanlik Dalga Ufku",
+   "metin": "Tablonun sag alt kesimindeki koyu mavi ve yesil tonlarindeki dalgalar, firtinanin izlerinin henuz tamamen bitmedigini gosterir.",
+   "kutu": [
+    700,
+    580,
+    990,
+    990
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1075,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Ninth_Wave",
+  "commons": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-01"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}
