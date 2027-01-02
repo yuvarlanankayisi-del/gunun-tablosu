@@ -1,0 +1,86 @@
+{
+ "id": "adele-bloch-bauer-in-portresi-i",
+ "baslik": "Adele Bloch-Bauer'in Portresi I",
+ "baslik_orijinal": "Portrait of Adele Bloch-Bauer I",
+ "ressam": "Gustav Klimt",
+ "yil": "1907",
+ "ozet": "Gustav Klimt tarafından 1903-1907 yılları arasında yapılan Adele Bloch-Bauer'in Portresi, bugün New York'taki Neue Galerie'de sergilenmekte olup zengin altın varak işçiliğiyle dikkat çeker.",
+ "hikaye": "Viyana'lı bankacı Ferdinand Bloch-Bauer tarafından eşi Adele için sipariş edilen bu eser, Klimt'in altın döneminin en önemli başyapıtlarından biridir. İkinci Dünya Savaşı sırasında nazi hükümeti tarafından yağmalanan tablo, uzun hukuki mücadeleler sonucunda ailenin varisi Maria Altmann'a iade edilmiştir. Sanat tarihinin en ünlü ve değerli eserlerinden biri olarak tanınmaktadır.",
+ "detaylar": [
+  {
+   "baslik": "Koyu Saç Stili",
+   "metin": "Modelin koyu renkli toplu saçları, arka plandaki yoğun altın tonları ve armoniyle tezat oluşturarak yüzünü öne çıkarır.",
+   "kutu": [
+    0,
+    520,
+    220,
+    715
+   ]
+  },
+  {
+   "baslik": "Işıltılı Boyunluk",
+   "metin": "Adele'in boynunu saran yoğun taşlı ve ışıltılı gerdanlık, portrenin zenginlik ve ihtişam unsurlarından biridir.",
+   "kutu": [
+    160,
+    580,
+    240,
+    660
+   ]
+  },
+  {
+   "baslik": "Birleştirilen Eller",
+   "metin": "Modelin elleri göğüs hizasında nazikçe birleşmektedir; bu duruş kompozisyona sakin ve zarif bir hava katar.",
+   "kutu": [
+    215,
+    490,
+    420,
+    605
+   ]
+  },
+  {
+   "baslik": "Altın Elbise Motifleri",
+   "metin": "Elbisenin üzerinde yer alan göz benzeri ve üçgen motifler, Bizans mozaiklerini çağrıştıran sembolik detaylardandır.",
+   "kutu": [
+    510,
+    500,
+    800,
+    740
+   ]
+  },
+  {
+   "baslik": "Geometrik Arka Plan",
+   "metin": "Başın arkasındaki dairesel ve kare formlar, Klimt'in altın döneminde sıkça kullandığı dekoratif öğelerdir.",
+   "kutu": [
+    65,
+    690,
+    225,
+    885
+   ]
+  },
+  {
+   "baslik": "Sanatçı İmzası",
+   "metin": "Tablonun sağ alt köşesinde Gustav Klimt'in imzası ve yapım yılına ait ibare seçilmektedir.",
+   "kutu": [
+    875,
+    915,
+    955,
+    995
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1599,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-02"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

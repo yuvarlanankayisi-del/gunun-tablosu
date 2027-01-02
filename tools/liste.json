@@ -422,5 +422,61 @@
   "baslik_tr": "Yaşlı Gitarist",
   "ressam": "Pablo Picasso",
   "yil": "1904"
+ },
+ {
+  "id": "amerikan-gotik",
+  "wiki": "American Gothic",
+  "ara": "Grant Wood American Gothic painting",
+  "baslik_tr": "Amerikan Gotik",
+  "ressam": "Grant Wood",
+  "yil": "1930"
+ },
+ {
+  "id": "broadway-boogie-woogie",
+  "wiki": "Broadway Boogie Woogie",
+  "ara": "Piet Mondrian Broadway Boogie Woogie painting",
+  "baslik_tr": "Broadway Boogie Woogie",
+  "ressam": "Piet Mondrian",
+  "yil": "1943"
+ },
+ {
+  "id": "ekmek-sepeti",
+  "wiki": "The Basket of Bread",
+  "ara": "Salvador Dali The Basket of Bread painting",
+  "baslik_tr": "Ekmek Sepeti",
+  "ressam": "Salvador Dali",
+  "yil": "1945"
+ },
+ {
+  "id": "siyah-kare",
+  "wiki": "Black Square",
+  "ara": "Kazimir Malevich Black Square painting",
+  "baslik_tr": "Siyah Kare",
+  "ressam": "Kazimir Malevich",
+  "yil": "1915"
+ },
+ {
+  "id": "kirmizi-studyo",
+  "wiki": "The Red Studio",
+  "ara": "Henri Matisse The Red Studio painting",
+  "baslik_tr": "Kırmızı Stüdyo",
+  "ressam": "Henri Matisse",
+  "yil": "1911"
+ },
+ {
+  "id": "dans",
+  "wiki": "Dance (Matisse)",
+  "ara": "Henri Matisse Dance (Matisse) painting",
+  "baslik_tr": "Dans",
+  "ressam": "Henri Matisse",
+  "yil": "1910"
+ },
+ {
+  "id": "avignonlu-kizlar",
+  "wiki": "Les Demoiselles d'Avignon",
+  "ara": "Pablo Picasso Les Demoiselles d'Avignon painting",
+  "baslik_tr": "Avignonlu Kızlar",
+  "ressam": "Pablo Picasso",
+  "yil": "1907"
  }
 ]

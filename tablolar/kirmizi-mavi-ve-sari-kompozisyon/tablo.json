@@ -1,0 +1,81 @@
+{
+ "id": "kirmizi-mavi-ve-sari-kompozisyon",
+ "baslik": "Kırmızı, Mavi ve Sarı Kompozisyon",
+ "baslik_orijinal": "Composition with Red, Blue and Yellow",
+ "ressam": "Piet Mondrian",
+ "yil": "1930",
+ "ozet": "Piet Mondrian'in 1930 tarihli Kirmizi, Mavi ve Sari Kompozisyon adli yagli boya tablosu Zurich'teki Kunsthaus muzesinde sergilenmektedir ve soyut geometrik duzenlemeleri gosterir.",
+ "hikaye": "Bu eser, sanatçının saf renkler ve temel geometrik formlarla evrensel bir denge arayışının önemli bir örneğidir. Kalın siyah çizgiler ve üç temel renk kullanılarak zıtlıkların uyumu ve dinamik kuvvetlerin dengesi amaçlanmıştır. Mondrian, doğanın karmaşasından arınmış saf bir sanat dili kurmayı hedeflemiştir.",
+ "detaylar": [
+  {
+   "baslik": "Kalın Siyah Çizgiler",
+   "metin": "Tablonun bütününü bölen kalın siyah fırça izleri, farklı renk düzlemlerinin sınırlarını tanımlar.",
+   "kutu": [
+    39,
+    222,
+    706,
+    881
+   ]
+  },
+  {
+   "baslik": "Sol Üst Beyaz Düzlem",
+   "metin": "Siyah çizgilerle çevrili bu beyaz alanda hafif yüzey çatlakları ve doku fark edilmektedir.",
+   "kutu": [
+    27,
+    24,
+    308,
+    228
+   ]
+  },
+  {
+   "baslik": "Alt Kısımdaki Mavi Alan",
+   "metin": "Sol alt köşede yer alan canlı mavi renk, kompozisyona farklı bir ağırlık ve denge katar.",
+   "kutu": [
+    735,
+    1,
+    977,
+    229
+   ]
+  },
+  {
+   "baslik": "Sanatcinin Imbasi",
+   "metin": "Sol alt köşede mavi alanın hemen üzerinde sanatçının PM 30 imzası ve tarihi yer alır.",
+   "kutu": [
+    909,
+    127,
+    989,
+    223
+   ]
+  },
+  {
+   "baslik": "Alt Sağ Sarı Blok",
+   "metin": "Sağ alt köşede yer alan sarı dikdörtgen, kompozisyonun diğer üç temel renginden biridir.",
+   "kutu": [
+    824,
+    903,
+    976,
+    983
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1578,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/Composition_with_Red%2C_Blue_and_Yellow",
+  "commons": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-02"
+ },
+ "elenen_detaylar": [
+  {
+   "baslik": "Buyuk Kirmizi Alan",
+   "neden": "Açıklamada kırmızı dikdörtgenin sağ üst köşede yer aldığı belirtiliyor ancak görüntüde kırmızı alan tüm kadrajı kaplamaktadır ve sağ üst köşede konumlanmamıştır."
+  }
+ ],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

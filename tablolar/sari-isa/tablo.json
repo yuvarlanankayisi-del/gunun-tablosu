@@ -1,0 +1,76 @@
+{
+ "id": "sari-isa",
+ "baslik": "Sarı İsa",
+ "baslik_orijinal": "The Yellow Christ",
+ "ressam": "Paul Gauguin",
+ "yil": "1889",
+ "ozet": "Paul Gauguin tarafindan 1889 yilinda Pont-Aven'de yapilan Sari Isa, Buffalo AKG Muzesi'nde sergilenen ve on dokuzuncu yuzyil Fransa'sinda Breton kadinlarinin toplandigi bir cit celithini gosteren sembolist bir basyagittir.",
+ "hikaye": "Paul Gauguin'in 1889 yilinda Pont-Aven'de resmettigi bu eser, Yesil Isa ile birlikte sembolist resmin en onemli yapitlarindan biri olarak kabul edilir. Tabloda Isa'nin cit celithi, on dokuzuncu yuzyil kuzey Fransa'sinda yerel geleneksel kiyafetli Breton kadinlarinin dualari esliginde konumlandirilmistir. Sanatci, figuresel formlari belirgin kalin cizgilerle sinirlamis ve kloazonnizm akiminin ozelliklerini yansitmistir. Sonbahar renklerinin hakim oldugu peyzaj, Isa'nin figurundeki baskin sari tonu destekler.",
+ "detaylar": [
+  {
+   "baslik": "Sarı İsa Figürü",
+   "metin": "Tablonun merkezindeki İsa figürü, güçlü sarı tonları ve kalın koyu çizgileriyle dikkat çeker ve kloazonnizm akımının tipik bir örneğidir.",
+   "kutu": [
+    0,
+    0,
+    790,
+    867
+   ]
+  },
+  {
+   "baslik": "Dua Eden Kadınlar",
+   "metin": "Sol alt köşede geleneksel Breton kıyafetleri ve beyaz başlıklarıyla oturan kadınlar, sahneye yerel bir atmosfer katar.",
+   "kutu": [
+    542,
+    0,
+    1000,
+    342
+   ]
+  },
+  {
+   "baslik": "Orta Plan Kadın",
+   "metin": "Tahta haçtan sol tarafta oturan mavi elbiseli ve turuncu önlüklü kadın, ellerini önünde kavuşturmuş dua etmektedir.",
+   "kutu": [
+    500,
+    87,
+    827,
+    346
+   ]
+  },
+  {
+   "baslik": "Tepeler ve Sonbahar Renkleri",
+   "metin": "Arka plandaki yumuşak tepeler ve sarı, kırmızı ile yeşil tonlarındaki sonbahar ağaçları, kompozisyonun renk paletini tamamlar.",
+   "kutu": [
+    210,
+    502,
+    596,
+    1000
+   ]
+  },
+  {
+   "baslik": "Duvardaki Figuroler",
+   "metin": "Orta alandaki taş duvarın üzerinden atlamaya çalışan veya eğilen geleneksel giyimli küçük insan figürü görülmektedir.",
+   "kutu": [
+    538,
+    642,
+    623,
+    771
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1272,
+ "yukseklik": 1600,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Yellow_Christ",
+  "commons": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_-_The_Yellow_Christ_%28Le_Christ_jaune%29_1889.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-02"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

@@ -1,0 +1,86 @@
+{
+ "id": "uyuyan-cingene",
+ "baslik": "Uyuyan Çingene",
+ "baslik_orijinal": "The Sleeping Gypsy",
+ "ressam": "Henri Rousseau",
+ "yil": "1897",
+ "ozet": "Henri Rousseau tarafından 1897 yılında yapılan Uyuyan Çingene tablosu, New York Modern Sanat Müzesi'nde sergilenmektedir ve ay ışığı altında uyuyan bir kadın ile aslanın fantastik karşılaşmasını gösterir.",
+ "hikaye": "Sanatcinin saf sanat anlayisiyla olusturdugu bu eser, ilk sergilendigi donemde yeterli ilgiyi gormese de yillar sonra Modern Sanat Muzesi koleksiyonuna katilmistir. Tabloda colde uyuyan oriental kostumlu kadin ve onu koklayan aslanin huzurlu sessizligi islenmistir. Yapit, naif sanat akiminin en unlu ve buyuleyici orneklerinden biri olarak kabul edilir.",
+ "detaylar": [
+  {
+   "baslik": "Parlak Dolunay",
+   "metin": "Koyu mavi gökyüzünde parlayan yuvarlak dolunay, kompozisyona şiirsel ve gizemli bir hava katar.",
+   "kutu": [
+    26,
+    804,
+    131,
+    899
+   ]
+  },
+  {
+   "baslik": "Dağ Silüetleri",
+   "metin": "Arka planda uzanan kurak dağ silüetleri, kompozisyona derinlik kazandıran sakin bir ufuk çizgisi oluşturur.",
+   "kutu": [
+    486,
+    0,
+    638,
+    1000
+   ]
+  },
+  {
+   "baslik": "Meraklı Aslan",
+   "metin": "Yeleli aslan, uyuyan kadının başucuna kadar gelmiş ve onu sakin bir şekilde koklamaktadır.",
+   "kutu": [
+    239,
+    277,
+    654,
+    701
+   ]
+  },
+  {
+   "baslik": "Renkli Elbise",
+   "metin": "Kadın, rengarenk çizgili uzun bir elbise giymiş ve benzer desenli bir örtünün üzerinde yatmaktadır.",
+   "kutu": [
+    538,
+    355,
+    873,
+    933
+   ]
+  },
+  {
+   "baslik": "Müzik Aleti",
+   "metin": "Kişinin hemen yanında duran mandolin, onun dolaşmaya çıkan bir müzik oyuncusu olduğunu gösterir.",
+   "kutu": [
+    722,
+    679,
+    929,
+    921
+   ]
+  },
+  {
+   "baslik": "Su Jarresi",
+   "metin": "Kompozisyonun sağ köşesinde yer alan uzun boyunlu kahverengi jarre, çöl yolculuğu detayını tamamlar.",
+   "kutu": [
+    678,
+    920,
+    922,
+    1000
+   ]
+  }
+ ],
+ "resim": "resim.jpg",
+ "genislik": 1600,
+ "yukseklik": 1023,
+ "kaynak": {
+  "vikipedi": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy",
+  "commons": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+  "lisans": "Public domain | Public domain"
+ },
+ "uretim": {
+  "model": "gemini-3.5-flash-lite",
+  "tarih": "2027-01-02"
+ },
+ "elenen_detaylar": [],
+ "onaylandi": false,
+ "imla_duzeltildi": true
+}

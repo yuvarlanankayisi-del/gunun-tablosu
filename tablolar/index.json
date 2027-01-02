@@ -382,5 +382,37 @@
   "yil": "1881",
   "onaylandi": false,
   "detay_sayisi": 6
+ },
+ {
+  "id": "kirmizi-mavi-ve-sari-kompozisyon",
+  "baslik": "Kırmızı, Mavi ve Sarı Kompozisyon",
+  "ressam": "Piet Mondrian",
+  "yil": "1930",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "uyuyan-cingene",
+  "baslik": "Uyuyan Çingene",
+  "ressam": "Henri Rousseau",
+  "yil": "1897",
+  "onaylandi": false,
+  "detay_sayisi": 6
+ },
+ {
+  "id": "sari-isa",
+  "baslik": "Sarı İsa",
+  "ressam": "Paul Gauguin",
+  "yil": "1889",
+  "onaylandi": false,
+  "detay_sayisi": 5
+ },
+ {
+  "id": "adele-bloch-bauer-in-portresi-i",
+  "baslik": "Adele Bloch-Bauer'in Portresi I",
+  "ressam": "Gustav Klimt",
+  "yil": "1907",
+  "onaylandi": false,
+  "detay_sayisi": 6
  }
 ]
